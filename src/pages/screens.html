@@ -1,0 +1,359 @@
+<section class="section" id="greeting">
+<h2>The greeting</h2>
+<p>Today and Kitchen start with a few words and one drawing beside them.</p>
+<ul class="plain-list">
+<li>The greeting stands straight on the wood, with no card and no box.</li>
+<li>The greeting is 122px high, from the bar to the first card. It grows only when its line needs two rows.</li>
+<li>Today and Kitchen use the same component for it.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">Today</h3>
+<p class="quiet">A greeting, the date and one line about the day.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Today</b><span class="bar-key">{{icon calendar}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Good morning</p><p class="quiet">Wednesday, March 10</p><p>Eye check at 10:15 AM</p></div><div class="stands-in">{{draw today-appointment}}</div></div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b></span><span class="quiet">2</span>{{icon down}}</li></ul>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">Today, on a quiet evening</h3>
+<p class="quiet">A small fire. Before 5 PM it is only embers.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Today</b><span class="bar-key">{{icon calendar}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Good evening</p><p class="quiet">Thursday, March 11</p><p>Nothing planned tonight</p></div><div class="stands-in">{{draw today-fire}}</div></div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b></span><span class="quiet">1</span>{{icon down}}</li></ul>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">Kitchen, with a dinner planned</h3>
+<p class="quiet">A pot on the stove, with the oven lit. Only the steam moves.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Kitchen</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Dinner tonight</p><p>Tomato pasta</p></div><div class="stands-in">{{draw kitchen-on}}</div></div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Recipes</b></span><span class="quiet">18</span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">Kitchen, with nothing planned</h3>
+<p class="quiet">The stove is off. It is also off once dinner is made.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Kitchen</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Dinner tonight</p><p>Nothing planned</p></div><div class="stands-in">{{draw kitchen-off}}</div></div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Recipes</b></span><span class="quiet">18</span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+</div>
+<h3 class="small">What Today shows first</h3>
+<p>The first of these that is true picks the line and <a href="../icons/#today-drawings">the drawing</a> on Today.</p>
+<ol class="plain-list">
+<li>An appointment today that is not over yet. When it ends, Today moves on to the next thing by itself.</li>
+<li>Groceries that come today.</li>
+<li>Something for a pet.</li>
+<li>A planned dinner.</li>
+<li>Upkeep that is due.</li>
+<li>None of these: the small fire.</li>
+</ol>
+<p>If the day could not be read, Today leaves the line out. It never guesses "Nothing planned".</p>
+</section>
+
+<section class="section" id="task">
+<h2>A task</h2>
+<p>A task's card has <a href="../icons/#task-drawings">the drawing of its type</a> at the top right.</p>
+<ul class="plain-list">
+<li>The top of the drawing stands 14px above the card. The card itself starts where every other card does.</li>
+<li>Only the badges sit beside the drawing. The title, the steps and Done come under it, as wide as the card.</li>
+<li>The drawing has no tile behind it and does not move.</li>
+<li>On the narrowest phones, a wide drawing gets a little smaller.</li>
+<li>In a list, the same drawing is 56px at the start of the row.</li>
+</ul>
+<h3 class="small">Steps</h3>
+<ul class="plain-list">
+<li>A step that is done has a filled dot and grey words.</li>
+<li>While a task is open, a step still to do is a button. One tap marks it done, and another tap takes that back.</li>
+<li>hearth closes a step after someone marks it done.</li>
+</ul>
+<p class="caption">Tap the last step in this sample to try it.</p>
+<div class="specimen types">
+<div>
+<h3 class="card-title">On its page</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Task</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group group--task">
+<div class="task-top"><div class="task-badges"><span class="badge badge--outline">Waiting on you</span></div><div class="stands-in">{{draw task-house}}</div></div>
+<p class="card-title">Fix the loose stair rail</p>
+<div class="task-body"><ol class="steps"><li class="is-done">Buy two brackets</li><li class="is-done">Tighten the posts</li><li class="is-done">Paint the rail</li><li class="steps-open"><button class="step-tap" type="button" aria-pressed="false">Try the rail once the paint is dry</button><p class="step-said" hidden>You marked this done. hearth will close it.</p></li></ol><p class="quiet">Waiting on: you to lean on the rail at the top and the bottom, and say if it still moves</p><span class="key key--outline key--small">Done</span></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">In a list</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Tasks</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<ul class="card rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-house}}</span><span class="row-text"><b>Fix the loose stair rail</b><span class="row-line"><span class="badge">This week</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-bookings}}</span><span class="row-text"><b>Find a cabin for the summer trip</b><span class="row-line"><span class="quiet">Pick one of 3</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-research}}</span><span class="row-text"><b>Compare two bike racks</b><span class="row-line"><span class="quiet">Being worked on</span></span></span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="unseen-work">
+<h2>Work only the other person can see</h2>
+<p>A task can be for one person only. When nothing else is running, the other person sees that hearth is busy, and nothing more.</p>
+<ul class="plain-list">
+<li>The line never says what the task is or who it is for, and there is nothing to open.</li>
+<li>Someone who can see any of the running tasks sees those tasks instead of this line.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">On Today</h3>
+<p class="quiet">The row has a plain line under its name, with no number and no arrow.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Today</b><span class="bar-key">{{icon calendar}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b><span class="quiet">Something right now.</span></span></li><li class="row"><span class="row-text"><b>Marked done</b></span><span class="quiet">4</span>{{icon down}}</li></ul>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">On Messages</h3>
+<p class="quiet">The same drawing as "Nothing running", with one line of its own.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Messages</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in phone-in--alone"><img src="{{root}}assets/empty/desk.svg" width="220" height="223" loading="lazy" alt="A desk with a lamp and a stool."><p class="card-title">hearth is working on something.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="appointment">
+<h2>An appointment</h2>
+<p>An appointment shows in three places: the greeting on its day, the calendar, and a page of its own. Search finds that page too.</p>
+<ul class="plain-list">
+<li>The time of an appointment is always in plain words.</li>
+<li>An appointment over several days shows on each day: "From 9:00 AM", then "All day", then "Until 5:00 PM".</li>
+<li>A cancelled appointment leaves the calendar. Its page stays and says Cancelled.</li>
+<li>An appointment is never late. Once its time has passed, it is over.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">On its page</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Appointment</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Eye check</p><span class="badge badge--done">Booked</span></div>
+<div class="group-body"><dl class="facts"><div><dt>Day</dt><dd>Wednesday, March 10</dd></div><div><dt>Time</dt><dd>10:15 to 11:00 AM</dd></div><div><dt>Who</dt><dd>Theo</dd></div></dl></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">In the calendar</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">March</b><span class="bar-word">Today</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Wednesday</p><span class="quiet">3</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Eye check</b><span class="quiet">10:15 to 11:00 AM</span></span>{{icon right}}</li><li class="row"><span class="row-text"><b>School fair</b><span class="quiet">All day</span></span>{{icon right}}</li><li class="row"><span class="row-text"><b>Tomato pasta</b><span class="quiet">Dinner</span></span></li></ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="trips">
+<h2>A trip</h2>
+<p>A trip is the days someone is away. It has no name and no place, only the days and who is going.</p>
+<ul class="plain-list">
+<li>The calendar has two folds for trips: the list of trips, and the form for a new one.</li>
+<li>Two trips that share a day both say so.</li>
+<li>A trip that is still on has a fold on its page called "Change or remove".</li>
+<li>A cancelled trip keeps its page, to read only.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">On the calendar</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Calendar</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card">
+<div class="fold"><h3><button class="row" type="button" aria-expanded="true" aria-controls="trips-list"><span class="row-text"><b>Trips</b></span><span class="quiet">2</span>{{icon down}}</button></h3><div class="fold-panel" id="trips-list"><ul class="rows"><li class="row"><span class="row-text"><b>Wed, Mar 17 to Sat, Mar 20</b><span class="quiet">Theo and June</span><span class="quiet">Overlaps another trip</span></span>{{icon right}}</li><li class="row"><span class="row-text"><b>Sat, Mar 20 to Mon, Mar 22</b><span class="quiet">June</span><span class="quiet">Overlaps another trip</span></span>{{icon right}}</li></ul></div></div>
+<div class="fold"><h3><button class="row" type="button" aria-expanded="false" aria-controls="trips-add"><span class="row-text"><b>Add a trip</b></span>{{icon down}}</button></h3><div class="fold-panel" id="trips-add" hidden><div class="trip-form"><label class="field">First day away<input class="input" type="date"></label><label class="field">Day back home<input class="input" type="date"></label><label class="field">Who is away<select class="input"><option>Theo and June</option><option>Theo</option><option>June</option></select></label><span class="key key--outline">Add trip</span></div></div></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">A cancelled trip</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Trip</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group"><div class="group-head"><p class="card-title">Trip</p><span class="badge">Cancelled</span></div><div class="group-body"><dl class="facts"><div><dt>Away</dt><dd>Theo</dd></div><div><dt>First day away</dt><dd>Thu, Mar 25</dd></div><div><dt>Home</dt><dd>Sun, Mar 28</dd></div></dl><p class="quiet">This trip was called off, so there is nothing to change here. A new one is added on the calendar.</p></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="kitchen-ask">
+<h2>Asking from Kitchen</h2>
+<p>Kitchen has a card for the two things people ask for most.</p>
+<ul class="plain-list">
+<li>A tap on either button opens a message that is already started.</li>
+<li>Nothing is sent until the person sends the message.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">The card</h3>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Kitchen</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group"><div class="group-head"><p class="card-title">Ask hearth</p></div><div class="group-body ask-keys"><span class="key key--outline key--large">Ask for a meal plan</span><span class="key key--outline key--large">Ask for a grocery run</span></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="pantry">
+<h2>The pantry</h2>
+<p>A pantry row is one thing, how much there is, and one key that says Have, Low or Out.</p>
+<ul class="plain-list">
+<li>The picker above the list shows one place at a time, such as the fridge.</li>
+<li>Things read from a photo wait on a screen of their own until someone says they are right.</li>
+<li>Anything hearth was not sure of is in the waiting color.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">Where things are kept</h3>
+<p class="quiet">Pick a place, or tap a key to change how much is left.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Pantry</b><span class="bar-key">{{icon plus}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group"><div class="group-head"><p class="card-title">From your photos</p></div><div class="group-body"><p class="quiet">hearth read these from your photos. See if they are right.</p></div><div class="card-end"><span class="key key--large">Review 3 items from photos</span></div></div>
+<details class="picker card" data-shows="kept-demo"><summary class="row"><span class="row-text"><span class="quiet">Kept in</span><b>Everywhere</b></span>{{icon down}}</summary>
+<ul class="rows" role="group" aria-label="Kept in" data-pick><li><button class="row" type="button" value="everywhere" aria-pressed="true">Everywhere</button></li><li><button class="row" type="button" value="pantry" aria-pressed="false">Pantry</button></li><li><button class="row" type="button" value="fridge" aria-pressed="false">Fridge</button></li><li><button class="row" type="button" value="freezer" aria-pressed="false">Freezer</button></li></ul></details>
+<div id="kept-demo">
+<ul class="card rows" data-view="everywhere"><li class="row"><span class="row-text"><b>Rice</b><span class="quiet">2 bags</span></span><span class="state" data-state="Have" data-name="Rice"><button class="key key--outline key--small" type="button" aria-label="Rice: Have. Change it">Have</button><span class="state-choices" role="group" aria-label="How much rice is left" hidden><button class="key key--small" type="button" value="Have" aria-pressed="true">Have</button><button class="key key--outline key--small" type="button" value="Low" aria-pressed="false">Low</button><button class="key key--outline key--small" type="button" value="Out" aria-pressed="false">Out</button></span></span></li><li class="row"><span class="row-text"><b>Butter</b><span class="quiet">1 stick</span></span><span class="state" data-state="Low" data-name="Butter"><button class="key key--outline key--small" type="button" aria-label="Butter: Low. Change it">Low</button><span class="state-choices" role="group" aria-label="How much butter is left" hidden><button class="key key--outline key--small" type="button" value="Have" aria-pressed="false">Have</button><button class="key key--small" type="button" value="Low" aria-pressed="true">Low</button><button class="key key--outline key--small" type="button" value="Out" aria-pressed="false">Out</button></span></span></li><li class="row"><span class="row-text"><b>Peas</b></span><span class="state" data-state="Out" data-name="Peas"><button class="key key--outline key--small" type="button" aria-label="Peas: Out. Change it">Out</button><span class="state-choices" role="group" aria-label="How many peas are left" hidden><button class="key key--outline key--small" type="button" value="Have" aria-pressed="false">Have</button><button class="key key--outline key--small" type="button" value="Low" aria-pressed="false">Low</button><button class="key key--small" type="button" value="Out" aria-pressed="true">Out</button></span></span></li></ul>
+<ul class="card rows" data-view="pantry" hidden><li class="row"><span class="row-text"><b>Rice</b><span class="quiet">2 bags</span></span><span class="key key--outline key--small">Have</span></li></ul>
+<ul class="card rows" data-view="fridge" hidden><li class="row"><span class="row-text"><b>Butter</b><span class="quiet">1 stick</span></span><span class="state" data-state="Low"><span class="key key--outline key--small">Low</span></span></li></ul>
+<ul class="card rows" data-view="freezer" hidden><li class="row"><span class="row-text"><b>Peas</b></span><span class="state" data-state="Out"><span class="key key--outline key--small">Out</span></span></li></ul>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">Reviewing what came from a photo</h3>
+<p class="quiet">Fix opens the fields under the item.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Review</b><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group"><div class="group-head"><p class="card-title">Are these right?</p><span class="quiet">3</span></div>
+<ul class="rows">
+<li class="review"><p><b>Black beans</b><span class="quiet">2 cans · Pantry</span><span class="review-unsure">hearth isn't sure of the amount.</span></p>
+<div class="keys" data-part="ask"><button class="key key--outline key--small" type="button" data-review="fix" aria-label="Fix black beans">Fix</button><button class="key key--outline key--small" type="button" data-review="Marked right." aria-label="Black beans is right">Right</button></div>
+<form data-part="form" hidden><label class="field">Name<input class="input" type="text" value="Black beans" autocomplete="off"></label><label class="field">How much, roughly<input class="input" type="text" value="2 cans" autocomplete="off"></label><label class="field">Kept in<select class="input"><option>Not said</option><option selected>Pantry</option><option>Fridge</option><option>Freezer</option></select></label><div class="keys"><button class="key key--outline key--small" type="button" data-review="Removed.">Remove</button><button class="key key--small" type="button" data-review="Saved.">Save</button></div></form>
+<div class="keys" data-part="said" hidden><span class="quiet" role="status"></span><button class="key key--flat key--small" type="button" data-review="undo">Undo</button></div></li>
+<li class="review"><p><b>Oat milk</b><span class="quiet">1 carton · Fridge</span></p>
+<div class="keys"><span class="key key--outline key--small">Fix</span><span class="key key--outline key--small">Right</span></div></li>
+<li class="review"><p><b>Crackers</b><span class="quiet">No amount or place</span></p>
+<div class="keys"><span class="key key--outline key--small">Fix</span><span class="key key--outline key--small">Right</span></div></li>
+</ul>
+<div class="card-end"><span class="key key--large">All 3 are right</span></div></div>
+</div>
+</div>
+</div>
+</div>
+<p class="caption">In the review sample, only the first item can be tapped. In the app, an item that is right leaves the list and there is no Undo.</p>
+</section>
+
+<section class="section" id="record-picture">
+<h2>An appliance, a system or a paint</h2>
+<p>An appliance or a system has its drawing at the left of its summary. A paint has its color there.</p>
+<ul class="plain-list">
+<li>Words always stand beside the picture, so it never has a row to itself while there is something to say.</li>
+<li>Up to three short facts go beside the picture, one line each. The rest go under it.</li>
+<li>With no short facts, the first row goes beside the picture.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">With short facts</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Appliance</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Refrigerator</p></div>
+<div class="facts-pictured">{{draw refrigerator}}<dl class="facts"><div><dt>Where</dt><dd>Kitchen</dd></div><div><dt>Installed</dt><dd>Last fall</dd></div></dl></div>
+<div class="next-line"><b>Change the water filter</b><span class="badge badge--wait">Friday</span></div>
+<div class="card-end"><span class="key key--large">Mark done</span></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">With a note and no facts</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Appliance</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Dishwasher</p></div>
+<div class="first-pictured">{{draw dishwasher}}<p>The lower rack sticks a little. Lift it as you pull.</p></div>
+<div class="next-line"><b>Clean the filter</b><span class="badge badge--wait">Friday</span></div>
+<div class="card-end"><span class="key key--large">Mark done</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="own-picture">
+<h2>A pet or a car with its own drawing</h2>
+<p>A pet or a car can have a large drawing of its own, in a card above the summary.</p>
+<ul class="plain-list">
+<li>The drawing is 240px wide, and the summary still starts on the first screen.</li>
+<li>No other picture is larger than the facts it goes with.</li>
+<li>In a list, and in the Pets part of Household, the drawing is 56px at the start of its row.</li>
+<li>A pet or a car without a drawing looks like any other row or page.</li>
+</ul>
+<div class="specimen types">
+<div>
+<h3 class="card-title">On its page</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Pet</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card own"><img src="{{root}}assets/bing.svg" width="240" height="240" loading="lazy" alt="Isometric drawing of Bing, a tan dog with a cream chest."></div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Bing</p></div>
+<div class="group-body"><dl class="facts"><div><dt>Kind</dt><dd>Dog</dd></div></dl></div>
+<div class="next-line"><b>Wash the blanket</b><span class="badge badge--wait">Friday</span></div>
+<div class="card-end"><span class="key key--large">Mark done</span></div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="card-title">In a list</h3>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Cars</b><span class="bar-key">{{icon plus}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row">{{draw jeep}}<span class="row-text"><b>The Jeep</b><span class="quiet">Wash it this month</span></span>{{icon right}}</li><li class="row"><span class="row-text"><b>The old truck</b><span class="quiet">Nothing due</span></span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+</div>
+<p class="caption">The jobs and the truck in these samples are made up.</p>
+</section>

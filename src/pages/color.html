@@ -1,0 +1,56 @@
+<div class="card strip" aria-hidden="true">
+<span class="ply"><b>Wood</b></span><span class="paper">Paper and ink</span><span class="orange">Orange</span>
+</div>
+<p class="caption">The strip shows roughly how much of a screen each color gets.</p>
+
+<section class="section">
+<h2>Every color, by its job</h2>
+<p>A color is named for what it does. The values and contrast figures below come straight from the color file, so they are always current.</p>
+<div class="specimen" id="swatches"></div>
+<noscript><p>The list needs JavaScript. The same values are in <a href="{{root}}assets/tokens.css">tokens.css</a>.</p></noscript>
+</section>
+
+<section class="section">
+<h2>Light and dark</h2>
+<ul class="plain-list">
+<li>People see the light wood look unless they choose the dark one.</li>
+<li>The dark look keeps the same color names and changes the values, so no part needs a dark version of its own.</li>
+</ul>
+<div class="specimen sides">
+<div class="side-by light"><p>Light</p>
+{{sample}}
+</div>
+<div class="side-by dark"><p>Dark</p>
+{{sample}}
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>The browser's own edge</h2>
+<p>A phone tints the strip above the page with the page's theme color. Set the theme color to the card color, like the bar, so the strip and the bar look like one piece. Never use the wood color there.</p>
+<ul class="specimen card rows">
+<li class="row"><span class="row-text"><b>Light</b><span class="quiet">#fcf9f3</span></span></li>
+<li class="row"><span class="row-text"><b>Dark</b><span class="quiet">#26282b</span></span></li>
+</ul>
+</section>
+
+<section class="section">
+<h2>Never by orange alone</h2>
+<p>Orange on paper is easy to spot and hard to read. A word, a heavier weight or a shape always says the same thing next to it.</p>
+<div class="specimen grid">
+<div class="card" style="overflow:hidden">
+<div class="tabs" data-pick role="group" aria-label="Sample tab bar">
+<button type="button" value="today" aria-pressed="true">{{icon today}}Today</button>
+<button type="button" value="kitchen" aria-pressed="false">{{icon kitchen}}Kitchen</button>
+<button type="button" value="household" aria-pressed="false">{{icon household}}Household</button>
+</div>
+<p class="quiet" style="margin:0;padding:16px var(--space-card-x);border-top:1px solid var(--border)">The place you are in has the orange marker, and darker, heavier words.</p>
+</div>
+<div class="card card--pad">
+<p class="card-title" style="margin-bottom:12px">5 of 8 boxes packed</p>
+<div class="ruler"><span style="width:62.5%"></span></div>
+<p class="quiet" style="margin:14px 0 0">The orange line shows how far along the packing is. The words say it too.</p>
+</div>
+</div>
+</section>

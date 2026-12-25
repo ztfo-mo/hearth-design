@@ -1,0 +1,242 @@
+<section class="section" id="bar">
+<h2>The bar</h2>
+<p>Every signed-in screen has the same bar: one row, 60px high with its line. It stays on top while the page scrolls.</p>
+<div class="specimen phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Pantry</b><span class="bar-key">{{icon plus}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+</div>
+<p class="caption">The order never changes: back, emblem, name, action (here a plus), search, profile.</p>
+<ul class="plain-list">
+<li>A part the screen has no use for is left out. Nothing takes its place.</li>
+<li>The emblem is in every bar, 24px high and without the word. A tap on it goes to Today.</li>
+<li>The name is a word or two, always on one line. No big heading or explanation goes under it.</li>
+<li>On a page about one thing, the bar says what kind of thing it is, such as Recipe or Appliance. The thing's own name is the title of the first card, in full.</li>
+<li>A bar has at most one action, an icon or one short word, and it is for the whole page. An action for one card stays in that card.</li>
+</ul>
+</section>
+
+<section class="section" id="types">
+<h2>The five types</h2>
+<p>There are five types of page: main, list, detail, form and tool. A few screens have no bar at all.</p>
+<p>Pick the type first. It decides the bar, the tabs at the foot and where the action goes.</p>
+<div class="specimen types">
+
+<div>
+<h3 class="card-title">Main</h3>
+<p class="quiet">One of the four places in the tab bar. It has no way back.</p>
+<p class="quiet">What needs someone comes first, open. Rows or folds follow. Today and Kitchen start with <a href="../screens/#greeting">a greeting</a>.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<b class="bar-name">Today</b><span class="bar-key">{{icon calendar}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Good morning</p><p class="quiet">Wednesday, March 10</p><p>Groceries come 4 to 6 PM</p></div><div class="stands-in">{{draw today-groceries}}</div></div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Waiting on you</p><span class="quiet">3</span></div>
+<ul class="rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-design}}</span><span class="row-text"><b>Pick a paint color for the hallway</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-cooking}}</span><span class="row-text"><b>Swap Thursday's dinner</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-forms}}</span><span class="row-text"><b>Plan the spring garden</b><span class="row-line"><span class="quiet">12 questions</span></span></span>{{icon right}}</li></ul>
+<div class="card-end"><span class="key key--large">Review 3 decisions</span></div>
+</div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b></span><span class="quiet">2</span>{{icon down}}</li><li class="row"><span class="row-text"><b>Marked done</b></span><span class="quiet">4</span>{{icon down}}</li></ul>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">List</h3>
+<p class="quiet">Many of one kind. The bar has a plus when things can be added.</p>
+<p class="quiet">The list starts right under the bar. A long list starts with a find field or one filter row.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Groceries</b><span class="bar-key">{{icon plus}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Lemons</b><span class="quiet">4</span></span></li><li class="row"><span class="row-text"><b>Brown rice</b><span class="quiet">1 bag</span></span></li><li class="row"><span class="row-text"><b>Yogurt</b><span class="quiet">2 tubs</span></span></li><li class="row"><span class="row-text"><b>Coffee</b><span class="quiet">1 bag</span></span></li></ul>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Detail</h3>
+<p class="quiet">One thing. The bar says its kind and has at most one quiet action, such as sharing a link.</p>
+<p class="quiet">The order on the page is always the same:</p>
+<ol class="plain-list quiet">
+<li>A summary card with the full name, a badge at the right when something is due, and up to three short facts. An appliance, a system or a paint has <a href="../screens/#record-picture">its drawing or color</a> at the left.</li>
+<li>What comes next, and one main action.</li>
+<li>One card of folds.</li>
+</ol>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Appliance</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Water heater</p></div>
+<div class="facts-pictured">{{draw water-heater}}<dl class="facts"><div><dt>Where</dt><dd>Garage</dd></div><div><dt>Heats with</dt><dd>Gas</dd></div><div><dt>Installed</dt><dd>Last spring</dd></div></dl></div>
+<div class="next-line"><b>Flush the tank</b><span class="badge badge--wait">Friday</span></div>
+<div class="card-end"><span class="key key--large">Mark done</span></div>
+</div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Upkeep</b></span><span class="quiet">2</span>{{icon down}}</li><li class="row"><span class="row-text"><b>Papers</b></span><span class="quiet">1</span>{{icon down}}</li><li class="row"><span class="row-text"><b>History</b></span><span class="quiet">6</span>{{icon down}}</li></ul>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Form</h3>
+<p class="quiet">Anything filled in on a page of its own. The bar has only back, emblem and name, and there are no tabs at the foot.</p>
+<p class="quiet">All the fields are in one card, and Save is pinned at the bottom. A questionnaire says "3 of 12" where the action goes.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">New recipe</b></div>
+<div class="phone-in">
+<div class="card card--pad stack">
+<label class="field">Name<input class="input" type="text" value="Lentil soup" autocomplete="off"></label>
+<label class="field">Serves<input class="input" type="text" value="4" autocomplete="off"></label>
+<label class="field">Ingredients<textarea class="input" rows="3" placeholder="One per line" autocomplete="off"></textarea></label>
+</div>
+</div>
+<div class="phone-foot"><span class="key key--large">Save recipe</span></div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Tool: the calendar</h3>
+<p class="quiet">A tool is a screen that is used, not read.</p>
+<p class="quiet">In the calendar, the month is the name in the bar and Today is the action. An appointment comes first on its day, with its time under it.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">March</b><span class="bar-word">Today</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="turn"><span class="bar-key">{{icon left}}</span><div class="seg"><span class="is-on">Week</span><span>Month</span></div><span class="bar-key">{{icon right}}</span></div>
+<div class="card card--pad"><div class="week"><i>S</i><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><span>7</span><span>8</span><span>9</span><b>10</b><span>11</span><span>12</span><span>13</span></div></div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Wednesday</p><span class="quiet">2</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Eye check</b><span class="quiet">10:15 to 11:00 AM</span></span>{{icon right}}</li><li class="row"><span class="row-text"><b>Tomato pasta</b><span class="quiet">Dinner</span></span></li></ul>
+</div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Tool: search</h3>
+<p class="quiet">The search field floats just under the bar, ready to type in. Results scroll under it.</p>
+<p class="quiet">Results change with each letter, so there is no button. Each kind of result has its own card.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Search</b><span class="bar-key">{{icon profile}}</span></div>
+<div class="search-float"><input class="input" type="text" value="filter" aria-label="Sample search" autocomplete="off"></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Upkeep</p><span class="quiet">1</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Change the air filter</b><span class="quiet">Due this week</span></span>{{icon right}}</li></ul>
+</div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Groceries</p><span class="quiet">1</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Coffee filters</b><span class="quiet">To buy</span></span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Tool: cooking</h3>
+<p class="quiet">The bar has only back, emblem and name, and there are no tabs at the foot. Messy hands have nothing else to hit.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Cooking</b></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Keep screen on</b></span><b>On</b></li></ul>
+<div class="card card--pad"><p class="card-title">Step 2</p><p class="step">Add the lentils and stock. Simmer for 25 minutes.</p></div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">No bar</h3>
+<p class="quiet">Signing in, an error, and "not found" for someone who is signed out have no bar.</p>
+<p class="quiet">Someone who is signed in still gets the bar on a "not found" page.</p>
+<div class="phone">
+<div class="phone-in phone-in--alone"><p class="card-title">Could not load this page</p><p class="quiet" style="margin:0">Nothing was lost.</p><div class="keys"><span class="key">Try again</span></div></div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="cards">
+<h2>What goes in a card</h2>
+<h3 class="small">Title</h3>
+<ul class="plain-list">
+<li>The card's title is on the left. A count or a badge is on the right.</li>
+<li>A card never has a sentence that counts, or a box with a notice.</li>
+</ul>
+<h3 class="small">Rows</h3>
+<ul class="plain-list">
+<li>A row is a title and at most one grey line.</li>
+<li>A row's arrow is at the right end. It points right when the row goes somewhere, and down when the row opens in place.</li>
+<li>A row about a thing in the house starts with its drawing, 56px. A paint starts with its color, 44px.</li>
+<li>The line between rows starts under the words, not under the drawing.</li>
+<li>A row that waits on someone has a badge when it is due, then what is wanted in a few words, such as "Yes or no". The full question is on its card.</li>
+</ul>
+<h3 class="small">Buttons</h3>
+<ul class="plain-list">
+<li>A button for the whole card comes last in it, as wide as the words.</li>
+<li>After rows or facts, a line goes above the button.</li>
+<li>On a task, Done is a small key right after the words, with no line above it.</li>
+</ul>
+</section>
+
+<section class="section" id="adding">
+<h2>Adding to a list</h2>
+<p>A plus in the bar opens a form on its own page. Every list that can be added to has the plus, Groceries too.</p>
+<ul class="plain-list">
+<li>Adding is never a row at the end of the list, or a form that folds open in it.</li>
+<li>The one exception is <a href="../screens/#trips">a trip</a>, which is added in a fold on the calendar, next to the list of trips.</li>
+</ul>
+</section>
+
+<section class="section" id="parts">
+<h2>Parts of a place</h2>
+<p>A place with parts switches between them from its name in the bar. Household has five parts: House, Upkeep, Projects, Pets and Family.</p>
+<ul class="plain-list">
+<li>The name in the bar is the part that is showing, with a small arrow.</li>
+<li>A tap on the name opens the list of parts under the bar.</li>
+</ul>
+<p>Try it on the <a class="text-link text-link--name" href="../components/#picker">component canvas</a>.</p>
+<div class="specimen types">
+<div>
+<h3 class="card-title">The parts, open</h3>
+<div class="phone">
+<div class="bar">{{symbol}}<span class="bar-name">Upkeep{{icon down}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<ul class="rows menu"><li class="row">House</li><li class="row"><b>Upkeep</b><span class="quiet">Showing</span></li><li class="row">Projects</li><li class="row">Pets</li><li class="row">Family</li></ul>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Change the air filter</b><span class="quiet">Due this week</span></span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+<div id="house-band">
+<h3 class="card-title">The House part</h3>
+<p class="quiet">The house is drawn from edge to edge under the bar, straight on the wood, with no card and no shadow.</p>
+<p class="quiet">The whole drawing shows, and the first card starts where it ends.</p>
+<div class="phone">
+<div class="bar">{{symbol}}<span class="bar-name">House{{icon down}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="house-band"><img src="{{root}}assets/house.svg" width="1200" height="857" loading="lazy" alt="Isometric drawing of the house, its yard and its trees."></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Paint</b></span><span class="quiet">3</span>{{icon right}}</li><li class="row"><span class="row-text"><b>Systems and appliances</b></span><span class="quiet">5</span>{{icon right}}</li></ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="refresh">
+<h2>Staying up to date</h2>
+<p>The page type decides how a page refreshes. Every main and list page does both of these:</p>
+<ul class="plain-list">
+<li>It refreshes when it is <a href="../motion/#pull">pulled down</a>, in hearth opened from its icon on an iPhone. A browser has its own way to reload, so there is no pull there.</li>
+<li>It refreshes when someone comes back to it, at most once a minute, and nothing shows. A card's page does this too.</li>
+</ul>
+<p>Three limits on refreshing:</p>
+<ul class="plain-list">
+<li>Details, forms and tools have no pull.</li>
+<li>Words typed in a field stay there through a refresh.</li>
+<li>Without a connection nothing refreshes, and the page stays as it is.</li>
+</ul>
+</section>
+
+<section class="section" id="stays">
+<h2>What stays in place</h2>
+<ul class="plain-list">
+<li>The four tabs are the same on every screen. Only a form and the cooking view leave them out.</li>
+<li>The tabs stay where they are while a page is pulled down.</li>
+<li>While a screen loads, its outline has the same bar. Nothing in the bar moves when the screen arrives.</li>
+</ul>
+</section>

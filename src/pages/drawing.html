@@ -1,0 +1,166 @@
+<section class="section" id="new">
+<h2>Steps for a new drawing</h2>
+<ol class="plain-list">
+<li>Look for a drawing that already says it. Two kinds of thing can share one.</li>
+<li>Measure the real thing roughly. Keep the two or three parts that tell it apart from the things around it.</li>
+<li>Draw each face flat, then <a href="#grid">turn it onto the grid</a>. Never draw a slanted line by eye.</li>
+<li>Put down the far parts first and the near parts last. Add a small base, slab or piece of wall if the thing needs one.</li>
+<li>Color it from <a href="#drawing-colors">the list</a>. Use orange once at most, on the part that matters, or not at all.</li>
+<li>Scale it to 84 and center it on <a href="#drawing-sizes">the canvas</a>.</li>
+<li>Look at it at 56px on a light card and a dark one, next to the others. If you have to guess what it is, take something away.</li>
+<li>Put the word beside it, and hide the drawing from screen readers so nobody hears the name twice.</li>
+</ol>
+<p class="caption">The big house picture always has a lit window, so it feels lived in. Its orange does not follow the "once at most" rule.</p>
+</section>
+
+<section class="section" id="grid">
+<h2>The grid</h2>
+<p>A wall is drawn flat first, with its door and windows, then turned onto the grid in one move. Every drawing uses the same turn, so they can all stand on the same bench.</p>
+<p class="caption">Move the slider to turn the wall.</p>
+<div class="specimen card card--pad">
+<svg class="wall" viewBox="0 0 212 130" role="img" aria-label="A wall with a door and a window that turns from flat to isometric.">
+<g id="demo-side" transform="matrix(5.5 -2.7 0 -6.6 117 111.8)"><rect width="10" height="9" fill="#dcd2bf"/><rect x="3.4" y="3" width="3.2" height="3.4" fill="#24262a"/><rect x="3.8" y="3.4" width="2.4" height="2.6" fill="#e8963a"/></g>
+<g id="demo-front" transform="matrix(5.5 2.7 0 -6.6 40 74)"><rect width="14" height="9" fill="#f4eee0" stroke="#7f7f7e" stroke-width="0.1"/><rect x="1.6" width="3.8" height="7" fill="#24262a"/><rect x="1.95" width="3.1" height="6.65" fill="#f26a1b"/><rect x="7.6" y="2.4" width="4.8" height="4.6" fill="#24262a"/><rect x="8" y="2.8" width="4" height="3.8" fill="#fffdf8"/><rect x="8.3" y="3.1" width="3.4" height="1.45" fill="#e8963a"/><rect x="8.3" y="4.85" width="3.4" height="1.45" fill="#f2a64a"/></g>
+</svg>
+<label class="field" style="margin-top:12px">Turn<input class="range" type="range" id="turn" min="0" max="100" value="100"></label>
+<p class="quiet" style="margin:4px 0 0"><code id="turn-said">matrix(5.5 2.7 0 -6.6)</code></p>
+</div>
+<ul class="plain-list">
+<li>Every drawing is seen from above, from one fixed corner.</li>
+<li>Lines that run the same way stay parallel. They never meet in the distance.</li>
+<li>One unit is about one foot of the real thing.</li>
+</ul>
+<dl class="specimen card rows words">
+<div><dt>Along</dt><dd>The front runs right and down. Each unit is 5.5 across and 2.7 down.</dd></div>
+<div><dt>Back</dt><dd>The side runs right and up. Each unit is 5.5 across and 2.7 up.</dd></div>
+<div><dt>Up</dt><dd>Height goes straight up, 6.6 for each unit.</dd></div>
+</dl>
+<h3 class="small">As transforms</h3>
+<ul class="plain-list">
+<li>Front: <code>matrix(5.5 2.7 0 -6.6)</code></li>
+<li>Side: <code>matrix(5.5 -2.7 0 -6.6)</code></li>
+<li>Top: <code>matrix(5.5 2.7 5.5 -2.7)</code></li>
+</ul>
+<p class="caption">Each transform also takes its own corner as the last two numbers.</p>
+</section>
+
+<section class="section" id="light">
+<h2>Light and shade</h2>
+<p>The light always comes from the left.</p>
+<dl class="specimen card rows words">
+<div><dt>Top</dt><dd>The lightest of the three faces.</dd></div>
+<div><dt>Front</dt><dd>The face at the lower left. It takes the light and keeps its color.</dd></div>
+<div><dt>Side</dt><dd>The face at the lower right. The same color, about a tenth darker.</dd></div>
+<div><dt>Round</dt><dd>The dark part starts a third of the way from the middle to the right edge.</dd></div>
+<div><dt>Shadow</dt><dd>Falls to the right, flat on the ground. Ink at 7 to 18 percent, with no blur.</dd></div>
+</dl>
+<h3 class="small">A painted wall</h3>
+<ul class="plain-list">
+<li>One saved color paints both walls.</li>
+<li>In a corner, the light falls on the wall to the right.</li>
+<li>The walls stay empty until there is a color, because a guess would look like a fact.</li>
+</ul>
+<div class="specimen card paint">
+<div id="paint-room" style="padding:20px">{{draw wall-color}}</div>
+<div class="paint-list" id="paint-list" data-pick role="group" aria-label="Wall color">
+<button class="row" type="button" value="#b9c4b0" aria-pressed="true"><span class="chip" style="background:#b9c4b0"></span>Garden gate</button>
+<button class="row" type="button" value="#e6d3b1" aria-pressed="false"><span class="chip" style="background:#e6d3b1"></span>Warm toast</button>
+<button class="row" type="button" value="#a9bccb" aria-pressed="false"><span class="chip" style="background:#a9bccb"></span>Rain boots</button>
+<button class="row" type="button" value="#d99f86" aria-pressed="false"><span class="chip" style="background:#d99f86"></span>Flower pot</button>
+<button class="row" type="button" value="#efebe2" aria-pressed="false"><span class="chip" style="background:#efebe2"></span>Clean sheet</button>
+<button class="row" type="button" value="" aria-pressed="false"><span class="chip" style="border-style:dashed"></span>No swatch yet</button>
+</div>
+</div>
+<p class="caption">Pick a color to paint the walls. The paint names are made up.</p>
+</section>
+
+<section class="section" id="lines">
+<h2>Lines</h2>
+<p>Nothing gets an outline. A corner is where two tones meet.</p>
+<ul class="plain-list">
+<li>A drawn line is only for a thing that is thin in real life, and mostly in the big house picture.</li>
+<li>In a small drawing, a seam, a slat or a handle is a filled shape, not a line.</li>
+<li>On something about six units wide, leave out any detail thinner than 0.3 of a unit. It would be under two pixels on screen.</li>
+</ul>
+<h3 class="small">Line widths</h3>
+<dl class="card rows words">
+<div><dt>5 to 7</dt><dd>Tree trunk</dd></div>
+<div><dt>3.5 to 4.5</dt><dd>Pipe or thin post</dd></div>
+<div><dt>2</dt><dd>Ridge, valley, the lit edge of a slab</dd></div>
+<div><dt>1.5</dt><dd>Joint between pavers</dd></div>
+<div><dt>1.3</dt><dd>Ripple on water</dd></div>
+<div><dt>1.2</dt><dd>Row of shingles, in ink at 20 percent</dd></div>
+<div><dt>1</dt><dd>Floorboard</dd></div>
+</dl>
+</section>
+
+<section class="section" id="drawing-sizes">
+<h2>Sizes of a drawing</h2>
+<dl class="specimen card rows words">
+<div><dt>Canvas</dt><dd>96 by 96, with nothing behind the drawing.</dd></div>
+<div><dt>Fill</dt><dd>Scale the drawing until its longer side is 84, then center it. That leaves 6 on each side.</dd></div>
+<div><dt>Scale</dt><dd>Each drawing fills its own canvas, so a thermostat looks as big as a roof. Drawings are signs, not a floor plan.</dd></div>
+<div><dt>In a list</dt><dd>56px. A drawing has to read from 48px to 96px.</dd></div>
+<div><dt>Task card</dt><dd>148 by 104 at most, at the top right, with its top 14px above the card.</dd></div>
+<div><dt>Greeting</dt><dd>122 by 98 at most, beside the words at the top of Today and Kitchen.</dd></div>
+<div><dt>Pet or car</dt><dd>240px wide on its own page.</dd></div>
+<div><dt>Empty page</dt><dd>One drawing in the middle of the page, 250px at most on its longer side. A tall one stops at 223px high, so none towers over the rest.</dd></div>
+</dl>
+</section>
+
+<section class="section" id="drawing-colors">
+<h2>Colors in a drawing</h2>
+<p>Drawings use these colors and no others. A new color joins this list before any drawing uses it.</p>
+<ul class="plain-list">
+<li>The colors stay the same in the dark look. Brick does not change when the lamp goes off.</li>
+<li>Each drawing has to stand out on a light card and a dark one, because both looks share it.</li>
+<li>Pale things get a cream top. Black trim never sits at the outer edge.</li>
+</ul>
+<ul class="specimen card colors">
+<li><span class="pair"><i style="background:#f4eee0"></i><i style="background:#ece5d6"></i><i style="background:#dcd2bf"></i></span><span>Pale brick and cream: top, front, side <code>#f4eee0 #ece5d6 #dcd2bf</code></span></li>
+<li><span class="pair"><i style="background:#cfc4ae"></i><i style="background:#d3c8b2"></i><i style="background:#bfb297"></i><i style="background:#b9ac93"></i></span><span>Joints, siding, brick, seams <code>#cfc4ae #d3c8b2 #bfb297 #b9ac93</code></span></li>
+<li><span class="pair"><i style="background:#fffdf8"></i><i style="background:#dcd2bf"></i></span><span>White trim: lit, shaded <code>#fffdf8 #dcd2bf</code></span></li>
+<li><span class="pair"><i style="background:#26282b"></i><i style="background:#1f2023"></i><i style="background:#55575a"></i></span><span>Black trim: lit, shaded, top or screen <code>#26282b #1f2023 #55575a</code></span></li>
+<li><span class="pair"><i style="background:#24262a"></i><i style="background:#f26a1b"></i><i style="background:#c65716"></i></span><span>Ink, orange, orange in shade <code>#24262a #f26a1b #c65716</code></span></li>
+<li><span class="pair"><i style="background:#f7c27a"></i><i style="background:#f2a64a"></i><i style="background:#e8963a"></i></span><span>Lit window: bright, upper, lower <code>#f7c27a #f2a64a #e8963a</code></span></li>
+<li><span class="pair"><i style="background:#96928c"></i><i style="background:#7a7772"></i><i style="background:#b1ada6"></i><i style="background:#5b5854"></i></span><span>Roof and metal: lit, shaded, ridge, valley <code>#96928c #7a7772 #b1ada6 #5b5854</code></span></li>
+<li><span class="pair"><i style="background:#8f8b85"></i><i style="background:#88847e"></i></span><span>Lower roof <code>#8f8b85 #88847e</code></span></li>
+<li><span class="pair"><i style="background:#b9723a"></i><i style="background:#6b3f1f"></i><i style="background:#8a5227"></i></span><span>Cedar: boards, gaps, posts <code>#b9723a #6b3f1f #8a5227</code></span></li>
+<li><span class="pair"><i style="background:#d9b98a"></i><i style="background:#a97f4c"></i></span><span>Plywood <code>#d9b98a #a97f4c</code></span></li>
+<li><span class="pair"><i style="background:#c4a272"></i><i style="background:#8f6a3d"></i></span><span>Wood and soil in shade <code>#c4a272 #8f6a3d</code></span></li>
+<li><span class="pair"><i style="background:#8c9a5b"></i><i style="background:#a9b578"></i></span><span>Lawn and its edge <code>#8c9a5b #a9b578</code></span></li>
+<li><span class="pair pair--many"><i style="background:#7a8a4c"></i><i style="background:#6f7f45"></i><i style="background:#66773f"></i><i style="background:#5f6f3c"></i><i style="background:#6b7b43"></i><i style="background:#56683a"></i><i style="background:#4f6135"></i></span><span>Leaves, small to large <code>#7a8a4c #6f7f45 #66773f #5f6f3c #6b7b43 #56683a #4f6135</code></span></li>
+<li><span class="pair"><i style="background:#6b4a2c"></i><i style="background:#5d4430"></i></span><span>Trunks <code>#6b4a2c #5d4430</code></span></li>
+<li><span class="pair pair--many"><i style="background:#d8cfbe"></i><i style="background:#d5cfc3"></i><i style="background:#b9ae99"></i><i style="background:#cbc1ae"></i><i style="background:#a9a194"></i><i style="background:#6a6866"></i></span><span>Stone, paving, joints, slab, floor, gravel <code>#d8cfbe #d5cfc3 #b9ae99 #cbc1ae #a9a194 #6a6866</code></span></li>
+<li><span class="pair"><i style="background:#86a9ab"></i><i style="background:#6c9093"></i><i style="background:#b3cbca"></i><i style="background:#c9b78f"></i></span><span>Water, its side, ripples, bank <code>#86a9ab #6c9093 #b3cbca #c9b78f</code></span></li>
+<li><span class="pair pair--many"><i style="background:#74b2cd"></i><i style="background:#5a9dbd"></i><i style="background:#3f7f9f"></i><i style="background:#35708d"></i><i style="background:#d3e9f0"></i></span><span>The creek by the house: top, middle, edge, side, ripples <code>#74b2cd #5a9dbd #3f7f9f #35708d #d3e9f0</code></span></li>
+<li><span class="pair"><i style="background:#dedad2"></i><i style="background:#c4753a"></i></span><span>Smoke, a squirrel's tail <code>#dedad2 #c4753a</code></span></li>
+<li><span class="pair pair--many"><i style="background:#e9bc78"></i><i style="background:#dfa55c"></i><i style="background:#c98a45"></i><i style="background:#a86f33"></i><i style="background:#a5645a"></i></span><span>Bing: top, front, side, far legs, inside the ears <code>#e9bc78 #dfa55c #c98a45 #a86f33 #a5645a</code></span></li>
+<li><span class="pair"><i style="background:#dfe2e4"></i><i style="background:#ccd0d3"></i><i style="background:#b3b8bc"></i></span><span>Silver, the Jeep: top, front, side <code>#dfe2e4 #ccd0d3 #b3b8bc</code></span></li>
+<li><span class="pair"><i style="background:#e6d3ae"></i><i style="background:#d9c197"></i><i style="background:#c4aa7e"></i><i style="background:#a68c62"></i></span><span>Beige, the Jeep's roof box: top, front, side, edge <code>#e6d3ae #d9c197 #c4aa7e #a68c62</code></span></li>
+<li><span class="pair pair--many"><i style="background:#3a3d41"></i><i style="background:#34383d"></i><i style="background:#5b6066"></i><i style="background:#c3c8cc"></i><i style="background:#8f959a"></i><i style="background:#a5532b"></i></span><span>The Jeep's trim, glass, shine, wheels, panel lines, tail light <code>#3a3d41 #34383d #5b6066 #c3c8cc #8f959a #a5532b</code></span></li>
+</ul>
+</section>
+
+<section class="section" id="left-out">
+<h2>What to leave out</h2>
+<ul class="plain-list">
+<li>Outlines, gradients, blur, filters, photos and pattern fills.</li>
+<li>Letters, numbers, brand names and dials you could read.</li>
+<li>People and pets. Bing is the one exception. A wild squirrel is fine.</li>
+<li>Cars. The silver Jeep is the one exception, with no plate, badge, words or numbers on it.</li>
+<li>House numbers, addresses, street names, signs, license plates, trash bins and the neighbors' houses. This covers names and notes inside the file too.</li>
+<li>Anything that does not help you know the thing.</li>
+</ul>
+</section>
+
+<section class="section" id="draw-empty">
+<h2>A drawing for an empty page</h2>
+<p>Drawings for <a href="../icons/#empty">empty pages</a> are larger and follow a few more rules.</p>
+<ul class="plain-list">
+<li>Draw the place before anything is in it: a bag with nothing in it, or a table set with empty plates.</li>
+<li>Use a few things made from the same solid shapes, with a little ground under them and nothing behind.</li>
+<li>Pick the one thing that moves. It turns about its own box, never the corner of the whole drawing.</li>
+<li>Look at the drawing at phone width, on light and dark, moving and with Reduce Motion on.</li>
+</ul>
+</section>

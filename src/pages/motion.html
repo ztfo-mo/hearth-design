@@ -1,0 +1,152 @@
+<section class="section" id="calm">
+<h2>Calm, not busy</h2>
+<p>In the house drawing, smoke leaves the roof, a squirrel runs along the fence, another climbs an oak, and the creek drifts. Everything else stays put.</p>
+<div class="specimen card" style="overflow:hidden"><div class="picture"><img src="{{root}}assets/house.svg" width="1200" height="857" alt="Isometric drawing of a house with a silver Jeep on the driveway, smoke rising from the roof, squirrels on the fence and in an oak, and ripples on the creek."></div></div>
+<p class="caption">If your device asks for less motion, the drawing stands still.</p>
+<ul class="specimen plain-list">
+<li>Animation is welcome, and so is a loop, as long as it is slow and quiet.</li>
+<li>Only a few small things move at once, never the whole picture.</li>
+<li>Nothing flashes, bounces for attention, or competes with what someone is reading or tapping.</li>
+<li>An <a href="{{root}}icons/#empty">empty page drawing</a> may move in a calm loop.</li>
+<li>In the <a href="{{root}}icons/#today-drawings">drawing at the top of a page</a>, the fire on Today burns and the pot on Kitchen's stove steams, in loops of 4 to 5 seconds.</li>
+<li>A task's drawing stands still.</li>
+</ul>
+</section>
+
+<section class="section" id="house-motion">
+<h2>How the house moves</h2>
+<ul class="specimen plain-list">
+<li>The house is one SVG file with a few CSS keyframes inside. It has no script and no video.</li>
+<li>Only position, turn, size and opacity change, so the browser never has to lay out the page again.</li>
+<li>A squirrel comes round every 16 seconds, a puff of smoke every 8, a ripple every 4.</li>
+<li>Each moving thing starts and ends out of sight, so the loop has no jump.</li>
+<li>The still picture is drawn first. Motion is added only when the device has not asked for less.</li>
+</ul>
+</section>
+
+<section class="section" id="five-durations">
+<h2>Five durations</h2>
+<p>The times below are in milliseconds. Whatever answers a tap or changes the screen is done in 350ms. Only a page that was <a href="#pull">pulled down</a> takes longer to settle, 500ms.</p>
+<div class="specimen card card--pad">
+<div class="stack" id="durations">
+<div class="track"><span>Press</span><span class="count">50</span><div class="rail"><i style="transition-duration:50ms;transition-timing-function:var(--ease-out)"></i></div></div>
+<div class="track"><span>Fast</span><span class="count">150</span><div class="rail"><i style="transition-duration:150ms;transition-timing-function:var(--ease-out)"></i></div></div>
+<div class="track"><span>Base</span><span class="count">200</span><div class="rail"><i style="transition-duration:200ms;transition-timing-function:var(--ease-out)"></i></div></div>
+<div class="track"><span>Sheet</span><span class="count">300</span><div class="rail"><i style="transition-duration:300ms;transition-timing-function:var(--ease-out)"></i></div></div>
+<div class="track"><span>Spring</span><span class="count">350</span><div class="rail"><i style="transition-duration:350ms;transition-timing-function:var(--ease-spring)"></i></div></div>
+</div>
+<div class="keys" style="margin-top:24px"><button class="key key--outline" type="button" data-play="durations">Move them</button></div>
+</div>
+</section>
+
+<section class="section" id="curves">
+<h2>Two curves</h2>
+<div class="specimen grid">
+<div class="card card--pad"><h3 class="card-title">Out</h3>
+<svg class="curve" viewBox="-6 -30 112 140" aria-hidden="true"><path d="M0 0H100M0 100H100" stroke="var(--border)" fill="none"/><path d="M0 100C22 0 36 0 100 0" fill="none" stroke="var(--foreground)" stroke-width="3" stroke-linecap="round"/></svg>
+<p class="quiet" style="margin:0">Out starts fast, then settles. Use it for anything that opens or leaves.</p></div>
+<div class="card card--pad"><h3 class="card-title">Spring</h3>
+<svg class="curve" viewBox="-6 -30 112 140" aria-hidden="true"><path d="M0 0H100M0 100H100" stroke="var(--border)" fill="none"/><path d="M0 100C30 -50 50 0 100 0" fill="none" stroke="var(--foreground)" stroke-width="3" stroke-linecap="round"/></svg>
+<p class="quiet" style="margin:0">Spring goes a little too far and comes back. Use it for keys coming up and questions coming in.</p></div>
+</div>
+</section>
+
+<section class="section" id="press">
+<h2>Pressing a key</h2>
+<p>A key goes down in 50ms, so it feels like the thumb did it. It comes back up in 350ms with a small bounce.</p>
+<div class="specimen card card--pad keys" style="padding-bottom:28px"><button class="key" type="button">Press me</button><button class="key key--outline" type="button">Or me</button><button class="key key--flat" type="button">Flat keys shrink a little</button></div>
+</section>
+
+<section class="section" id="switch">
+<h2>Switching a view</h2>
+<p>Nothing slides from one side to the other. The new choice shows at once. Only the calendar has this switch: <a href="{{root}}components/#no-tabs">no horizontal tabs</a>.</p>
+<div class="specimen card card--pad">
+<div class="seg" role="group" aria-label="Sample view" data-pick data-shows="switch-demo"><button type="button" value="week" aria-pressed="true">Week</button><button type="button" value="month" aria-pressed="false">Month</button></div>
+<div id="switch-demo"><p data-view="week" style="margin:16px 0 0">Three dinners planned this week.</p><p data-view="month" style="margin:16px 0 0" hidden>Eleven dinners planned this month.</p></div>
+</div>
+</section>
+
+<section class="section" id="opening">
+<h2>Opening a fold</h2>
+<p>A fold opens at once. Only its arrow moves, turning in 150ms.</p>
+<div class="specimen card rows">
+<div class="fold"><h3><button class="row" type="button" aria-expanded="false" aria-controls="motion-fold"><span class="row-text"><b>Under the sink</b></span><span class="quiet">3</span>{{icon down}}</button></h3>
+<div class="fold-panel" id="motion-fold" hidden><ul class="rows"><li class="row">Dish soap</li><li class="row">Sponges</li><li class="row">The good bucket</li></ul></div></div>
+</div>
+</section>
+
+<section class="section" id="asking">
+<h2>Asking a question</h2>
+<ul class="plain-list">
+<li>A question comes in over 200ms with a bounce, and leaves in 150ms without one.</li>
+<li>The safe answer is selected first.</li>
+<li>A tap outside the question does not count as an answer.</li>
+</ul>
+<div class="specimen card card--pad">
+<div class="keys"><button class="key key--outline" type="button" data-open="motion-ask">Clear the list</button></div>
+<p class="quiet" id="motion-ask-said" role="status" style="margin:12px 0 0"></p>
+</div>
+<dialog class="dialog" id="motion-ask" aria-labelledby="motion-ask-title">
+<h3 class="card-title" id="motion-ask-title">Clear the shopping list?</h3>
+<p>All six things come off it, for June and for Theo.</p>
+<div class="dialog-keys"><button class="key key--outline" type="button" data-close="Kept. It was only a sample.">Keep it</button><button class="key key--destructive" type="button" data-close="Cleared. It was only a sample.">Clear the list</button></div>
+</dialog>
+</section>
+
+<section class="section" id="pull">
+<h2>Pulling a page down</h2>
+<p>On an iPhone, with hearth opened from its Home Screen icon, pulling down a main or list page refreshes it. White lines draw the logo in the orange space above the page. When the logo is whole, letting go refreshes.</p>
+<div class="specimen types">
+<div>
+<h3 class="card-title">Try it</h3>
+<p class="quiet">The slider is the finger. Pull as far as you like, then let go.</p>
+<div class="phone pull-phone">
+<div class="pull-page" id="pull-page">
+<div class="pull-space" aria-hidden="true">{{pull 0}}</div>
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Groceries</b><span class="bar-key">{{icon plus}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in"><ul class="card rows"><li class="row"><span class="row-text"><b>Lemons</b><span class="quiet">4</span></span></li><li class="row"><span class="row-text"><b>Brown rice</b><span class="quiet">1 bag</span></span></li><li class="row"><span class="row-text"><b>Yogurt</b><span class="quiet">2 tubs</span></span></li></ul></div>
+</div>
+<div class="tabs" role="group" aria-label="Sample tab bar" data-pick><button type="button" value="today" aria-pressed="false">{{icon today}}Today</button><button type="button" value="kitchen" aria-pressed="true">{{icon kitchen}}Kitchen</button><button type="button" value="household" aria-pressed="false">{{icon household}}Household</button><button type="button" value="messages" aria-pressed="false">{{icon messages}}Messages</button></div>
+</div>
+<label class="field" style="margin-top:20px">How far the finger has gone<input class="range" type="range" id="pull-finger" min="0" max="240" value="0" autocomplete="off"></label>
+<div class="keys" style="margin-top:12px"><button class="key key--outline" type="button" id="pull-let-go">Let go</button><button class="key key--flat" type="button" id="pull-play">Play it</button></div>
+<p class="quiet" id="pull-said" role="status" style="margin:12px 0 0"></p>
+</div>
+<div>
+<h3 class="card-title">The lines, in order</h3>
+<p class="quiet">The outline comes first, then the bar across the top, the bar down the side, and the winding line in the middle. The number under each drawing is how far the finger has gone.</p>
+<ol class="pull-stills"><li><span>{{pull 25}}</span>99px</li><li><span>{{pull 50}}</span>126px</li><li><span>{{pull 75}}</span>153px</li><li><span>{{pull 100}}</span>180px</li></ol>
+</div>
+</div>
+<p class="caption">The sample moves as on a phone 844px tall. <a href="{{root}}page-types/#refresh">Which pages refresh, and when</a>.</p>
+<h3 class="small">While the finger pulls</h3>
+<ul class="plain-list">
+<li>The page moves about half as far as the finger, then less and less, and never more than 340px.</li>
+<li>The four tabs at the foot of the phone stay where they are.</li>
+<li>The logo is 28px, faint at first, in the middle of the orange space.</li>
+<li>The lines start once the finger has gone 72px, just after the whole logo is in sight.</li>
+</ul>
+<h3 class="small">After letting go</h3>
+<ul class="plain-list">
+<li>The page springs back over the logo in about 170ms, goes a little past, and is still by 500ms.</li>
+<li>Nothing refreshes if the finger lets go early or pushes the page back up.</li>
+<li>A refresh shows only when it is slow. After 600ms the emblem in the bar fades to grey and back, 4 seconds a round.</li>
+<li>When the refresh is done, the emblem takes its color back in 150ms.</li>
+</ul>
+<h3 class="small">The orange space</h3>
+<ul class="plain-list">
+<li>In the light look, the space is the orange of a key.</li>
+<li>In the dark look, the space is the darker orange of a key's ledge, where white shows better.</li>
+<li>No words go in the orange space. White on orange is clear enough for a drawing, not for text.</li>
+</ul>
+</section>
+
+<section class="section" id="less-motion">
+<h2>Without motion</h2>
+<p>When a device asks for less motion, everything holds still and every state still shows. Turn on the switch, then go back up and press something.</p>
+<div class="specimen card card--pad"><label class="check"><input type="checkbox" id="still"> Reduce motion on this page</label></div>
+<ul class="specimen plain-list">
+<li>The house, Bing and the empty page drawings follow the device's setting, not this switch.</li>
+<li>A pulled page still follows the finger. Its logo gets brighter as a whole instead of being drawn, and the page goes back at once.</li>
+</ul>
+</section>

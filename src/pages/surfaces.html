@@ -1,0 +1,84 @@
+<section class="section">
+<h2>The edge of a card</h2>
+<p>A card is a sheet of paper glued to plywood. Under the paper are four thin layers: pale, dark, pale, dark. One outline goes around them all. The edge is 7px high, with no blur.</p>
+<div class="specimen card card--pad">
+<svg class="edge-big" viewBox="0 0 600 190" role="img" aria-label="A card's lower edge, enlarged: paper, then four layers of wood, then the outline.">
+<path d="M30 0V146a12 12 0 0 0 12 12H558a12 12 0 0 0 12-12V0" fill="var(--card)" stroke="var(--edge)" stroke-width="4"/>
+<path d="M34 82H566V104H34z" fill="var(--ply-light)"/><path d="M34 104H566V121H34z" fill="var(--ply-dark)"/><path d="M34 121H566V139H34z" fill="var(--ply-light)"/><path d="M34 139H566V146a8 8 0 0 1-8 8H42a8 8 0 0 1-8-8z" fill="var(--ply-dark)"/>
+<path d="M32 80H568" stroke="var(--edge)" stroke-width="4"/>
+</svg>
+<p class="quiet" style="margin:0">This edge is enlarged about twelve times. It is made of hard shadows, so any box can have it without extra markup.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Keys on a ledge</h2>
+<p>A key stands 4px above the card. Press it and it goes down those 4px. Only a main action looks like this.</p>
+<div class="specimen card card--pad key-table">
+<div><span class="key">Save</span><span>Orange, on a darker orange ledge</span></div>
+<div><span class="key key--outline">Not now</span><span>Outline, on a gray ledge</span></div>
+<div><span class="key key--outline is-down">Not now</span><span>Held down, ledge gone</span></div>
+<div><span class="key key--flat">Edit</span><span>Flat, for the small extras</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Corners</h2>
+<p>A card is round where the paper is and nearly square where the plywood is.</p>
+<div class="specimen grid">
+<div><div class="corner" style="border-radius:9px 9px 3px 3px"></div><p class="caption">Card, 9px on top and 3px below</p></div>
+<div><div class="corner" style="border-radius:9px"></div><p class="caption">Keys and fields, 9px</p></div>
+<div><div class="corner" style="border-radius:6px"></div><p class="caption">Badges and swatches, 6px</p></div>
+<div><div class="corner" style="border-radius:10px"></div><p class="caption">Menus and dialogs, 10px</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Heights</h2>
+<p>Each height below is in pixels and drawn at its real size.</p>
+<div class="specimen card card--pad stack">
+<div class="measure"><span>Target</span><b class="count">48</b><i style="height:48px"></i></div>
+<div class="measure"><span>Control</span><b class="count">48</b><i style="height:48px"></i></div>
+<div class="measure"><span>Big key</span><b class="count">52</b><i style="height:52px"></i></div>
+<div class="measure"><span>Row</span><b class="count">56</b><i style="height:56px"></i></div>
+<div class="measure"><span>Bar</span><b class="count">60</b><i style="height:60px"></i></div>
+<div class="measure"><span>Tab bar</span><b class="count">58</b><i style="height:58px"></i></div>
+</div>
+<p class="caption">The height of the bar includes the line under it.</p>
+</section>
+
+<section class="section">
+<h2>Space</h2>
+<p>Every page uses these same few gaps, in pixels, so any two pages line up.</p>
+<div class="specimen card card--pad stack">
+<div class="measure"><span>Page side</span><b class="count">14</b><i style="width:14px"></i></div>
+<div class="measure"><span>Page top</span><b class="count">20</b><i style="width:20px"></i></div>
+<div class="measure"><span>Page foot</span><b class="count">24</b><i style="width:24px"></i></div>
+<div class="measure"><span>Cards</span><b class="count">15</b><i style="width:15px"></i></div>
+<div class="measure"><span>Card top</span><b class="count">14</b><i style="width:14px"></i></div>
+<div class="measure"><span>Card side</span><b class="count">16</b><i style="width:16px"></i></div>
+<div class="measure"><span>Card foot</span><b class="count">16</b><i style="width:16px"></i></div>
+<div class="measure"><span>Keys</span><b class="count">14</b><i style="width:14px"></i></div>
+</div>
+<p class="caption">The 15px between two cards starts below the plywood edge. With the 7px edge, the gap between two sheets of paper looks like 22px.</p>
+</section>
+
+<section class="section">
+<h2>Lines between rows</h2>
+<ul class="plain-list">
+<li>The line between two rows starts and ends with the words, not at the edge of the card.</li>
+<li>In <a href="{{root}}components/#pictured">rows with a picture</a>, the line starts under the words and runs to the edge.</li>
+<li>The tint under a pointer goes all the way across the row. There is always a gap between the tint and the next key.</li>
+</ul>
+<div class="specimen card group">
+<div class="group-head"><p class="card-title">On the shelf</p><span class="quiet">2</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Wood glue</b><span class="quiet">Half a bottle</span></span></li><li class="row"><span class="row-text"><b>Sandpaper</b><span class="quiet">Three sheets</span></span></li></ul>
+<div class="card-end"><span class="key key--large">Add to list</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>The shadow under a menu</h2>
+<p>A menu that opens under the bar lies on top of the page, so it has the only soft shadow. The shadow is 6px down with 12px of blur, in ink at 14 percent.</p>
+<div class="specimen"><div style="padding:16px var(--space-card-x);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow-menu)">A menu, open</div></div>
+</section>

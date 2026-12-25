@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fcf9f3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Component canvas · Design system · hearth</title>
+<meta name="description" content="Every part is on one sheet, and every part works. Drag the sheet around, zoom out, or read it as a list.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="hearth">
+<meta property="og:title" content="Component canvas · Design system · hearth">
+<meta property="og:description" content="Every part is on one sheet, and every part works. Drag the sheet around, zoom out, or read it as a list.">
+<meta property="og:url" content="https://ztfo-mo.github.io/hearth-design/components/">
+<meta property="og:image" content="https://ztfo-mo.github.io/hearth-design/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The hearth design system: a drawing of a house with five numbered notes beside it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ztfo-mo.github.io/hearth-design/assets/og.png">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/parts.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js"></script>
+<script src="../assets/site.js" defer></script>
+<script src="../assets/canvas.js" defer blocking="render"></script>
+</head>
+<body class="sub">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<div class="top-in">
+<a class="home" href="../"><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><svg class="logo" viewBox="0 0 180 44" role="img" aria-label="hearth"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/><path class="mark" d="M52 40H168V44H52Z"/><path class="word" d="M57.64 23.84L57.64 23.84L57.64 36L52 36L52 8.00L57.52 8.00L57.52 19.03Q58.31 17.25 59.59 16.16L59.59 16.16Q61.26 14.73 63.93 14.73L63.93 14.73Q66.11 14.73 67.74 15.68Q69.36 16.63 70.26 18.40Q71.15 20.18 71.15 22.64L71.15 22.64L71.15 36L65.51 36L65.51 23.62Q65.51 21.66 64.51 20.55Q63.50 19.44 61.72 19.44L61.72 19.44Q60.53 19.44 59.60 19.96Q58.67 20.48 58.15 21.46Q57.64 22.43 57.64 23.84ZM85.06 36.41L85.06 36.41Q81.85 36.41 79.52 35.10Q77.19 33.78 75.94 31.36Q74.69 28.93 74.69 25.61L74.69 25.61Q74.69 22.36 75.93 19.91Q77.17 17.47 79.45 16.10Q81.72 14.73 84.78 14.73L84.78 14.73Q86.85 14.73 88.64 15.39Q90.42 16.04 91.77 17.37Q93.13 18.69 93.89 20.68Q94.65 22.68 94.65 25.38L94.65 25.38L94.65 26.96L80.27 26.96Q80.33 28.56 80.89 29.69L80.89 29.69Q81.49 30.93 82.59 31.55Q83.69 32.17 85.16 32.17L85.16 32.17Q86.15 32.17 86.96 31.88Q87.77 31.60 88.34 31.05Q88.92 30.49 89.22 29.69L89.22 29.69L94.33 30.64Q93.82 32.37 92.56 33.68Q91.30 34.99 89.42 35.70Q87.53 36.41 85.06 36.41ZM80.31 23.43L80.31 23.43L89.22 23.43Q89.11 22.38 88.77 21.51L88.77 21.51Q88.26 20.31 87.27 19.64Q86.29 18.97 84.82 18.97L84.82 18.97Q83.37 18.97 82.35 19.65Q81.33 20.33 80.80 21.47L80.80 21.47Q80.40 22.36 80.31 23.43ZM103.98 36.41L103.98 36.41Q101.99 36.41 100.40 35.71Q98.81 35.00 97.90 33.60Q96.99 32.20 96.99 30.12L96.99 30.12Q96.99 28.37 97.64 27.19Q98.29 26.00 99.40 25.29Q100.52 24.57 101.94 24.20Q103.36 23.82 104.92 23.67L104.92 23.67Q106.74 23.48 107.86 23.32Q108.98 23.17 109.49 22.82Q110.01 22.47 110.01 21.79L110.01 21.79L110.01 21.70Q110.01 20.80 109.64 20.18Q109.26 19.56 108.53 19.23Q107.79 18.90 106.72 18.90L106.72 18.90Q105.63 18.90 104.82 19.23Q104.02 19.56 103.51 20.10Q103.00 20.65 102.76 21.32L102.76 21.32L97.59 20.46Q98.13 18.64 99.39 17.36Q100.65 16.08 102.52 15.40Q104.39 14.73 106.72 14.73L106.72 14.73Q108.43 14.73 110.03 15.13Q111.63 15.54 112.90 16.38Q114.16 17.23 114.91 18.58Q115.65 19.93 115.65 21.85L115.65 21.85L115.65 36L110.31 36L110.31 33.09L110.12 33.09Q109.62 34.06 108.77 34.81Q107.93 35.55 106.73 35.98Q105.54 36.41 103.98 36.41ZM105.58 32.45L105.58 32.45Q106.91 32.45 107.92 31.92Q108.92 31.40 109.49 30.49Q110.05 29.59 110.05 28.48L110.05 28.48L110.05 26.21Q109.80 26.40 109.30 26.55Q108.79 26.70 108.17 26.81Q107.55 26.92 106.95 27.02Q106.35 27.11 105.88 27.17L105.88 27.17Q104.84 27.32 104.05 27.66Q103.27 27.99 102.83 28.55Q102.40 29.10 102.40 29.97L102.40 29.97Q102.40 30.78 102.81 31.33Q103.23 31.88 103.93 32.17Q104.64 32.45 105.58 32.45ZM125.71 36L120.07 36L120.07 14.99L125.52 14.99L125.52 18.66L125.75 18.66Q126.33 16.70 127.70 15.70Q129.06 14.71 130.82 14.71L130.82 14.71Q131.26 14.71 131.75 14.76Q132.25 14.80 132.65 14.90L132.65 14.90L132.65 19.93Q132.27 19.80 131.56 19.73Q130.84 19.65 130.20 19.65L130.20 19.65Q128.93 19.65 127.89 20.21Q126.86 20.76 126.29 21.75Q125.71 22.73 125.71 24.05L125.71 24.05L125.71 36ZM141.86 14.99L145.79 14.99L145.79 19.29L141.86 19.29L141.86 29.86Q141.86 30.85 142.31 31.33Q142.75 31.81 143.78 31.81L143.78 31.81Q144.10 31.81 144.68 31.72Q145.27 31.64 145.57 31.57L145.57 31.57L146.37 35.79Q145.44 36.08 144.50 36.19Q143.57 36.30 142.73 36.30L142.73 36.30Q139.57 36.30 137.90 34.76Q136.23 33.22 136.23 30.34L136.23 30.34L136.23 19.29L133.33 19.29L133.33 14.99L136.23 14.99L136.23 9.99L141.86 9.99L141.86 14.99ZM154.71 23.84L154.71 23.84L154.71 36L149.07 36L149.07 8.00L154.60 8.00L154.60 19.03Q155.39 17.25 156.66 16.16L156.66 16.16Q158.34 14.73 161.00 14.73L161.00 14.73Q163.18 14.73 164.81 15.68Q166.44 16.63 167.33 18.40Q168.22 20.18 168.22 22.64L168.22 22.64L168.22 36L162.58 36L162.58 23.62Q162.58 21.66 161.58 20.55Q160.57 19.44 158.79 19.44L158.79 19.44Q157.60 19.44 156.67 19.96Q155.74 20.48 155.23 21.46Q154.71 22.43 154.71 23.84ZM176.67 36.36L176.67 36.36Q175.30 36.36 174.36 35.43Q173.42 34.50 173.42 33.12L173.42 33.12Q173.42 31.75 174.36 30.83Q175.30 29.91 176.67 29.91L176.67 29.91Q178.04 29.91 178.98 30.83Q179.92 31.75 179.92 33.12L179.92 33.12Q179.92 34.50 178.98 35.43Q178.04 36.36 176.67 36.36Z"/></svg><span>Design system</span></a>
+<div class="seg" role="group" aria-label="Colors of this site">
+<button type="button" data-theme-set="light" aria-pressed="true">Light</button>
+<button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+</header>
+<div class="frame">
+<nav class="side" aria-label="Pages">
+<p class="side-name">Start</p>
+<ul>
+<li><a href="../">Overview</a></li>
+</ul>
+<p class="side-name">Foundations</p>
+<ul>
+<li><a href="../color/">Color</a></li>
+<li><a href="../type/">Type</a></li>
+<li><a href="../surfaces/">Surfaces</a></li>
+<li><a href="../icons/">Icons and drawings</a></li>
+<li><a href="../drawing/">How to draw</a></li>
+<li><a href="../motion/">Motion</a></li>
+<li><a href="../voice/">Voice</a></li>
+</ul>
+<p class="side-name">Components</p>
+<ul>
+<li><a href="../components/" aria-current="page">Component canvas</a></li>
+</ul>
+<p class="side-name">Patterns</p>
+<ul>
+<li><a href="../page-types/">Page types</a></li>
+<li><a href="../screens/">Screens</a></li>
+<li><a href="../link-cards/">iMessage cards</a></li>
+</ul>
+<p class="side-foot quiet">Everything shown is sample data.</p>
+</nav>
+<main id="main">
+<p class="kicker">Components</p>
+<h1>Component canvas</h1>
+<p class="lead">Every part is on one sheet, and every part works. Drag the sheet around, zoom out, or read it as a list.</p>
+<ul class="jump">
+<li><a class="text-link" href="#keys">Keys</a></li>
+<li><a class="text-link" href="#badges">Badges</a></li>
+<li><a class="text-link" href="#card">Card</a></li>
+<li><a class="text-link" href="#pictured">Rows with a picture</a></li>
+<li><a class="text-link" href="#greeting">Greeting</a></li>
+<li><a class="text-link" href="#picker">Picker</a></li>
+<li><a class="text-link" href="#segmented">Segmented</a></li>
+<li><a class="text-link" href="#folds">Folds</a></li>
+<li><a class="text-link" href="#steps">Steps</a></li>
+<li><a class="text-link" href="#left">How much is left</a></li>
+<li><a class="text-link" href="#disclosure">Disclosure</a></li>
+<li><a class="text-link" href="#fields">Fields</a></li>
+<li><a class="text-link" href="#progress">Progress</a></li>
+<li><a class="text-link" href="#dialog">Dialog</a></li>
+<li><a class="text-link" href="#links">Links</a></li>
+<li><a class="text-link" href="#tab-bar">Tab bar</a></li>
+<li><a class="text-link" href="#pins">Swatches and pins</a></li>
+<li><a class="text-link" href="#mark">Mark</a></li>
+</ul>
+
+<div class="canvas">
+<div class="scroller" tabindex="0" role="region" aria-label="Component sheet"><div class="sizer"><div class="board">
+
+<section class="panel card" id="keys" tabindex="-1"><h2>Keys <span>9 kinds</span></h2><div class="panel-in">
+<div class="keys"><button class="key" type="button">Save</button><button class="key key--outline" type="button">Not now</button><button class="key key--destructive" type="button">Remove</button></div>
+<div class="keys" style="margin-top:20px"><button class="key key--flat" type="button">Edit</button><button class="key key--ghost" type="button">Skip</button><button class="key key--link" type="button">See all</button></div>
+<div class="keys" style="margin-top:20px"><button class="key key--outline key--small" type="button">Small</button><button class="key key--outline key--icon" type="button" aria-label="Share"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V2.25M5.25 4.75 8 2l2.75 2.75M5 7.5H4.25a1 1 0 0 0-1 1v4.25a1 1 0 0 0 1 1h7.5a1 1 0 0 0 1-1V8.5a1 1 0 0 0-1-1H11"/></svg></button><button class="key" type="button" disabled>Saving</button></div>
+<div style="margin-top:20px"><button class="key key--large" type="button">Large</button></div>
+<p class="quiet">A card has one orange key. Its other keys are outline or flat.</p>
+</div></section>
+
+<section class="panel card" id="badges" tabindex="-1"><h2>Badges <span>6 kinds</span></h2><div class="panel-in">
+<div class="keys"><span class="badge">Weekly</span><span class="badge badge--primary">Today</span><span class="badge badge--outline">Theo</span><span class="badge badge--wait">Waiting</span><span class="badge badge--done">Done</span><span class="badge badge--alert">Late</span></div>
+<p class="quiet">A badge is flat, so it never looks like a key. The word says the state. The filled badge is for today. Its orange is darker than a key's, so the white word is easy to read.</p>
+</div></section>
+
+<section class="panel card" id="card" tabindex="-1"><h2>Card <span>With rows</span></h2><div class="panel-in on-wood">
+<div class="stack">
+<div class="card group">
+<div class="group-head"><p class="card-title">Waiting on you</p><span class="quiet">3</span></div>
+<ul class="rows">
+<li class="row"><span class="row-text"><b>Paint the hall</b><span class="quiet">June asked on Sunday</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li>
+<li class="row"><span class="row-text"><b>Library books</b><span class="quiet">Two days late</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li>
+<li class="row"><span class="row-text"><b>Dinner</b><span class="quiet">Tomato soup and toast</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li>
+</ul>
+<div class="card-end"><span class="key key--large">Answer the first one</span></div>
+</div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Furnace filter</p><span class="badge badge--done">Done</span></div>
+<div class="group-body"><p class="quiet" style="margin:4px 0 0">Changed by Theo</p></div>
+</div>
+</div>
+<p class="quiet">The count or the badge is on the right of the heading. A row is a title and one grey line, 56px high or more. A button that ends the card has a line above it.</p>
+</div></section>
+
+<section class="panel card" id="pictured" tabindex="-1"><h2>Rows with a picture <span>70px high</span></h2><div class="panel-in on-wood">
+<ul class="card rows rows--pictured"><li class="row"><span class="row-picture"><svg aria-hidden="true" width="122" height="67.33" viewBox="6.5 -16.83 56.17 31" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact" fill="currentColor" stroke="currentColor"><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="8.4" opacity="0.037"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="7.51" opacity="0.07"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="6.62" opacity="0.098"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="5.73" opacity="0.129"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="4.84" opacity="0.167"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="3.96" opacity="0.222"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="3.07" opacity="0.311"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="2.18" opacity="0.484"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="1.29" opacity="1"/></g><path d="M30.25 11.61L32.24 11.98L52.59 1.99L50.6 1.62Z" fill="#24262a" opacity="0.12"/><path d="M6.6 -0.53L30.25 11.08L50.6 1.09L26.95 -10.52z" fill="#fffdf8"/><path d="M6.6 0L30.25 11.61L30.25 11.08L6.6 -0.53z" fill="#f4eee0"/><path d="M30.25 11.61L50.6 1.62L50.6 1.09L30.25 11.08z" fill="#dcd2bf"/><g transform="matrix(5.5 2.7 5.5 -2.7 6.6 -0.53)"><path d="M0.3 0.3h3.7v3.1h-3.7z" fill="#86a9ab"/><path d="M.95 .75H3.35V2L2.15 2.95L.95 2Z" fill="none" stroke="#fffdf8" stroke-width="0.13"/><path d="M.95 2H3.35M1.8 .75V1.55H2.5V.75" fill="none" stroke="#fffdf8" stroke-width="0.1"/></g><path d="M41.25 13.77L43.24 14.14L57.54 7.12L55.55 6.75Z" fill="#24262a" opacity="0.12"/><path d="M46.75 4.61L52.25 7.31L55.33 5.8L49.83 3.1z" fill="#b9723a"/><path d="M46.75 5.67L52.25 8.37L52.25 7.31L46.75 4.61z" fill="#fffdf8"/><path d="M52.25 8.37L55.33 6.86L55.33 5.8L52.25 7.31z" fill="#dcd2bf"/><path d="M43.12 6.4L48.62 9.1L51.7 7.58L46.2 4.88z" fill="#8c9a5b"/><path d="M43.12 7.45L48.62 10.15L48.62 9.1L43.12 6.4z" fill="#fffdf8"/><path d="M48.62 10.15L51.7 8.64L51.7 7.58L48.62 9.1z" fill="#dcd2bf"/><path d="M39.49 8.18L44.99 10.88L48.07 9.37L42.57 6.67z" fill="#f7c27a"/><path d="M39.49 9.23L44.99 11.93L44.99 10.88L39.49 8.18z" fill="#fffdf8"/><path d="M44.99 11.93L48.07 10.42L48.07 9.37L44.99 10.88z" fill="#dcd2bf"/><path d="M35.86 9.96L41.36 12.66L44.44 11.15L38.94 8.45z" fill="#6c9093"/><path d="M35.86 11.02L41.36 13.72L41.36 12.66L35.86 9.96z" fill="#fffdf8"/><path d="M41.36 13.72L44.44 12.2L44.44 11.15L41.36 12.66z" fill="#dcd2bf"/><ellipse cx="58.41" cy="3.19" rx="4.28" ry="2.1" fill="#24262a" opacity="0.12"/><path d="M51.27 -5.49V2.43A4.28 2.1 0 0 0 59.83 2.43V-5.49z" fill="#ece5d6"/><path d="M57.05 -5.49V4.4A4.28 2.1 0 0 0 59.83 2.43V-5.49z" fill="#dcd2bf"/><ellipse cx="55.55" cy="-5.49" rx="4.28" ry="2.1" fill="#f4eee0"/><ellipse cx="55.55" cy="-5.49" rx="3.34" ry="1.64" fill="#5b5854"/><path d="M55.28 -5.89L54.18 -15.82" fill="none" stroke="#8a5227" stroke-width="2"/><path d="M55.82 -5.08L56.93 -11.65" fill="none" stroke="#6c9093" stroke-width="2"/><path d="M16.5 -1.56L18.7 -1.95" fill="none" stroke="#26282b" stroke-width="1.6"/><path d="M18.7 -1.95L20.52 -2.29" fill="none" stroke="#d9b98a" stroke-width="3"/><path d="M20.52 -2.29L37.95 -5.73" fill="none" stroke="#f26a1b" stroke-width="3.2"/><path d="M37.95 -5.73L40.15 -6.12" fill="none" stroke="#b1ada6" stroke-width="3.2"/></svg></span><span class="row-text"><b>Pick a paint color</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li><li class="row"><span class="row-picture"><svg aria-hidden="true" width="122" height="114.98" viewBox="13.67 -27.67 40.67 38.33" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact" fill="currentColor" stroke="currentColor"><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="8.4" opacity="0.037"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="7.51" opacity="0.07"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="6.62" opacity="0.098"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="5.73" opacity="0.129"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="4.84" opacity="0.167"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="3.96" opacity="0.222"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="3.07" opacity="0.311"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="2.18" opacity="0.484"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="1.29" opacity="1"/></g><path d="M34.65 9.45L41.83 10.79L54.48 4.58L47.3 3.24Z" fill="#24262a" opacity="0.12"/><path d="M14.3 -0.54L34.65 9.45L47.3 3.24L26.95 -6.75Z" fill="#6b3f1f"/><path d="M26.95 -6.75L47.3 3.24L47.3 -7.32L26.95 -17.31Z" fill="#8a5227"/><path d="M14.3 -0.54L26.95 -6.75L26.95 -17.31L14.3 -11.1Z" fill="#6b3f1f"/><path d="M23.1 -20.52L28.6 -17.82L33 -19.98L27.5 -22.68z" fill="#fffdf8"/><path d="M23.1 -4.02L28.6 -1.32L28.6 -17.82L23.1 -20.52z" fill="#f4eee0"/><path d="M28.6 -1.32L33 -3.48L33 -19.98L28.6 -17.82z" fill="#dcd2bf"/><g transform="matrix(5.5 2.7 0 -6.6 23.1 -4.02)"><path d="M0 1.25h1v0.55h-1z" fill="#86a9ab"/></g><g transform="matrix(5.5 -2.7 0 -6.6 28.6 -1.32)"><path d="M0 1.25h0.8v0.55h-0.8z" fill="#6c9093"/></g><path d="M23.1 -20.52L28.6 -17.82L30.8 -22.2L25.3 -24.9Z" fill="#86a9ab"/><path d="M28.6 -17.82L33 -19.98L30.8 -22.2Z" fill="#6c9093"/><g transform="translate(36.85 -8.01) scale(0.85)"><path transform="rotate(-46)" d="M0 0C-4.08 -4.8 -2.88 -9.6 0 -12C2.88 -9.6 4.08 -4.8 0 0Z" fill="#66773f"/><path transform="rotate(44)" d="M0 0C-4.08 -4.8 -2.88 -9.6 0 -12C2.88 -9.6 4.08 -4.8 0 0Z" fill="#4f6135"/><path transform="rotate(-20)" d="M0 0C-5.44 -6.4 -3.84 -12.8 0 -16C3.84 -12.8 5.44 -6.4 0 0Z" fill="#7a8a4c"/><path transform="rotate(22)" d="M0 0C-5.1 -6 -3.6 -12 0 -15C3.6 -12 5.1 -6 0 0Z" fill="#5f6f3c"/><path transform="rotate(2)" d="M0 0C-6.12 -7.2 -4.32 -14.4 0 -18C4.32 -14.4 6.12 -7.2 0 0Z" fill="#6f7f45"/></g><g transform="translate(28.05 -9.57)"><circle r="4.4" fill="#f26a1b"/><path d="M1.3-4.2A4.4 4.4 0 0 1 1.3 4.2A7 7 0 0 0 1.3-4.2Z" fill="#c65716"/></g><path d="M29.15 -8.19L34.1 -5.76L39.05 -8.19L34.1 -10.62z" fill="#d9b98a"/><path d="M29.15 1.71L34.1 4.14L34.1 -5.76L29.15 -8.19z" fill="#c4a272"/><path d="M34.1 4.14L39.05 1.71L39.05 -8.19L34.1 -5.76z" fill="#a97f4c"/><path d="M14.3 -0.54L34.65 9.45L34.65 -1.11L14.3 -11.1Z" fill="#b9723a"/><path d="M34.65 9.45L47.3 3.24L47.3 -7.32L34.65 -1.11Z" fill="#8a5227"/><path d="M14.3 -11.1L34.65 -1.11L47.3 -7.32L26.95 -17.31L14.3 -11.1" fill="none" stroke="#d9b98a" stroke-width="1"/><g transform="matrix(5.5 2.7 0 -6.6 14.3 -0.54)"><path d="M0 0.48h3.7v0.08h-3.7z" fill="#8a5227"/><path d="M0 1h3.7v0.08h-3.7z" fill="#8a5227"/></g><g transform="matrix(5.5 -2.7 0 -6.6 34.65 9.45)"><path d="M0 0.48h2.3v0.08h-2.3z" fill="#6b3f1f"/><path d="M0 1h2.3v0.08h-2.3z" fill="#6b3f1f"/></g><path d="M20.35 -14.07L21.18 -24.22L24.2 -26.37L36.85 -20.16L39.88 -15.05L40.7 -4.08" fill="none" stroke="#8a5227" stroke-width="2.6"/></svg></span><span class="row-text"><b>Order the bike rack</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+<ul class="card rows rows--swatches" style="margin-top:20px"><li class="row"><span class="chip" style="background:#b9c4b0"></span><span class="row-text"><b>Garden gate</b><span class="quiet">Hallway</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li><li class="row"><span class="chip" style="border-style:dashed"></span><span class="row-text"><b>No swatch yet</b><span class="quiet">Porch</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+<p class="quiet">A drawing in a row is 56px and a color is 44px. The line between rows starts under the words.</p>
+</div></section>
+
+<section class="panel card" id="greeting" tabindex="-1"><h2>Greeting <span>122px high</span></h2><div class="panel-in on-wood">
+<div class="greeting"><div><p class="greeting-title">Good morning</p><p class="quiet">Wednesday, March 10</p><p>Nothing planned today</p></div><div class="stands-in"><svg aria-hidden="true" width="87.94" height="98" viewBox="0 -32 40.83 45.5" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact-page" fill="currentColor" stroke="currentColor"><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="8.4" opacity="0.037"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="7.51" opacity="0.07"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="6.62" opacity="0.098"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="5.73" opacity="0.129"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="4.84" opacity="0.167"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="3.96" opacity="0.222"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="3.07" opacity="0.311"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="2.18" opacity="0.484"/><path d="M0 0L27.5 13.5L40.15 7.29L12.65 -6.21Z" stroke-width="1.29" opacity="1"/></g><path d="M7.7 -25.26L31.9 -13.38L38.5 -16.62L14.3 -28.5z" fill="#f4eee0"/><path d="M7.7 -2.16L31.9 9.72L31.9 -13.38L7.7 -25.26z" fill="#ece5d6"/><path d="M31.9 9.72L38.5 6.48L38.5 -16.62L31.9 -13.38z" fill="#dcd2bf"/><g transform="matrix(5.5 2.7 0 -6.6 7.7 -2.16)"><path d="M0 1.15h0.7v0.07h-0.7z" fill="#b9ac93"/><path d="M3.7 1.15h0.7v0.07h-0.7z" fill="#b9ac93"/><path d="M0 2.3h0.7v0.07h-0.7z" fill="#b9ac93"/><path d="M3.7 2.3h0.7v0.07h-0.7z" fill="#b9ac93"/><path d="M0.7 0h3v2.6h-3z" fill="#26282b"/><path d="M1.05 0.2h2.3v0.34h-2.3z" fill="#8a5227"/><g class="scene-moves scene-glow"><path d="M1.2 .54C1.3 .85 1.6 .95 1.85 .82C2.05 1.08 2.5 1.05 2.65 .8C2.9 .9 3.1 .75 3.2 .54z" fill="#c65716"/><path d="M1.75 .54C1.85 .76 2.55 .76 2.7 .54z" fill="#f2a64a"/></g></g><path d="M4.68 -27.77L32.17 -14.27L40.7 -18.46L13.2 -31.96z" fill="#d9b98a"/><path d="M4.68 -25.39L32.17 -11.89L32.17 -14.27L4.68 -27.77z" fill="#b9723a"/><path d="M32.17 -11.89L40.7 -16.08L40.7 -18.46L32.17 -14.27z" fill="#8a5227"/><path d="M0 -1.58L27.5 11.92L33.55 8.95L6.05 -4.55z" fill="#d8cfbe"/><path d="M0 0L27.5 13.5L27.5 11.92L0 -1.58z" fill="#cbc1ae"/><path d="M27.5 13.5L33.55 10.53L33.55 8.95L27.5 11.92z" fill="#b9ae99"/></svg></div></div>
+<p class="quiet">The greeting sits right on the wood, at the top of Today and Kitchen. <a class="text-link" href="../screens/#greeting">What the greeting shows</a></p>
+</div></section>
+
+<section class="panel card" id="picker" tabindex="-1"><h2>Picker <span>In place of tabs</span></h2><div class="panel-in on-wood">
+<div class="card bar-picker"><details class="picker" data-shows="picker-demo"><summary class="bar"><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b>House</b><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></summary>
+<ul class="rows" role="group" aria-label="Showing" data-pick><li><button class="row" type="button" value="house" aria-pressed="true">House</button></li><li><button class="row" type="button" value="upkeep" aria-pressed="false">Upkeep</button></li><li><button class="row" type="button" value="projects" aria-pressed="false">Projects</button></li><li><button class="row" type="button" value="pets" aria-pressed="false">Pets</button></li><li><button class="row" type="button" value="family" aria-pressed="false">Family</button></li></ul></details><span class="bar-end"><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></span></div>
+<div class="card card--pad" id="picker-demo" style="margin-top:24px"><span data-view="house">Kitchen tap drips</span><span data-view="upkeep" hidden>Clean the gutters this month</span><span data-view="projects" hidden>Shelves for the hall</span><span data-view="pets" hidden>Wash the dog blanket</span><span data-view="family" hidden>June has piano on Wednesday</span></div>
+<p class="quiet">When a page has parts, the name in the <a class="text-link" href="../page-types/#bar">bar</a> is the switch. Tap the name and the parts open under the bar, stacked. The bar is 60px high with its line.</p>
+<details class="picker card" style="margin-top:20px"><summary class="row"><span class="row-text"><span class="quiet">Repairs</span><b>All of them</b></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></summary>
+<ul class="rows" role="group" aria-label="Repairs" data-pick><li><button class="row" type="button" value="all" aria-pressed="true">All of them</button></li><li><button class="row" type="button" value="indoors" aria-pressed="false">Indoors</button></li><li><button class="row" type="button" value="outdoors" aria-pressed="false">Outdoors</button></li></ul></details>
+<p class="quiet">To filter a list on the page, use a row that opens the same way. <a class="text-link" href="#no-tabs">Why not tabs</a></p>
+</div></section>
+
+<section class="panel card" id="segmented" tabindex="-1"><h2>Segmented <span>Calendar only</span></h2><div class="panel-in">
+<div class="seg" role="group" aria-label="Sample calendar view" data-pick><button type="button" value="week" aria-pressed="true">Week</button><button type="button" value="month" aria-pressed="false">Month</button></div>
+<p class="quiet">This switch is for two short words that will stay two. For any other choice, use a <a class="text-link" href="#picker">picker</a>.</p>
+</div></section>
+
+<section class="panel card" id="folds" tabindex="-1"><h2>Folds <span>Rows that open</span></h2><div>
+<div class="fold"><h3><button class="row" type="button" aria-expanded="true" aria-controls="fold-pantry"><span class="row-text"><b>Pantry</b></span><span class="quiet">3</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></button></h3><div class="fold-panel" id="fold-pantry"><ul class="rows"><li class="row">Rice</li><li class="row">Olive oil</li><li class="row">Two kinds of beans</li></ul></div></div>
+<div class="fold"><h3><button class="row" type="button" aria-expanded="false" aria-controls="fold-freezer"><span class="row-text"><b>Freezer</b></span><span class="quiet">2</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></button></h3><div class="fold-panel" id="fold-freezer" hidden><ul class="rows"><li class="row">Peas</li><li class="row">Soup from Sunday</li></ul></div></div>
+</div></section>
+
+<section class="panel card" id="steps" tabindex="-1"><h2>Steps <span>Tap one that is open</span></h2><div class="panel-in">
+<ol class="steps"><li class="is-done">Buy two brackets</li><li class="steps-open"><button class="step-tap" type="button" aria-pressed="false">Paint the rail</button><p class="step-said" hidden>You marked this done. hearth will close it.</p></li><li class="steps-open"><button class="step-tap" type="button" aria-pressed="false">Try the rail once it is dry</button><p class="step-said" hidden>You marked this done. hearth will close it.</p></li></ol>
+<p class="quiet">The whole line is the button, 48px high or more. A second tap undoes the first. A closed step is only words.</p>
+</div></section>
+
+<section class="panel card" id="left" tabindex="-1"><h2>How much is left <span>3 states</span></h2><div class="panel-in on-wood">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Rice</b></span><span class="state" data-state="Have" data-name="Rice"><button class="key key--outline key--small" type="button" aria-label="Rice: Have. Change it">Have</button><span class="state-choices" role="group" aria-label="How much rice is left" hidden><button class="key key--small" type="button" value="Have" aria-pressed="true">Have</button><button class="key key--outline key--small" type="button" value="Low" aria-pressed="false">Low</button><button class="key key--outline key--small" type="button" value="Out" aria-pressed="false">Out</button></span></span></li><li class="row"><span class="row-text"><b>Olive oil</b></span><span class="state" data-state="Low" data-name="Olive oil"><button class="key key--outline key--small" type="button" aria-label="Olive oil: Low. Change it">Low</button><span class="state-choices" role="group" aria-label="How much olive oil is left" hidden><button class="key key--outline key--small" type="button" value="Have" aria-pressed="false">Have</button><button class="key key--small" type="button" value="Low" aria-pressed="true">Low</button><button class="key key--outline key--small" type="button" value="Out" aria-pressed="false">Out</button></span></span></li><li class="row"><span class="row-text"><b>Eggs</b></span><span class="state" data-state="Out" data-name="Eggs"><button class="key key--outline key--small" type="button" aria-label="Eggs: Out. Change it">Out</button><span class="state-choices" role="group" aria-label="How many eggs are left" hidden><button class="key key--outline key--small" type="button" value="Have" aria-pressed="false">Have</button><button class="key key--outline key--small" type="button" value="Low" aria-pressed="false">Low</button><button class="key key--small" type="button" value="Out" aria-pressed="true">Out</button></span></span></li></ul>
+<p class="quiet">One key says how much is left. A tap opens the three choices in its place, and picking one closes them.</p>
+</div></section>
+
+<section class="panel card" id="disclosure" tabindex="-1"><h2>Disclosure <span>One extra detail</span></h2><div class="panel-in">
+<details class="disclosure"><summary>Why this one <span aria-hidden="true">+</span></summary><div>It fits the old frame, and the hinge is on the side June asked for.</div></details>
+</div></section>
+
+<section class="panel card" id="fields" tabindex="-1"><h2>Fields <span>48px high</span></h2><div class="panel-in stack">
+<label class="field">What needs fixing<input class="input" type="text" placeholder="Kitchen tap drips" autocomplete="off"></label>
+<label class="field">Anything else <small>Optional</small><textarea class="input" rows="3" autocomplete="off"></textarea></label>
+<label class="check"><input type="checkbox" checked> Tell Theo when it is done</label>
+<label class="check"><input type="checkbox"> Keep the old part</label>
+<p class="quiet">The label stays above the box. Nothing typed here is kept or sent.</p>
+</div></section>
+
+<section class="panel card" id="progress" tabindex="-1"><h2>Progress <span>Words first</span></h2><div class="panel-in">
+<p class="card-title" style="margin:0 0 12px">3 of 4 rooms painted</p>
+<div class="ruler"><span style="width:75%"></span></div>
+</div></section>
+
+<section class="panel card" id="dialog" tabindex="-1"><h2>Alert dialog <span>Only when it matters</span></h2><div class="panel-in">
+<div class="keys"><button class="key key--outline" type="button" data-open="sheet-ask">Remove the repair</button></div>
+<p class="quiet" id="sheet-ask-said" role="status"></p>
+</div></section>
+
+<section class="panel card" id="links" tabindex="-1"><h2>Links <span>2 kinds</span></h2><div class="panel-in">
+<p style="margin:0">Read <a class="text-link" href="#keys">how keys work</a> in a line of text.</p>
+<p><a class="text-link text-link--name" href="#card">Kitchen tap</a></p>
+</div></section>
+
+<section class="panel card" id="tab-bar" tabindex="-1"><h2>Tab bar <span>58px high</span></h2><div>
+<div class="tabs" role="group" aria-label="Sample tab bar" data-pick><button type="button" value="today" aria-pressed="true"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12a7.5 7.5 0 1 1-15 0a7.5 7.5 0 1 1 15 0M12 7.6V12L15 13.8"/></svg>Today</button><button type="button" value="kitchen" aria-pressed="false"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11.5H19.5A7.5 7.5 0 0 1 4.5 11.5ZM12 4.5V7.8M8.6 5.6V7.8M15.4 5.6V7.8"/></svg>Kitchen</button><button type="button" value="household" aria-pressed="false"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 10.8L12 4.5L19.5 10.8V19.5H4.5ZM10 19.5V14.5H14V19.5"/></svg>Household</button><button type="button" value="messages" aria-pressed="false"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5H19V15.5H11.5L8 18.8V15.5H5ZM9 10.5H15"/></svg>Messages</button></div>
+<p class="quiet" style="margin:0;padding:16px var(--space-card-x)">The tab bar holds the app's four places, at the foot of the phone. Never use it for choices on a page.</p>
+</div></section>
+
+<section class="panel card" id="pins" tabindex="-1"><h2>Swatches and pins <span>For pictures</span></h2><div class="panel-in">
+<div class="keys"><span class="chip" style="background:#b9c4b0"></span><span class="chip" style="background:#a9bccb"></span><span class="chip" style="background:#d99f86"></span><span class="pin">1</span><span class="pin is-on">2</span><span class="pin">3</span></div>
+<p class="quiet">A swatch or pin is always next to a list that has the names.</p>
+</div></section>
+
+<section class="panel card" id="mark" tabindex="-1"><h2>Mark <span>40px high</span></h2><div class="panel-in">
+<div style="display:grid;gap:24px;justify-items:start"><svg class="logo" viewBox="0 0 180 44" role="img" aria-label="hearth"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/><path class="mark" d="M52 40H168V44H52Z"/><path class="word" d="M57.64 23.84L57.64 23.84L57.64 36L52 36L52 8.00L57.52 8.00L57.52 19.03Q58.31 17.25 59.59 16.16L59.59 16.16Q61.26 14.73 63.93 14.73L63.93 14.73Q66.11 14.73 67.74 15.68Q69.36 16.63 70.26 18.40Q71.15 20.18 71.15 22.64L71.15 22.64L71.15 36L65.51 36L65.51 23.62Q65.51 21.66 64.51 20.55Q63.50 19.44 61.72 19.44L61.72 19.44Q60.53 19.44 59.60 19.96Q58.67 20.48 58.15 21.46Q57.64 22.43 57.64 23.84ZM85.06 36.41L85.06 36.41Q81.85 36.41 79.52 35.10Q77.19 33.78 75.94 31.36Q74.69 28.93 74.69 25.61L74.69 25.61Q74.69 22.36 75.93 19.91Q77.17 17.47 79.45 16.10Q81.72 14.73 84.78 14.73L84.78 14.73Q86.85 14.73 88.64 15.39Q90.42 16.04 91.77 17.37Q93.13 18.69 93.89 20.68Q94.65 22.68 94.65 25.38L94.65 25.38L94.65 26.96L80.27 26.96Q80.33 28.56 80.89 29.69L80.89 29.69Q81.49 30.93 82.59 31.55Q83.69 32.17 85.16 32.17L85.16 32.17Q86.15 32.17 86.96 31.88Q87.77 31.60 88.34 31.05Q88.92 30.49 89.22 29.69L89.22 29.69L94.33 30.64Q93.82 32.37 92.56 33.68Q91.30 34.99 89.42 35.70Q87.53 36.41 85.06 36.41ZM80.31 23.43L80.31 23.43L89.22 23.43Q89.11 22.38 88.77 21.51L88.77 21.51Q88.26 20.31 87.27 19.64Q86.29 18.97 84.82 18.97L84.82 18.97Q83.37 18.97 82.35 19.65Q81.33 20.33 80.80 21.47L80.80 21.47Q80.40 22.36 80.31 23.43ZM103.98 36.41L103.98 36.41Q101.99 36.41 100.40 35.71Q98.81 35.00 97.90 33.60Q96.99 32.20 96.99 30.12L96.99 30.12Q96.99 28.37 97.64 27.19Q98.29 26.00 99.40 25.29Q100.52 24.57 101.94 24.20Q103.36 23.82 104.92 23.67L104.92 23.67Q106.74 23.48 107.86 23.32Q108.98 23.17 109.49 22.82Q110.01 22.47 110.01 21.79L110.01 21.79L110.01 21.70Q110.01 20.80 109.64 20.18Q109.26 19.56 108.53 19.23Q107.79 18.90 106.72 18.90L106.72 18.90Q105.63 18.90 104.82 19.23Q104.02 19.56 103.51 20.10Q103.00 20.65 102.76 21.32L102.76 21.32L97.59 20.46Q98.13 18.64 99.39 17.36Q100.65 16.08 102.52 15.40Q104.39 14.73 106.72 14.73L106.72 14.73Q108.43 14.73 110.03 15.13Q111.63 15.54 112.90 16.38Q114.16 17.23 114.91 18.58Q115.65 19.93 115.65 21.85L115.65 21.85L115.65 36L110.31 36L110.31 33.09L110.12 33.09Q109.62 34.06 108.77 34.81Q107.93 35.55 106.73 35.98Q105.54 36.41 103.98 36.41ZM105.58 32.45L105.58 32.45Q106.91 32.45 107.92 31.92Q108.92 31.40 109.49 30.49Q110.05 29.59 110.05 28.48L110.05 28.48L110.05 26.21Q109.80 26.40 109.30 26.55Q108.79 26.70 108.17 26.81Q107.55 26.92 106.95 27.02Q106.35 27.11 105.88 27.17L105.88 27.17Q104.84 27.32 104.05 27.66Q103.27 27.99 102.83 28.55Q102.40 29.10 102.40 29.97L102.40 29.97Q102.40 30.78 102.81 31.33Q103.23 31.88 103.93 32.17Q104.64 32.45 105.58 32.45ZM125.71 36L120.07 36L120.07 14.99L125.52 14.99L125.52 18.66L125.75 18.66Q126.33 16.70 127.70 15.70Q129.06 14.71 130.82 14.71L130.82 14.71Q131.26 14.71 131.75 14.76Q132.25 14.80 132.65 14.90L132.65 14.90L132.65 19.93Q132.27 19.80 131.56 19.73Q130.84 19.65 130.20 19.65L130.20 19.65Q128.93 19.65 127.89 20.21Q126.86 20.76 126.29 21.75Q125.71 22.73 125.71 24.05L125.71 24.05L125.71 36ZM141.86 14.99L145.79 14.99L145.79 19.29L141.86 19.29L141.86 29.86Q141.86 30.85 142.31 31.33Q142.75 31.81 143.78 31.81L143.78 31.81Q144.10 31.81 144.68 31.72Q145.27 31.64 145.57 31.57L145.57 31.57L146.37 35.79Q145.44 36.08 144.50 36.19Q143.57 36.30 142.73 36.30L142.73 36.30Q139.57 36.30 137.90 34.76Q136.23 33.22 136.23 30.34L136.23 30.34L136.23 19.29L133.33 19.29L133.33 14.99L136.23 14.99L136.23 9.99L141.86 9.99L141.86 14.99ZM154.71 23.84L154.71 23.84L154.71 36L149.07 36L149.07 8.00L154.60 8.00L154.60 19.03Q155.39 17.25 156.66 16.16L156.66 16.16Q158.34 14.73 161.00 14.73L161.00 14.73Q163.18 14.73 164.81 15.68Q166.44 16.63 167.33 18.40Q168.22 20.18 168.22 22.64L168.22 22.64L168.22 36L162.58 36L162.58 23.62Q162.58 21.66 161.58 20.55Q160.57 19.44 158.79 19.44L158.79 19.44Q157.60 19.44 156.67 19.96Q155.74 20.48 155.23 21.46Q154.71 22.43 154.71 23.84ZM176.67 36.36L176.67 36.36Q175.30 36.36 174.36 35.43Q173.42 34.50 173.42 33.12L173.42 33.12Q173.42 31.75 174.36 30.83Q175.30 29.91 176.67 29.91L176.67 29.91Q178.04 29.91 178.98 30.83Q179.92 31.75 179.92 33.12L179.92 33.12Q179.92 34.50 178.98 35.43Q178.04 36.36 176.67 36.36Z"/></svg><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg></div>
+<p class="quiet">The mark is orange. It is white only in the orange space above a <a href="../motion/#pull">pulled page</a>. The word next to the mark is the color of the text.</p>
+</div></section>
+
+</div></div></div>
+<div class="controls" role="group" aria-label="Move around the sheet" hidden>
+<button class="key key--flat key--icon" type="button" data-step="-1" aria-label="Previous part"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></button>
+<button class="key key--flat key--icon only-board" type="button" data-zoom="out" aria-label="Zoom out">-</button>
+<button class="key key--flat only-board" type="button" data-zoom="reset" aria-label="Back to full size">100%</button>
+<button class="key key--flat key--icon only-board" type="button" data-zoom="in" aria-label="Zoom in">+</button>
+<button class="key key--flat key--icon" type="button" data-step="1" aria-label="Next part"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>
+<button class="key key--flat" type="button" data-canvas="board" aria-pressed="false">Board</button>
+<button class="key key--flat" type="button" data-canvas="list" aria-pressed="true">List</button>
+</div>
+</div>
+
+<section class="section" id="no-tabs">
+<h2>No horizontal tabs</h2>
+<ul class="plain-list">
+<li>Never put choices side by side in a row that has to grow. That rules out tabs, a switch between parts and a strip of filters.</li>
+<li>Labels get longer and more get added, until a row of tabs scrolls sideways and hides some of them.</li>
+</ul>
+<h3 class="small">Use instead</h3>
+<ul class="plain-list">
+<li>Use stacked rows when each choice has its own page.</li>
+<li>Use <a class="text-link text-link--name" href="#folds">folds</a> when sections can open in place.</li>
+<li>Use a <a class="text-link text-link--name" href="#picker">picker</a> when one of several choices is on.</li>
+</ul>
+<h3 class="small">The one exception</h3>
+<p>The calendar has a switch for Week and Month, because they are two short words that will stay two.</p>
+</section>
+
+<dialog class="dialog" id="sheet-ask" aria-labelledby="sheet-ask-title">
+<h3 class="card-title" id="sheet-ask-title">Remove the tap repair?</h3>
+<p>The notes and the two photos go with it. This cannot be undone.</p>
+<div class="dialog-keys"><button class="key key--outline" type="button" data-close="Kept. It was only a sample.">Keep it</button><button class="key key--destructive" type="button" data-close="Removed. It was only a sample.">Remove</button></div>
+</dialog>
+<p class="foot quiet">Bench, the design system of hearth. The household on these pages is invented.</p>
+</main>
+</div>
+<p class="sr" id="said" role="status"></p>
+</body>
+</html>

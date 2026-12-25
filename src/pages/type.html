@@ -1,0 +1,53 @@
+<section class="section">
+<h2>The font</h2>
+<p>The font is Avenir Next, which Apple devices already have. Other devices use their own system font. No font file is sent, so there is nothing to wait for.</p>
+<div class="specimen card card--pad"><p style="margin:0;font-size:clamp(2rem,1rem + 5vw,4rem);line-height:1.1;font-weight:600;letter-spacing:-0.025em;overflow-wrap:anywhere">Soup, screws and Sunday</p></div>
+</section>
+
+<section class="section">
+<h2>Nine sizes</h2>
+<ul class="plain-list">
+<li>Sizes are set in rem, so they grow with the reader's own text setting.</li>
+<li>No text is smaller than 13px, and only the names in the tab bar are that small.</li>
+<li>The two lines of a row sit close together, at a line height of 1.35.</li>
+</ul>
+<ul class="specimen card rows">
+<li class="row style-row"><p style="font-size:var(--type-title);line-height:1.18;font-weight:600;letter-spacing:var(--tracking-title)">Title, 32</p><button class="key key--outline key--small" type="button" data-copy="--type-title" aria-label="Copy --type-title">Copy</button><span class="quiet">Not used on any screen. The name of a page is in the bar</span></li>
+<li class="row style-row"><p style="font-size:var(--type-heading);font-weight:600;letter-spacing:var(--tracking-title)">Heading, 26</p><button class="key key--outline key--small" type="button" data-copy="--type-heading" aria-label="Copy --type-heading">Copy</button><span class="quiet">A part of a page</span></li>
+<li class="row style-row"><p style="font-size:var(--type-word);font-weight:600">Word, 22</p><button class="key key--outline key--small" type="button" data-copy="--type-word" aria-label="Copy --type-word">Copy</button><span class="quiet">One word or figure that stands alone</span></li>
+<li class="row style-row"><p style="font-size:var(--type-card-title);font-weight:600;letter-spacing:var(--tracking-title)">Card title, 19</p><button class="key key--outline key--small" type="button" data-copy="--type-card-title" aria-label="Copy --type-card-title">Copy</button><span class="quiet">The first line of a card, and the name in the bar</span></li>
+<li class="row style-row"><p style="font-size:var(--type-button);font-weight:600">Button, 18</p><button class="key key--outline key--small" type="button" data-copy="--type-button" aria-label="Copy --type-button">Copy</button><span class="quiet">The big key on a card</span></li>
+<li class="row style-row"><p style="font-size:var(--type-body)">Body, 16</p><button class="key key--outline key--small" type="button" data-copy="--type-body" aria-label="Copy --type-body">Copy</button><span class="quiet">Everything you read</span></li>
+<li class="row style-row"><p style="font-size:var(--type-small)">Small, 15</p><button class="key key--outline key--small" type="button" data-copy="--type-small" aria-label="Copy --type-small">Copy</button><span class="quiet">The second line of a row</span></li>
+<li class="row style-row"><p style="font-size:var(--type-label);font-weight:600">Label, 14</p><button class="key key--outline key--small" type="button" data-copy="--type-label" aria-label="Copy --type-label">Copy</button><span class="quiet">Badges</span></li>
+<li class="row style-row"><p style="font-size:var(--type-tab);font-weight:600">Tab, 13</p><button class="key key--outline key--small" type="button" data-copy="--type-tab" aria-label="Copy --type-tab">Copy</button><span class="quiet">The names in the tab bar</span></li>
+</ul>
+</section>
+
+<section class="section">
+<h2>Large figures</h2>
+<p>When a figure is the point, it is set large. All digits are the same width, so a list of figures lines up.</p>
+<div class="specimen card readouts">
+<div><b>Saturday</b><span class="quiet">June 6</span></div>
+<div><b>$84.20</b><span class="quiet">Groceries, sample total</span></div>
+<div><b>5 of 8</b><span class="quiet">Boxes packed</span></div>
+</div>
+</section>
+
+<section class="section">
+<h2>No words on pictures</h2>
+<p>A word printed on a drawing is too small on a phone, and a screen reader misses it. Put a number on the picture and the words in a list next to it.</p>
+<div class="specimen grid">
+<div class="card" style="overflow:hidden"><div class="picture">
+<img src="{{root}}assets/house.svg" width="1200" height="857" loading="lazy" alt="The house drawing with three numbered pins.">
+<span class="pin" style="left:40%;top:41%" aria-hidden="true">1</span>
+<span class="pin" style="left:23.6%;top:66.5%" aria-hidden="true">2</span>
+<span class="pin" style="left:63%;top:70%" aria-hidden="true">3</span>
+</div></div>
+<ol class="card rows">
+<li class="row"><span class="pin" aria-hidden="true">1</span><b style="font-weight:500">Roof</b></li>
+<li class="row"><span class="pin" aria-hidden="true">2</span><b style="font-weight:500">Front window</b></li>
+<li class="row"><span class="pin" aria-hidden="true">3</span><b style="font-weight:500">Fence</b></li>
+</ol>
+</div>
+</section>

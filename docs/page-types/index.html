@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fcf9f3">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Page types · Design system · hearth</title>
+<meta name="description" content="Every screen has one slim bar, always in the same order. Five types of page decide what goes in it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="hearth">
+<meta property="og:title" content="Page types · Design system · hearth">
+<meta property="og:description" content="Every screen has one slim bar, always in the same order. Five types of page decide what goes in it.">
+<meta property="og:url" content="https://ztfo-mo.github.io/hearth-design/page-types/">
+<meta property="og:image" content="https://ztfo-mo.github.io/hearth-design/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The hearth design system: a drawing of a house with five numbered notes beside it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ztfo-mo.github.io/hearth-design/assets/og.png">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/parts.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js"></script>
+<script src="../assets/site.js" defer></script>
+</head>
+<body class="sub">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+<div class="top-in">
+<a class="home" href="../"><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><svg class="logo" viewBox="0 0 180 44" role="img" aria-label="hearth"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/><path class="mark" d="M52 40H168V44H52Z"/><path class="word" d="M57.64 23.84L57.64 23.84L57.64 36L52 36L52 8.00L57.52 8.00L57.52 19.03Q58.31 17.25 59.59 16.16L59.59 16.16Q61.26 14.73 63.93 14.73L63.93 14.73Q66.11 14.73 67.74 15.68Q69.36 16.63 70.26 18.40Q71.15 20.18 71.15 22.64L71.15 22.64L71.15 36L65.51 36L65.51 23.62Q65.51 21.66 64.51 20.55Q63.50 19.44 61.72 19.44L61.72 19.44Q60.53 19.44 59.60 19.96Q58.67 20.48 58.15 21.46Q57.64 22.43 57.64 23.84ZM85.06 36.41L85.06 36.41Q81.85 36.41 79.52 35.10Q77.19 33.78 75.94 31.36Q74.69 28.93 74.69 25.61L74.69 25.61Q74.69 22.36 75.93 19.91Q77.17 17.47 79.45 16.10Q81.72 14.73 84.78 14.73L84.78 14.73Q86.85 14.73 88.64 15.39Q90.42 16.04 91.77 17.37Q93.13 18.69 93.89 20.68Q94.65 22.68 94.65 25.38L94.65 25.38L94.65 26.96L80.27 26.96Q80.33 28.56 80.89 29.69L80.89 29.69Q81.49 30.93 82.59 31.55Q83.69 32.17 85.16 32.17L85.16 32.17Q86.15 32.17 86.96 31.88Q87.77 31.60 88.34 31.05Q88.92 30.49 89.22 29.69L89.22 29.69L94.33 30.64Q93.82 32.37 92.56 33.68Q91.30 34.99 89.42 35.70Q87.53 36.41 85.06 36.41ZM80.31 23.43L80.31 23.43L89.22 23.43Q89.11 22.38 88.77 21.51L88.77 21.51Q88.26 20.31 87.27 19.64Q86.29 18.97 84.82 18.97L84.82 18.97Q83.37 18.97 82.35 19.65Q81.33 20.33 80.80 21.47L80.80 21.47Q80.40 22.36 80.31 23.43ZM103.98 36.41L103.98 36.41Q101.99 36.41 100.40 35.71Q98.81 35.00 97.90 33.60Q96.99 32.20 96.99 30.12L96.99 30.12Q96.99 28.37 97.64 27.19Q98.29 26.00 99.40 25.29Q100.52 24.57 101.94 24.20Q103.36 23.82 104.92 23.67L104.92 23.67Q106.74 23.48 107.86 23.32Q108.98 23.17 109.49 22.82Q110.01 22.47 110.01 21.79L110.01 21.79L110.01 21.70Q110.01 20.80 109.64 20.18Q109.26 19.56 108.53 19.23Q107.79 18.90 106.72 18.90L106.72 18.90Q105.63 18.90 104.82 19.23Q104.02 19.56 103.51 20.10Q103.00 20.65 102.76 21.32L102.76 21.32L97.59 20.46Q98.13 18.64 99.39 17.36Q100.65 16.08 102.52 15.40Q104.39 14.73 106.72 14.73L106.72 14.73Q108.43 14.73 110.03 15.13Q111.63 15.54 112.90 16.38Q114.16 17.23 114.91 18.58Q115.65 19.93 115.65 21.85L115.65 21.85L115.65 36L110.31 36L110.31 33.09L110.12 33.09Q109.62 34.06 108.77 34.81Q107.93 35.55 106.73 35.98Q105.54 36.41 103.98 36.41ZM105.58 32.45L105.58 32.45Q106.91 32.45 107.92 31.92Q108.92 31.40 109.49 30.49Q110.05 29.59 110.05 28.48L110.05 28.48L110.05 26.21Q109.80 26.40 109.30 26.55Q108.79 26.70 108.17 26.81Q107.55 26.92 106.95 27.02Q106.35 27.11 105.88 27.17L105.88 27.17Q104.84 27.32 104.05 27.66Q103.27 27.99 102.83 28.55Q102.40 29.10 102.40 29.97L102.40 29.97Q102.40 30.78 102.81 31.33Q103.23 31.88 103.93 32.17Q104.64 32.45 105.58 32.45ZM125.71 36L120.07 36L120.07 14.99L125.52 14.99L125.52 18.66L125.75 18.66Q126.33 16.70 127.70 15.70Q129.06 14.71 130.82 14.71L130.82 14.71Q131.26 14.71 131.75 14.76Q132.25 14.80 132.65 14.90L132.65 14.90L132.65 19.93Q132.27 19.80 131.56 19.73Q130.84 19.65 130.20 19.65L130.20 19.65Q128.93 19.65 127.89 20.21Q126.86 20.76 126.29 21.75Q125.71 22.73 125.71 24.05L125.71 24.05L125.71 36ZM141.86 14.99L145.79 14.99L145.79 19.29L141.86 19.29L141.86 29.86Q141.86 30.85 142.31 31.33Q142.75 31.81 143.78 31.81L143.78 31.81Q144.10 31.81 144.68 31.72Q145.27 31.64 145.57 31.57L145.57 31.57L146.37 35.79Q145.44 36.08 144.50 36.19Q143.57 36.30 142.73 36.30L142.73 36.30Q139.57 36.30 137.90 34.76Q136.23 33.22 136.23 30.34L136.23 30.34L136.23 19.29L133.33 19.29L133.33 14.99L136.23 14.99L136.23 9.99L141.86 9.99L141.86 14.99ZM154.71 23.84L154.71 23.84L154.71 36L149.07 36L149.07 8.00L154.60 8.00L154.60 19.03Q155.39 17.25 156.66 16.16L156.66 16.16Q158.34 14.73 161.00 14.73L161.00 14.73Q163.18 14.73 164.81 15.68Q166.44 16.63 167.33 18.40Q168.22 20.18 168.22 22.64L168.22 22.64L168.22 36L162.58 36L162.58 23.62Q162.58 21.66 161.58 20.55Q160.57 19.44 158.79 19.44L158.79 19.44Q157.60 19.44 156.67 19.96Q155.74 20.48 155.23 21.46Q154.71 22.43 154.71 23.84ZM176.67 36.36L176.67 36.36Q175.30 36.36 174.36 35.43Q173.42 34.50 173.42 33.12L173.42 33.12Q173.42 31.75 174.36 30.83Q175.30 29.91 176.67 29.91L176.67 29.91Q178.04 29.91 178.98 30.83Q179.92 31.75 179.92 33.12L179.92 33.12Q179.92 34.50 178.98 35.43Q178.04 36.36 176.67 36.36Z"/></svg><span>Design system</span></a>
+<div class="seg" role="group" aria-label="Colors of this site">
+<button type="button" data-theme-set="light" aria-pressed="true">Light</button>
+<button type="button" data-theme-set="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+</header>
+<div class="frame">
+<nav class="side" aria-label="Pages">
+<p class="side-name">Start</p>
+<ul>
+<li><a href="../">Overview</a></li>
+</ul>
+<p class="side-name">Foundations</p>
+<ul>
+<li><a href="../color/">Color</a></li>
+<li><a href="../type/">Type</a></li>
+<li><a href="../surfaces/">Surfaces</a></li>
+<li><a href="../icons/">Icons and drawings</a></li>
+<li><a href="../drawing/">How to draw</a></li>
+<li><a href="../motion/">Motion</a></li>
+<li><a href="../voice/">Voice</a></li>
+</ul>
+<p class="side-name">Components</p>
+<ul>
+<li><a href="../components/">Component canvas</a></li>
+</ul>
+<p class="side-name">Patterns</p>
+<ul>
+<li><a href="../page-types/" aria-current="page">Page types</a></li>
+<li><a href="../screens/">Screens</a></li>
+<li><a href="../link-cards/">iMessage cards</a></li>
+</ul>
+<p class="side-foot quiet">Everything shown is sample data.</p>
+</nav>
+<main id="main">
+<p class="kicker">Patterns</p>
+<h1>Page types</h1>
+<p class="lead">Every screen has one slim bar, always in the same order. Five types of page decide what goes in it.</p>
+<nav aria-label="On this page"><ul class="jump">
+<li><a class="text-link" href="#bar">The bar</a></li>
+<li><a class="text-link" href="#types">The five types</a></li>
+<li><a class="text-link" href="#cards">What goes in a card</a></li>
+<li><a class="text-link" href="#adding">Adding to a list</a></li>
+<li><a class="text-link" href="#parts">Parts of a place</a></li>
+<li><a class="text-link" href="#refresh">Staying up to date</a></li>
+<li><a class="text-link" href="#stays">What stays in place</a></li>
+</ul></nav>
+<section class="section" id="bar">
+<h2>The bar</h2>
+<p>Every signed-in screen has the same bar: one row, 60px high with its line. It stays on top while the page scrolls.</p>
+<div class="specimen phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">Pantry</b><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+</div>
+<p class="caption">The order never changes: back, emblem, name, action (here a plus), search, profile.</p>
+<ul class="plain-list">
+<li>A part the screen has no use for is left out. Nothing takes its place.</li>
+<li>The emblem is in every bar, 24px high and without the word. A tap on it goes to Today.</li>
+<li>The name is a word or two, always on one line. No big heading or explanation goes under it.</li>
+<li>On a page about one thing, the bar says what kind of thing it is, such as Recipe or Appliance. The thing's own name is the title of the first card, in full.</li>
+<li>A bar has at most one action, an icon or one short word, and it is for the whole page. An action for one card stays in that card.</li>
+</ul>
+</section>
+
+<section class="section" id="types">
+<h2>The five types</h2>
+<p>There are five types of page: main, list, detail, form and tool. A few screens have no bar at all.</p>
+<p>Pick the type first. It decides the bar, the tabs at the foot and where the action goes.</p>
+<div class="specimen types">
+
+<div>
+<h3 class="card-title">Main</h3>
+<p class="quiet">One of the four places in the tab bar. It has no way back.</p>
+<p class="quiet">What needs someone comes first, open. Rows or folds follow. Today and Kitchen start with <a href="../screens/#greeting">a greeting</a>.</p>
+<div class="phone">
+<div class="bar"><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">Today</b><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6H19.5V19.5H4.5ZM4.5 10.5H19.5M8.5 4V8M15.5 4V8"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Good morning</p><p class="quiet">Wednesday, March 10</p><p>Groceries come 4 to 6 PM</p></div><div class="stands-in"><svg aria-hidden="true" width="103.98" height="98" viewBox="13.67 -27.67 40.67 38.33" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact-page" fill="currentColor" stroke="currentColor"><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="8.4" opacity="0.037"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="7.51" opacity="0.07"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="6.62" opacity="0.098"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="5.73" opacity="0.129"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="4.84" opacity="0.167"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="3.96" opacity="0.222"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="3.07" opacity="0.311"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="2.18" opacity="0.484"/><path d="M13.75 -0.27L35.2 10.26L48.95 3.51L27.5 -7.02Z" stroke-width="1.29" opacity="1"/></g><path d="M34.65 9.45L41.83 10.79L54.48 4.58L47.3 3.24Z" fill="#24262a" opacity="0.12"/><path d="M14.3 -0.54L34.65 9.45L47.3 3.24L26.95 -6.75Z" fill="#6b3f1f"/><path d="M26.95 -6.75L47.3 3.24L47.3 -7.32L26.95 -17.31Z" fill="#8a5227"/><path d="M14.3 -0.54L26.95 -6.75L26.95 -17.31L14.3 -11.1Z" fill="#6b3f1f"/><path d="M23.1 -20.52L28.6 -17.82L33 -19.98L27.5 -22.68z" fill="#fffdf8"/><path d="M23.1 -4.02L28.6 -1.32L28.6 -17.82L23.1 -20.52z" fill="#f4eee0"/><path d="M28.6 -1.32L33 -3.48L33 -19.98L28.6 -17.82z" fill="#dcd2bf"/><g transform="matrix(5.5 2.7 0 -6.6 23.1 -4.02)"><path d="M0 1.25h1v0.55h-1z" fill="#86a9ab"/></g><g transform="matrix(5.5 -2.7 0 -6.6 28.6 -1.32)"><path d="M0 1.25h0.8v0.55h-0.8z" fill="#6c9093"/></g><path d="M23.1 -20.52L28.6 -17.82L30.8 -22.2L25.3 -24.9Z" fill="#86a9ab"/><path d="M28.6 -17.82L33 -19.98L30.8 -22.2Z" fill="#6c9093"/><g transform="translate(36.85 -8.01) scale(0.85)"><path transform="rotate(-46)" d="M0 0C-4.08 -4.8 -2.88 -9.6 0 -12C2.88 -9.6 4.08 -4.8 0 0Z" fill="#66773f"/><path transform="rotate(44)" d="M0 0C-4.08 -4.8 -2.88 -9.6 0 -12C2.88 -9.6 4.08 -4.8 0 0Z" fill="#4f6135"/><path transform="rotate(-20)" d="M0 0C-5.44 -6.4 -3.84 -12.8 0 -16C3.84 -12.8 5.44 -6.4 0 0Z" fill="#7a8a4c"/><path transform="rotate(22)" d="M0 0C-5.1 -6 -3.6 -12 0 -15C3.6 -12 5.1 -6 0 0Z" fill="#5f6f3c"/><path transform="rotate(2)" d="M0 0C-6.12 -7.2 -4.32 -14.4 0 -18C4.32 -14.4 6.12 -7.2 0 0Z" fill="#6f7f45"/></g><g transform="translate(28.05 -9.57)"><circle r="4.4" fill="#f26a1b"/><path d="M1.3-4.2A4.4 4.4 0 0 1 1.3 4.2A7 7 0 0 0 1.3-4.2Z" fill="#c65716"/></g><path d="M29.15 -8.19L34.1 -5.76L39.05 -8.19L34.1 -10.62z" fill="#d9b98a"/><path d="M29.15 1.71L34.1 4.14L34.1 -5.76L29.15 -8.19z" fill="#c4a272"/><path d="M34.1 4.14L39.05 1.71L39.05 -8.19L34.1 -5.76z" fill="#a97f4c"/><path d="M14.3 -0.54L34.65 9.45L34.65 -1.11L14.3 -11.1Z" fill="#b9723a"/><path d="M34.65 9.45L47.3 3.24L47.3 -7.32L34.65 -1.11Z" fill="#8a5227"/><path d="M14.3 -11.1L34.65 -1.11L47.3 -7.32L26.95 -17.31L14.3 -11.1" fill="none" stroke="#d9b98a" stroke-width="1"/><g transform="matrix(5.5 2.7 0 -6.6 14.3 -0.54)"><path d="M0 0.48h3.7v0.08h-3.7z" fill="#8a5227"/><path d="M0 1h3.7v0.08h-3.7z" fill="#8a5227"/></g><g transform="matrix(5.5 -2.7 0 -6.6 34.65 9.45)"><path d="M0 0.48h2.3v0.08h-2.3z" fill="#6b3f1f"/><path d="M0 1h2.3v0.08h-2.3z" fill="#6b3f1f"/></g><path d="M20.35 -14.07L21.18 -24.22L24.2 -26.37L36.85 -20.16L39.88 -15.05L40.7 -4.08" fill="none" stroke="#8a5227" stroke-width="2.6"/></svg></div></div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Waiting on you</p><span class="quiet">3</span></div>
+<ul class="rows rows--pictured"><li class="row"><span class="row-picture"><svg aria-hidden="true" width="122" height="67.33" viewBox="6.5 -16.83 56.17 31" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact" fill="currentColor" stroke="currentColor"><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="8.4" opacity="0.037"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="7.51" opacity="0.07"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="6.62" opacity="0.098"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="5.73" opacity="0.129"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="4.84" opacity="0.167"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="3.96" opacity="0.222"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="3.07" opacity="0.311"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="2.18" opacity="0.484"/><path d="M5.5 0L38.5 16.2L62.7 4.32L29.7 -11.88Z" stroke-width="1.29" opacity="1"/></g><path d="M30.25 11.61L32.24 11.98L52.59 1.99L50.6 1.62Z" fill="#24262a" opacity="0.12"/><path d="M6.6 -0.53L30.25 11.08L50.6 1.09L26.95 -10.52z" fill="#fffdf8"/><path d="M6.6 0L30.25 11.61L30.25 11.08L6.6 -0.53z" fill="#f4eee0"/><path d="M30.25 11.61L50.6 1.62L50.6 1.09L30.25 11.08z" fill="#dcd2bf"/><g transform="matrix(5.5 2.7 5.5 -2.7 6.6 -0.53)"><path d="M0.3 0.3h3.7v3.1h-3.7z" fill="#86a9ab"/><path d="M.95 .75H3.35V2L2.15 2.95L.95 2Z" fill="none" stroke="#fffdf8" stroke-width="0.13"/><path d="M.95 2H3.35M1.8 .75V1.55H2.5V.75" fill="none" stroke="#fffdf8" stroke-width="0.1"/></g><path d="M41.25 13.77L43.24 14.14L57.54 7.12L55.55 6.75Z" fill="#24262a" opacity="0.12"/><path d="M46.75 4.61L52.25 7.31L55.33 5.8L49.83 3.1z" fill="#b9723a"/><path d="M46.75 5.67L52.25 8.37L52.25 7.31L46.75 4.61z" fill="#fffdf8"/><path d="M52.25 8.37L55.33 6.86L55.33 5.8L52.25 7.31z" fill="#dcd2bf"/><path d="M43.12 6.4L48.62 9.1L51.7 7.58L46.2 4.88z" fill="#8c9a5b"/><path d="M43.12 7.45L48.62 10.15L48.62 9.1L43.12 6.4z" fill="#fffdf8"/><path d="M48.62 10.15L51.7 8.64L51.7 7.58L48.62 9.1z" fill="#dcd2bf"/><path d="M39.49 8.18L44.99 10.88L48.07 9.37L42.57 6.67z" fill="#f7c27a"/><path d="M39.49 9.23L44.99 11.93L44.99 10.88L39.49 8.18z" fill="#fffdf8"/><path d="M44.99 11.93L48.07 10.42L48.07 9.37L44.99 10.88z" fill="#dcd2bf"/><path d="M35.86 9.96L41.36 12.66L44.44 11.15L38.94 8.45z" fill="#6c9093"/><path d="M35.86 11.02L41.36 13.72L41.36 12.66L35.86 9.96z" fill="#fffdf8"/><path d="M41.36 13.72L44.44 12.2L44.44 11.15L41.36 12.66z" fill="#dcd2bf"/><ellipse cx="58.41" cy="3.19" rx="4.28" ry="2.1" fill="#24262a" opacity="0.12"/><path d="M51.27 -5.49V2.43A4.28 2.1 0 0 0 59.83 2.43V-5.49z" fill="#ece5d6"/><path d="M57.05 -5.49V4.4A4.28 2.1 0 0 0 59.83 2.43V-5.49z" fill="#dcd2bf"/><ellipse cx="55.55" cy="-5.49" rx="4.28" ry="2.1" fill="#f4eee0"/><ellipse cx="55.55" cy="-5.49" rx="3.34" ry="1.64" fill="#5b5854"/><path d="M55.28 -5.89L54.18 -15.82" fill="none" stroke="#8a5227" stroke-width="2"/><path d="M55.82 -5.08L56.93 -11.65" fill="none" stroke="#6c9093" stroke-width="2"/><path d="M16.5 -1.56L18.7 -1.95" fill="none" stroke="#26282b" stroke-width="1.6"/><path d="M18.7 -1.95L20.52 -2.29" fill="none" stroke="#d9b98a" stroke-width="3"/><path d="M20.52 -2.29L37.95 -5.73" fill="none" stroke="#f26a1b" stroke-width="3.2"/><path d="M37.95 -5.73L40.15 -6.12" fill="none" stroke="#b1ada6" stroke-width="3.2"/></svg></span><span class="row-text"><b>Pick a paint color for the hallway</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li><li class="row"><span class="row-picture"><svg aria-hidden="true" width="122" height="74.5" viewBox="8.17 -19.33 49.67 30.33" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact" fill="currentColor" stroke="currentColor"><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="8.4" opacity="0.037"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="7.51" opacity="0.07"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="6.62" opacity="0.098"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="5.73" opacity="0.129"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="4.84" opacity="0.167"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="3.96" opacity="0.222"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="3.07" opacity="0.311"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="2.18" opacity="0.484"/><path d="M5.5 0L37.4 15.66L59.4 4.86L27.5 -10.8Z" stroke-width="1.29" opacity="1"/></g><path d="M30.25 10.53L33.44 11.12L44.44 5.72L41.25 5.13Z" fill="#24262a" opacity="0.12"/><path d="M8.25 -2.12L30.25 8.68L41.25 3.28L19.25 -7.52z" fill="#d9b98a"/><path d="M8.25 -0.27L30.25 10.53L30.25 8.68L8.25 -2.12z" fill="#b9723a"/><path d="M30.25 10.53L41.25 5.13L41.25 3.28L30.25 8.68z" fill="#8a5227"/><g transform="matrix(5.5 2.7 5.5 -2.7 8.25 -2.12)"><circle cx="3.65" cy="1.7" r="0.13" fill="#8a5227"/></g><g transform="translate(18.43 -3.18)"><path d="M0 0L8.75 1.99Q12.15 4.19 8.75 6.99Z" fill="#f26a1b"/><path d="M0 0L9.95 5.19L8.75 6.99Z" fill="#c65716"/></g><g transform="translate(28.33 1.16) rotate(105) scale(0.55)"><path d="M0 0C-4-5-3-12-1-14C1-10 1-5 0 0zM0 0C1-6 4-11 6-12C6-7 4-3 0 0z" fill="#66773f"/></g><path d="M10.98 -2.5V-1.71A1.94 0.95 0 0 0 14.86 -1.71V-2.5z" fill="#f26a1b"/><path d="M13.6 -2.5V-0.82A1.94 0.95 0 0 0 14.86 -1.71V-2.5z" fill="#c65716"/><ellipse cx="12.92" cy="-2.5" rx="1.94" ry="0.95" fill="#f2a64a"/><path d="M14.09 -0.35V0.45A2.14 1.05 0 0 0 18.37 0.45V-0.35z" fill="#f26a1b"/><path d="M16.97 -0.35V1.43A2.14 1.05 0 0 0 18.37 0.45V-0.35z" fill="#c65716"/><ellipse cx="16.23" cy="-0.35" rx="2.14" ry="1.05" fill="#f2a64a"/><path d="M20.08 2.21L27.78 5.99L29.7 5.04L23.65 2.07Z" fill="#dfe2e4"/><path d="M28.88 5.05L34.92 8.02" fill="none" stroke="#26282b" stroke-width="2.6"/><ellipse cx="49.39" cy="2.21" rx="8.56" ry="4.2" fill="#24262a" opacity="0.12"/><path d="M39.66 -0.24V1.08A5.44 2.67 0 0 0 50.54 1.08V-0.24z" fill="#86a9ab"/><path d="M47 -0.24V3.59A5.44 2.67 0 0 0 50.54 1.08V-0.24z" fill="#6c9093"/><ellipse cx="45.1" cy="-0.24" rx="5.44" ry="2.67" fill="#b3cbca"/><g transform="translate(45.1 -9.48)"><path d="M-9.6 0C-9.2 6-6 9.77 0 11.37C6 9.77 9.2 6 9.6 0Z" fill="#86a9ab"/><path d="M3.4 0C3.6 6 2.4 9.77 0 11.37C6 9.77 9.2 6 9.6 0Z" fill="#6c9093"/><ellipse rx="9.6" ry="4.7" fill="#b3cbca"/><ellipse cy="0.4" rx="8.1" ry="3.8" fill="#f4eee0"/></g><path d="M44 -9.15L52.25 -18.03" fill="none" stroke="#a97f4c" stroke-width="2.4"/></svg></span><span class="row-text"><b>Swap Thursday's dinner</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li><li class="row"><span class="row-picture"><svg aria-hidden="true" width="122" height="56.74" viewBox="6 -11.5 54.83 25.5" stroke-linecap="round" stroke-linejoin="round" class="stands"><g class="contact" fill="currentColor" stroke="currentColor"><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="8.4" opacity="0.037"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="7.51" opacity="0.07"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="6.62" opacity="0.098"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="5.73" opacity="0.129"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="4.84" opacity="0.167"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="3.96" opacity="0.222"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="3.07" opacity="0.311"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="2.18" opacity="0.484"/><path d="M5.5 0L37.4 15.66L61.6 3.78L29.7 -11.88Z" stroke-width="1.29" opacity="1"/></g><g transform="matrix(5.5 2.7 5.5 -2.7 0 0)"><path d="M2.6 2.4H6.2V4.9H2.6z" fill="#24262a" opacity="0.1"/></g><path d="M26.95 -0.93L47.3 9.06L60.5 2.58L40.15 -7.41z" fill="#d9b98a"/><path d="M26.95 -0.27L47.3 9.72L47.3 9.06L26.95 -0.93z" fill="#c4a272"/><path d="M47.3 9.72L60.5 3.24L60.5 2.58L47.3 9.06z" fill="#a97f4c"/><g transform="matrix(5.5 2.7 5.5 -2.7 26.95 -0.93)"><path d="M0 2.4L1.85 1L3.7 2.4" fill="none" stroke="#a97f4c" stroke-width="0.08"/></g><path d="M23.1 7.98L24.7 8.28L46.15 -2.25L44.55 -2.55Z" fill="#24262a" opacity="0.12"/><path d="M6.05 -0.92L23.1 7.45L44.55 -3.08L27.5 -11.45z" fill="#fffdf8"/><path d="M6.05 -0.39L23.1 7.98L23.1 7.45L6.05 -0.92z" fill="#f4eee0"/><path d="M23.1 7.98L44.55 -2.55L44.55 -3.08L23.1 7.45z" fill="#dcd2bf"/><g transform="matrix(5.5 2.7 5.5 -2.7 6.05 -0.92)"><path d="M0.35 3.2h1.5v0.3h-1.5z" fill="#86a9ab"/><g><path d="M0.35 2.6h0.3v0.3h-0.3z" fill="#b9ae99"/><path d="M0.42 2.67h0.16v0.16h-0.16z" fill="#fffdf8"/><path d="M0.9 2.7h1.8v0.09h-1.8z" fill="#d3c8b2"/></g><g><path d="M0.35 2.05h0.3v0.3h-0.3z" fill="#b9ae99"/><path d="M0.42 2.12h0.16v0.16h-0.16z" fill="#fffdf8"/><path d="M0.9 2.15h1.4v0.09h-1.4z" fill="#d3c8b2"/></g><g><path d="M0.35 1.5h0.3v0.3h-0.3z" fill="#b9ae99"/><path d="M0.42 1.57h0.16v0.16h-0.16z" fill="#fffdf8"/><path d="M0.9 1.6h1.65v0.09h-1.65z" fill="#d3c8b2"/></g><path d="M0.35 0.45h1.7v0.05h-1.7z" fill="#5b5854"/><path d="M.5 .6Q.75 1.1 .9 .65T1.25 .7T1.75 .7" fill="none" stroke="#26282b" stroke-width="0.07"/></g><ellipse cx="40.62" cy="11.11" rx="5.83" ry="2.86" fill="#24262a" opacity="0.12"/><path d="M31.57 7.62V10.26A5.83 2.86 0 0 0 43.23 10.26V7.62z" fill="#26282b"/><path d="M39.44 7.62V12.95A5.83 2.86 0 0 0 43.23 10.26V7.62z" fill="#1f2023"/><ellipse cx="37.4" cy="7.62" rx="5.83" ry="2.86" fill="#55575a"/><path d="M35.46 2.01V7.62A1.94 0.95 0 0 0 39.34 7.62V2.01z" fill="#b9723a"/><path d="M38.08 2.01V8.51A1.94 0.95 0 0 0 39.34 7.62V2.01z" fill="#8a5227"/><ellipse cx="37.4" cy="2.01" rx="1.94" ry="0.95" fill="#d9b98a"/><path d="M33.71 -0.96V2.34A3.69 1.81 0 0 0 41.09 2.34V-0.96z" fill="#b9723a"/><path d="M38.69 -0.96V4.04A3.69 1.81 0 0 0 41.09 2.34V-0.96z" fill="#8a5227"/><ellipse cx="37.4" cy="-0.96" rx="3.69" ry="1.81" fill="#d9b98a"/><path d="M18.98 2.21L20.9 1.55" fill="none" stroke="#b1ada6" stroke-width="1.8"/><path d="M20.9 1.55L34.1 -5.04" fill="none" stroke="#f26a1b" stroke-width="3"/><path d="M34.1 -5.04L37.13 -6.55" fill="none" stroke="#26282b" stroke-width="3"/></svg></span><span class="row-text"><b>Plan the spring garden</b><span class="row-line"><span class="quiet">12 questions</span></span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+<div class="card-end"><span class="key key--large">Review 3 decisions</span></div>
+</div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b></span><span class="quiet">2</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></li><li class="row"><span class="row-text"><b>Marked done</b></span><span class="quiet">4</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></li></ul>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">List</h3>
+<p class="quiet">Many of one kind. The bar has a plus when things can be added.</p>
+<p class="quiet">The list starts right under the bar. A long list starts with a find field or one filter row.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">Groceries</b><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Lemons</b><span class="quiet">4</span></span></li><li class="row"><span class="row-text"><b>Brown rice</b><span class="quiet">1 bag</span></span></li><li class="row"><span class="row-text"><b>Yogurt</b><span class="quiet">2 tubs</span></span></li><li class="row"><span class="row-text"><b>Coffee</b><span class="quiet">1 bag</span></span></li></ul>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Detail</h3>
+<p class="quiet">One thing. The bar says its kind and has at most one quiet action, such as sharing a link.</p>
+<p class="quiet">The order on the page is always the same:</p>
+<ol class="plain-list quiet">
+<li>A summary card with the full name, a badge at the right when something is due, and up to three short facts. An appliance, a system or a paint has <a href="../screens/#record-picture">its drawing or color</a> at the left.</li>
+<li>What comes next, and one main action.</li>
+<li>One card of folds.</li>
+</ol>
+<div class="phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">Appliance</b><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 10V2.25M5.25 4.75 8 2l2.75 2.75M5 7.5H4.25a1 1 0 0 0-1 1v4.25a1 1 0 0 0 1 1h7.5a1 1 0 0 0 1-1V8.5a1 1 0 0 0-1-1H11"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Water heater</p></div>
+<div class="facts-pictured"><svg viewBox="0 0 96 96" aria-hidden="true"><g transform="translate(28.65 80.5) scale(1.76)"><path d="M2.44 -2.31V0A8.56 4.2 0 0 0 19.56 0V-2.31z" fill="#96928c"/><path d="M14 -2.31V3.95A8.56 4.2 0 0 0 19.56 0V-2.31z" fill="#7a7772"/><ellipse cx="11" cy="-2.31" rx="8.56" ry="4.2" fill="#b1ada6"/><path d="M2.44 -30.03V-2.31A8.56 4.2 0 0 0 19.56 -2.31V-30.03z" fill="#ece5d6"/><path d="M14 -30.03V1.64A8.56 4.2 0 0 0 19.56 -2.31V-30.03z" fill="#dcd2bf"/><ellipse cx="11" cy="-30.03" rx="8.56" ry="4.2" fill="#f4eee0"/><path d="M13.06 -35.97V-30.03A1.24 0.61 0 0 0 15.54 -30.03V-35.97z" fill="#b9723a"/><path d="M14.73 -35.97V-29.46A1.24 0.61 0 0 0 15.54 -30.03V-35.97z" fill="#8a5227"/><ellipse cx="14.3" cy="-35.97" rx="1.24" ry="0.61" fill="#d9b98a"/><path d="M5.91 -35.97V-30.03A1.24 0.61 0 0 0 8.39 -30.03V-35.97z" fill="#86a9ab"/><path d="M7.58 -35.97V-29.46A1.24 0.61 0 0 0 8.39 -30.03V-35.97z" fill="#6c9093"/><ellipse cx="7.15" cy="-35.97" rx="1.24" ry="0.61" fill="#b3cbca"/><g transform="matrix(5.5 2.7 0 -6.6 4.68 -4.96)"><rect width="0.8" height="0.9" fill="#24262a"/><rect x="0.25" y="0.3" width="0.3" height="0.3" fill="#f26a1b"/></g></g></svg><dl class="facts"><div><dt>Where</dt><dd>Garage</dd></div><div><dt>Heats with</dt><dd>Gas</dd></div><div><dt>Installed</dt><dd>Last spring</dd></div></dl></div>
+<div class="next-line"><b>Flush the tank</b><span class="badge badge--wait">Friday</span></div>
+<div class="card-end"><span class="key key--large">Mark done</span></div>
+</div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Upkeep</b></span><span class="quiet">2</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></li><li class="row"><span class="row-text"><b>Papers</b></span><span class="quiet">1</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></li><li class="row"><span class="row-text"><b>History</b></span><span class="quiet">6</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></li></ul>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Form</h3>
+<p class="quiet">Anything filled in on a page of its own. The bar has only back, emblem and name, and there are no tabs at the foot.</p>
+<p class="quiet">All the fields are in one card, and Save is pinned at the bottom. A questionnaire says "3 of 12" where the action goes.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">New recipe</b></div>
+<div class="phone-in">
+<div class="card card--pad stack">
+<label class="field">Name<input class="input" type="text" value="Lentil soup" autocomplete="off"></label>
+<label class="field">Serves<input class="input" type="text" value="4" autocomplete="off"></label>
+<label class="field">Ingredients<textarea class="input" rows="3" placeholder="One per line" autocomplete="off"></textarea></label>
+</div>
+</div>
+<div class="phone-foot"><span class="key key--large">Save recipe</span></div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Tool: the calendar</h3>
+<p class="quiet">A tool is a screen that is used, not read.</p>
+<p class="quiet">In the calendar, the month is the name in the bar and Today is the action. An appointment comes first on its day, with its time under it.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">March</b><span class="bar-word">Today</span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<div class="phone-in">
+<div class="turn"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><div class="seg"><span class="is-on">Week</span><span>Month</span></div><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></span></div>
+<div class="card card--pad"><div class="week"><i>S</i><i>M</i><i>T</i><i>W</i><i>T</i><i>F</i><i>S</i><span>7</span><span>8</span><span>9</span><b>10</b><span>11</span><span>12</span><span>13</span></div></div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Wednesday</p><span class="quiet">2</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Eye check</b><span class="quiet">10:15 to 11:00 AM</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li><li class="row"><span class="row-text"><b>Tomato pasta</b><span class="quiet">Dinner</span></span></li></ul>
+</div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Tool: search</h3>
+<p class="quiet">The search field floats just under the bar, ready to type in. Results scroll under it.</p>
+<p class="quiet">Results change with each letter, so there is no button. Each kind of result has its own card.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">Search</b><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<div class="search-float"><input class="input" type="text" value="filter" aria-label="Sample search" autocomplete="off"></div>
+<div class="phone-in">
+<div class="card group">
+<div class="group-head"><p class="card-title">Upkeep</p><span class="quiet">1</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Change the air filter</b><span class="quiet">Due this week</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+</div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Groceries</p><span class="quiet">1</span></div>
+<ul class="rows"><li class="row"><span class="row-text"><b>Coffee filters</b><span class="quiet">To buy</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+</div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">Tool: cooking</h3>
+<p class="quiet">The bar has only back, emblem and name, and there are no tabs at the foot. Messy hands have nothing else to hit.</p>
+<div class="phone">
+<div class="bar"><span class="bar-key"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg></span><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><b class="bar-name">Cooking</b></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Keep screen on</b></span><b>On</b></li></ul>
+<div class="card card--pad"><p class="card-title">Step 2</p><p class="step">Add the lentils and stock. Simmer for 25 minutes.</p></div>
+</div>
+</div>
+</div>
+
+<div>
+<h3 class="card-title">No bar</h3>
+<p class="quiet">Signing in, an error, and "not found" for someone who is signed out have no bar.</p>
+<p class="quiet">Someone who is signed in still gets the bar on a "not found" page.</p>
+<div class="phone">
+<div class="phone-in phone-in--alone"><p class="card-title">Could not load this page</p><p class="quiet" style="margin:0">Nothing was lost.</p><div class="keys"><span class="key">Try again</span></div></div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="cards">
+<h2>What goes in a card</h2>
+<h3 class="small">Title</h3>
+<ul class="plain-list">
+<li>The card's title is on the left. A count or a badge is on the right.</li>
+<li>A card never has a sentence that counts, or a box with a notice.</li>
+</ul>
+<h3 class="small">Rows</h3>
+<ul class="plain-list">
+<li>A row is a title and at most one grey line.</li>
+<li>A row's arrow is at the right end. It points right when the row goes somewhere, and down when the row opens in place.</li>
+<li>A row about a thing in the house starts with its drawing, 56px. A paint starts with its color, 44px.</li>
+<li>The line between rows starts under the words, not under the drawing.</li>
+<li>A row that waits on someone has a badge when it is due, then what is wanted in a few words, such as "Yes or no". The full question is on its card.</li>
+</ul>
+<h3 class="small">Buttons</h3>
+<ul class="plain-list">
+<li>A button for the whole card comes last in it, as wide as the words.</li>
+<li>After rows or facts, a line goes above the button.</li>
+<li>On a task, Done is a small key right after the words, with no line above it.</li>
+</ul>
+</section>
+
+<section class="section" id="adding">
+<h2>Adding to a list</h2>
+<p>A plus in the bar opens a form on its own page. Every list that can be added to has the plus, Groceries too.</p>
+<ul class="plain-list">
+<li>Adding is never a row at the end of the list, or a form that folds open in it.</li>
+<li>The one exception is <a href="../screens/#trips">a trip</a>, which is added in a fold on the calendar, next to the list of trips.</li>
+</ul>
+</section>
+
+<section class="section" id="parts">
+<h2>Parts of a place</h2>
+<p>A place with parts switches between them from its name in the bar. Household has five parts: House, Upkeep, Projects, Pets and Family.</p>
+<ul class="plain-list">
+<li>The name in the bar is the part that is showing, with a small arrow.</li>
+<li>A tap on the name opens the list of parts under the bar.</li>
+</ul>
+<p>Try it on the <a class="text-link text-link--name" href="../components/#picker">component canvas</a>.</p>
+<div class="specimen types">
+<div>
+<h3 class="card-title">The parts, open</h3>
+<div class="phone">
+<div class="bar"><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><span class="bar-name">Upkeep<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<ul class="rows menu"><li class="row">House</li><li class="row"><b>Upkeep</b><span class="quiet">Showing</span></li><li class="row">Projects</li><li class="row">Pets</li><li class="row">Family</li></ul>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Change the air filter</b><span class="quiet">Due this week</span></span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+</div>
+</div>
+</div>
+<div id="house-band">
+<h3 class="card-title">The House part</h3>
+<p class="quiet">The house is drawn from edge to edge under the bar, straight on the wood, with no card and no shadow.</p>
+<p class="quiet">The whole drawing shows, and the first card starts where it ends.</p>
+<div class="phone">
+<div class="bar"><svg class="logo symbol" viewBox="0 0 44 44" aria-hidden="true"><path class="mark" d="M0 0H44V44H0ZM4 4V40H40V4ZM8 8H12V16H36V36H16V24H28V28H20V32H32V20H12V36H8ZM16 8H36V12H16Z"/></svg><span class="bar-name">House<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 11a6.5 6.5 0 1 1-13 0a6.5 6.5 0 1 1 13 0M15.7 15.7L20 20"/></svg></span><span class="bar-key"><svg class="icon icon--place" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-16 0a8 8 0 1 1 16 0M14.75 10a2.75 2.75 0 1 1-5.5 0a2.75 2.75 0 1 1 5.5 0M6.9 18.2A5.6 5.6 0 0 1 17.1 18.2"/></svg></span></div>
+<div class="house-band"><img src="../assets/house.svg" width="1200" height="857" loading="lazy" alt="Isometric drawing of the house, its yard and its trees."></div>
+<div class="phone-in">
+<ul class="card rows"><li class="row"><span class="row-text"><b>Paint</b></span><span class="quiet">3</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li><li class="row"><span class="row-text"><b>Systems and appliances</b></span><span class="quiet">5</span><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></li></ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="refresh">
+<h2>Staying up to date</h2>
+<p>The page type decides how a page refreshes. Every main and list page does both of these:</p>
+<ul class="plain-list">
+<li>It refreshes when it is <a href="../motion/#pull">pulled down</a>, in hearth opened from its icon on an iPhone. A browser has its own way to reload, so there is no pull there.</li>
+<li>It refreshes when someone comes back to it, at most once a minute, and nothing shows. A card's page does this too.</li>
+</ul>
+<p>Three limits on refreshing:</p>
+<ul class="plain-list">
+<li>Details, forms and tools have no pull.</li>
+<li>Words typed in a field stay there through a refresh.</li>
+<li>Without a connection nothing refreshes, and the page stays as it is.</li>
+</ul>
+</section>
+
+<section class="section" id="stays">
+<h2>What stays in place</h2>
+<ul class="plain-list">
+<li>The four tabs are the same on every screen. Only a form and the cooking view leave them out.</li>
+<li>The tabs stay where they are while a page is pulled down.</li>
+<li>While a screen loads, its outline has the same bar. Nothing in the bar moves when the screen arrives.</li>
+</ul>
+</section>
+<p class="foot quiet">Bench, the design system of hearth. The household on these pages is invented.</p>
+</main>
+</div>
+<p class="sr" id="said" role="status"></p>
+</body>
+</html>

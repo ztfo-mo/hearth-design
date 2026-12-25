@@ -1,0 +1,143 @@
+/*
+ * Bench tokens: the one place the look is decided.
+ * Copied by hand from hearth on 2026-12-23. Light is the default; dark is the
+ * alternative. `.light` and `.dark` also work on any element, so a page can
+ * show both at once.
+ */
+:root,
+.light {
+  color-scheme: light;
+  --background: #e7d9c0;
+  --foreground: #24262a;
+  --card: #fcf9f3;
+  --primary: #f26a1b;
+  --primary-foreground: #1f1206;
+  --primary-down: #c65716;
+  --badge: #b8470c;
+  --badge-foreground: #ffffff;
+  --secondary: #e9e6e1;
+  --muted-foreground: #57534a;
+  --accent: #e9e6e1;
+  --mark: #a63c04;
+  --status-wait: #94370a;
+  --status-wait-bg: #f1e4d9;
+  --status-done: #25623a;
+  --status-done-bg: #e4e8df;
+  --status-alert: #9b1c1c;
+  --status-alert-bg: #f4dfda;
+  --border: #cccbc7;
+  --edge: #7f7f7e;
+  --input: #787877;
+  --ring: #a63c04;
+  --ply-light: #d9b98a;
+  --ply-dark: #a97f4c;
+  /* The shade a drawing stands in: on a card, and straight on the page */
+  --contact: #d9cebb;
+  --contact-page: #cbb996;
+}
+
+:root[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+  --background: #191a1c;
+  --foreground: #f3eee4;
+  --card: #26282b;
+  --primary: #ff8a3d;
+  --primary-foreground: #1f1206;
+  --primary-down: #d17132;
+  --badge: #b8470c;
+  --badge-foreground: #ffffff;
+  --secondary: #383a3c;
+  --muted-foreground: #b8b3a8;
+  --accent: #383a3c;
+  --mark: #ff8a3d;
+  --status-wait: #ffb07a;
+  --status-wait-bg: #3e3734;
+  --status-done: #8fd0a0;
+  --status-done-bg: #323a38;
+  --status-alert: #ffa299;
+  --status-alert-bg: #432f2f;
+  --border: #535454;
+  --edge: #9d9b96;
+  --input: #9d9b96;
+  --ring: #ff8a3d;
+  --ply-light: #6b573d;
+  --ply-dark: #3f3427;
+  --contact: #111214;
+  --contact-page: #0b0c0d;
+}
+
+/* Shadows use the colours above, so they are set wherever those are. */
+:root,
+.light,
+.dark {
+  --shadow-card:
+    0 3px 0 -1px var(--ply-light), 0 4.5px 0 -1px var(--ply-dark),
+    0 6px 0 -1px var(--ply-light), 0 7px 0 -1px var(--ply-dark),
+    0 7px 0 0 var(--edge);
+  --shadow-key-primary:
+    inset 0 1px 0 rgb(255 255 255 / 0.35), 0 4px 0 var(--primary-down);
+  --shadow-key: 0 4px 0 var(--border);
+  --shadow-sheet: 0 14px 30px -12px rgb(0 0 0 / 0.45);
+  --shadow-menu: 0 6px 12px rgb(36 38 42 / 0.14);
+}
+
+:root {
+  /* Type: fonts the device already has. No font file, nothing fetched. */
+  --font: "Avenir Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --type-tab: 0.8125rem;
+  --type-label: 0.875rem;
+  --type-small: 0.9375rem;
+  --type-body: 1rem;
+  --type-button: 1.125rem;
+  --type-card-title: 1.1875rem;
+  --type-word: 1.375rem;
+  --type-heading: 1.625rem;
+  --type-title: 2rem;
+  --leading-body: 1.55;
+  --leading-card-title: 1.32;
+  --leading-row: 1.35;
+  --leading-title: 1.18;
+  --tracking-title: -0.018em;
+
+  /* Space. Cards are 15px apart: 22px to look at, with the 7px edge. */
+  --space-gutter: 14px;
+  --space-top: 20px;
+  --space-bottom: 24px;
+  --space-cards: 15px;
+  --space-card-x: 16px;
+  --space-card-top: 14px;
+  --space-card-bottom: 16px;
+  --space-overhang: 14px; /* how far a task's drawing stands out above its card */
+  --space-buttons: 14px;
+  --space-tint: 6px; /* between a heading or an end line and a pressed row */
+
+  /* Sizes. Nothing tappable is smaller than --size-target. */
+  --size-target: 48px;
+  --size-control: 48px;
+  --size-button: 52px;
+  --size-row: 56px;
+  --size-header: 60px;
+  --size-tabs: 58px;
+  --size-tab-icon: 24px;
+  --size-mark: 24px;
+  --size-logo: 40px;
+  --size-swatch: 44px;
+
+  /* Shape */
+  --radius-card: 9px 9px 3px 3px;
+  --radius-control: 9px;
+  --radius-small: 6px;
+  --radius-menu: 10px;
+  --depth-card: 7px;
+  --depth-key: 4px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.3, 1.5, 0.5, 1);
+  --dur-press: 50ms;
+  --dur-fast: 150ms;
+  --dur-base: 200ms;
+  --dur-sheet: 300ms;
+  --dur-spring: 350ms;
+}
