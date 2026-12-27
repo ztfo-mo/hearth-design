@@ -380,9 +380,10 @@ a.card p { margin: 6px 0 0; }
 /* The house under the bar, a little wider than the page and without the air
    above it, down to its own bottom edge. Behind it, a made-up street, out of
    focus and gone before the edges. */
-.phone .house-band { position: relative; z-index: 0; overflow: hidden; aspect-ratio: 1200 / 879.8; }
+.house-band { position: relative; z-index: 0; overflow: hidden; aspect-ratio: 1200 / 879.8; container-type: inline-size; }
+.picture:has(> .house-band) { background: none; }
 /* Cut along the front edge of the lawn, so the house stands on the street's own ground */
-.phone .house-band > img {
+.house-band > img {
   position: absolute;
   top: -25.87%;
   left: -11.79%;
@@ -394,7 +395,8 @@ a.card p { margin: 6px 0 0; }
 .house-street {
   position: absolute;
   inset: 0;
-  filter: blur(1.5px);
+  /* 1.5px on a phone, and the same look on a wider picture */
+  filter: blur(0.385cqw);
   mask-image:
     linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
     linear-gradient(to bottom, transparent, #000 20%, #000 90%, transparent);
