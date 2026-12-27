@@ -8,6 +8,7 @@ const home = join(dirname(fileURLToPath(import.meta.url)), "..");
 const src = join(home, "src");
 const out = join(home, "docs");
 const SITE = "https://ztfo-mo.github.io/hearth-design/";
+const REPO = "https://github.com/ztfo-mo/hearth-design";
 const read = (path) => readFileSync(join(src, path), "utf8").trim();
 
 // The order here is the order of the sidebar. `hold` draws nothing until the
@@ -156,7 +157,7 @@ function frame(page) {
 <meta property="og:image" content="${SITE}assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The hearth design system: a drawing of a house with five numbered notes beside it.">
+<meta property="og:image:alt" content="The hearth logo, and the words: The design system of a household app.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}assets/og.png">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
@@ -187,7 +188,10 @@ ${nav(page, root)}
 <h1>${page.title}</h1>
 <p class="lead">${page.lead}</p>
 ${body}
-<p class="foot quiet">Bench, the design system of hearth. The household on these pages is invented.</p>
+<footer class="foot quiet">
+<p>Bench, the design system of hearth. The household on these pages is invented.</p>
+<a class="text-link" href="${REPO}">Code on GitHub</a>
+</footer>
 </main>
 </div>
 <p class="sr" id="said" role="status"></p>

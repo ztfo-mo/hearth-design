@@ -11,6 +11,8 @@ const fail = (file, text) => problems.push(`${relative(docs, file)}: ${text}`);
 const all = (text, pattern) => [...text.matchAll(pattern)];
 const ids = (html) => all(html, /\sid="([^"]+)"/g).map((match) => match[1]);
 
+// The one outside address a page may link to: this site's own code.
+const REPO = "https://github.com/ztfo-mo/hearth-design";
 const PRIVATE = [
   ["email address", /[\w.+-]+@[\w-]+\.[a-z]{2,}/gi],
   ["phone number", /(?:\+?1[ .-]?)?\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b/g],
@@ -25,7 +27,7 @@ for (const file of files) {
   const words = text.replace(/\s(?:d|points)="[^"]*"/g, " ");
   for (const [name, pattern] of PRIVATE) for (const match of all(words, pattern)) fail(file, `looks like a ${name}: ${match[0]}`);
   for (const match of all(text, /(?:https?:)?\/\/[a-z0-9-]+\.[a-z0-9.-]+[^\s"')]*/gi)) {
-    if (match[0] !== "http://www.w3.org/2000/svg" && !match[0].startsWith("https://ztfo-mo.github.io/hearth-design/")) fail(file, `outside address ${match[0]}`);
+    if (match[0] !== "http://www.w3.org/2000/svg" && match[0] !== REPO &&!match[0].startsWith("https://ztfo-mo.github.io/hearth-design/")) fail(file, `outside address ${match[0]}`);
   }
   if (file.endsWith(".css")) {
     for (const match of all(text, /url\(|@import/g)) fail(file, `loads something with ${match[0]}`);
@@ -36,11 +38,13 @@ for (const file of files) {
   for (const id of new Set(list.filter((id, index) => list.indexOf(id) !== index))) fail(file, `id used twice: ${id}`);
   if (all(text, /<h1[\s>]/g).length !== 1) fail(file, "needs exactly one h1");
   if (text.includes("{{")) fail(file, "a placeholder was not filled");
+  if (!text.includes(`href="${REPO}"`)) fail(file, "needs the link to the code");
   for (const match of all(text, /<img\b[^>]*>/g)) if (!/\salt="[^"]+"/.test(match[0])) fail(file, "a picture has no alt text");
   for (const match of all(text, /\s(?:aria-controls|aria-labelledby|data-open|data-play|data-shows)="([^"]+)"/g)) {
     if (!list.includes(match[1])) fail(file, `points at a missing id: ${match[1]}`);
   }
   for (const match of all(text, /\s(?:href|src)="([^"]*)"/g)) {
+    if (match[1] === REPO) continue;
     const [path, anchor] = match[1].split("#");
     if (path.startsWith("/")) { fail(file, `not a relative link: ${match[1]}`); continue; }
     let target = path ? resolve(dirname(file), path) : file;
