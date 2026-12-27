@@ -80,12 +80,17 @@
     });
   }
 
-  // Folds
+  // Folds. In a group marked data-one-open, opening one closes the others.
+  const unfold = (button, open) => {
+    button.setAttribute("aria-expanded", String(open));
+    document.getElementById(button.getAttribute("aria-controls")).hidden = !open;
+  };
   for (const button of all(".fold [aria-expanded]")) {
     button.addEventListener("click", () => {
       const open = button.getAttribute("aria-expanded") !== "true";
-      button.setAttribute("aria-expanded", String(open));
-      document.getElementById(button.getAttribute("aria-controls")).hidden = !open;
+      const group = button.closest("[data-one-open]");
+      if (group) for (const one of all(".fold [aria-expanded]", group)) unfold(one, false);
+      unfold(button, open);
     });
   }
 
@@ -188,6 +193,16 @@
   for (const button of all("[data-play]")) {
     const target = document.getElementById(button.dataset.play);
     button.addEventListener("click", () => target.classList.toggle("is-there"));
+  }
+
+  // Something that plays once: every tap starts it again from the beginning.
+  for (const button of all("[data-replay]")) {
+    const target = document.getElementById(button.dataset.replay);
+    button.addEventListener("click", () => {
+      target.classList.remove("is-playing");
+      void target.offsetWidth;
+      target.classList.add("is-playing");
+    });
   }
 
   // Reduce Motion, tried on this page only

@@ -1,6 +1,6 @@
 /*
  * Bench tokens: the one place the look is decided.
- * Copied by hand from hearth on 2026-12-23. Light is the default; dark is the
+ * Copied by hand from hearth on 2026-12-27. Light is the default; dark is the
  * alternative. `.light` and `.dark` also work on any element, so a page can
  * show both at once.
  */
@@ -34,6 +34,17 @@
   /* The shade a drawing stands in: on a card, and straight on the page */
   --contact: #d9cebb;
   --contact-page: #cbb996;
+  /* The scenes of a trip: grass and road, sky and cloud, a plain floor */
+  --trip-grass: #a9b578;
+  --trip-verge: #8c9a5b;
+  --trip-leaf: #6f7f45;
+  --trip-leaf-shade: #56683a;
+  --trip-road: #7a7772;
+  --trip-dash: #f4eee0;
+  --trip-sky: #74b2cd;
+  --trip-cloud: #d3e9f0;
+  --trip-cloud-far: #b3cbca;
+  --trip-floor: #dcd2bf;
 }
 
 :root[data-theme="dark"],
@@ -65,6 +76,16 @@
   --ply-dark: #3f3427;
   --contact: #111214;
   --contact-page: #0b0c0d;
+  --trip-grass: #4f6135;
+  --trip-verge: #5f6f3c;
+  --trip-leaf: #7a8a4c;
+  --trip-leaf-shade: #66773f;
+  --trip-road: #5b5854;
+  --trip-dash: #cfc4ae;
+  --trip-sky: #35708d;
+  --trip-cloud: #5a9dbd;
+  --trip-cloud-far: #3f7f9f;
+  --trip-floor: #55575a;
 }
 
 /* Shadows use the colours above, so they are set wherever those are. */
@@ -89,6 +110,7 @@
   --type-label: 0.875rem;
   --type-small: 0.9375rem;
   --type-body: 1rem;
+  --type-value: 1.0625rem; /* a detail, under its grey label */
   --type-button: 1.125rem;
   --type-card-title: 1.1875rem;
   --type-word: 1.375rem;
@@ -97,6 +119,7 @@
   --leading-body: 1.55;
   --leading-card-title: 1.32;
   --leading-row: 1.35;
+  --leading-value: 1.41;
   --leading-title: 1.18;
   --tracking-title: -0.018em;
 
@@ -123,6 +146,9 @@
   --size-mark: 24px;
   --size-logo: 40px;
   --size-swatch: 44px;
+  --size-drawing: 40px; /* a drawing at the start of a row */
+  --size-band: 144px; /* the colored band at the top of a thing's page */
+  --size-band-drawing: 112px; /* the drawing in that band */
 
   /* Shape */
   --radius-card: 9px 9px 3px 3px;
@@ -140,4 +166,5 @@
   --dur-base: 200ms;
   --dur-sheet: 300ms;
   --dur-spring: 350ms;
+  --dur-intro: 1400ms; /* opening the app, start to end */
 }

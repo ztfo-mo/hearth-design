@@ -30,7 +30,7 @@
 <div class="greeting"><div><p class="greeting-title">Good morning</p><p class="quiet">Wednesday, March 10</p><p>Groceries come 4 to 6 PM</p></div><div class="stands-in">{{draw today-groceries}}</div></div>
 <div class="card group">
 <div class="group-head"><p class="card-title">Waiting on you</p><span class="quiet">3</span></div>
-<ul class="rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-design}}</span><span class="row-text"><b>Pick a paint color for the hallway</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-cooking}}</span><span class="row-text"><b>Swap Thursday's dinner</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-forms}}</span><span class="row-text"><b>Plan the spring garden</b><span class="row-line"><span class="quiet">12 questions</span></span></span>{{icon right}}</li></ul>
+<ul class="rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-design}}</span><span class="row-text"><b>Pick a paint color for the hallway</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span></li><li class="row"><span class="row-picture">{{draw task-cooking}}</span><span class="row-text"><b>Swap Thursday's dinner</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span></li><li class="row"><span class="row-picture">{{draw task-forms}}</span><span class="row-text"><b>Plan the spring garden</b><span class="row-line"><span class="quiet">12 questions</span></span></span></li></ul>
 <div class="card-end"><span class="key key--large">Review 3 decisions</span></div>
 </div>
 <ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b></span><span class="quiet">2</span>{{icon down}}</li><li class="row"><span class="row-text"><b>Marked done</b></span><span class="quiet">4</span>{{icon down}}</li></ul>
@@ -55,19 +55,22 @@
 <p class="quiet">One thing. The bar says its kind and has at most one quiet action, such as sharing a link.</p>
 <p class="quiet">The order on the page is always the same:</p>
 <ol class="plain-list quiet">
-<li>A summary card with the full name, a badge at the right when something is due, and up to three short facts. An appliance, a system or a paint has <a href="../screens/#record-picture">its drawing or color</a> at the left.</li>
-<li>What comes next, and one main action.</li>
-<li>One card of folds.</li>
+<li>A summary card: <a href="../screens/#record-picture">the picture</a> in a band, the full name with any badge at its right, one grey line, what comes next, and one main action.</li>
+<li>A card of details, open, two short ones to a line.</li>
+<li>One card of folds, each with a count. "Add" and "Edit" are its last rows.</li>
 </ol>
+<p class="quiet">Back goes to the page it was opened from.</p>
 <div class="phone">
 <div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Appliance</b><span class="bar-key">{{icon share}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
 <div class="phone-in">
-<div class="card group">
-<div class="group-head"><p class="card-title">Water heater</p></div>
-<div class="facts-pictured">{{draw water-heater}}<dl class="facts"><div><dt>Where</dt><dd>Garage</dd></div><div><dt>Heats with</dt><dd>Gas</dd></div><div><dt>Installed</dt><dd>Last spring</dd></div></dl></div>
-<div class="next-line"><b>Flush the tank</b><span class="badge badge--wait">Friday</span></div>
-<div class="card-end"><span class="key key--large">Mark done</span></div>
+<div class="card group group--banded">
+<div class="band">{{draw water-heater}}</div>
+<div class="group-head"><p class="name-title">Water heater</p></div>
+<p class="quiet group-line">Garage</p>
+<div class="group-next"><p class="quiet">Next</p><b>Flush the tank</b><span class="badge badge--wait">Friday</span></div>
+<div class="group-action"><span class="key key--large">Mark done</span></div>
 </div>
+<div class="card group group--details"><div class="group-head"><p class="card-title">Details</p></div><dl class="details"><div><dt>Heats with</dt><dd>Gas</dd></div><div><dt>Installed</dt><dd>Last spring</dd></div></dl></div>
 <ul class="card rows"><li class="row"><span class="row-text"><b>Upkeep</b></span><span class="quiet">2</span>{{icon down}}</li><li class="row"><span class="row-text"><b>Papers</b></span><span class="quiet">1</span>{{icon down}}</li><li class="row"><span class="row-text"><b>History</b></span><span class="quiet">6</span>{{icon down}}</li></ul>
 </div>
 </div>
@@ -130,12 +133,13 @@
 <div>
 <h3 class="card-title">Tool: cooking</h3>
 <p class="quiet">The bar has only back, emblem and name, and there are no tabs at the foot. Messy hands have nothing else to hit.</p>
+<p class="quiet">One step shows at a time, with what it uses. A tap anywhere on it goes on. A running timer stays in sight above the buttons.</p>
 <div class="phone">
-<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Cooking</b></div>
+<div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Cooking</b><span class="quiet">2 of 6</span></div>
 <div class="phone-in">
-<ul class="card rows"><li class="row"><span class="row-text"><b>Keep screen on</b></span><b>On</b></li></ul>
-<div class="card card--pad"><p class="card-title">Step 2</p><p class="step">Add the lentils and stock. Simmer for 25 minutes.</p></div>
+<div class="card card--pad"><p class="step">Add the lentils and stock. Simmer for 25 minutes.</p><p class="quiet">Uses 1 cup lentils and 4 cups stock</p></div>
 </div>
+<div class="phone-foot"><span class="key key--large">Next step</span></div>
 </div>
 </div>
 
@@ -162,7 +166,8 @@
 <ul class="plain-list">
 <li>A row is a title and at most one grey line.</li>
 <li>A row's arrow is at the right end. It points right when the row goes somewhere, and down when the row opens in place.</li>
-<li>A row about a thing in the house starts with its drawing, 56px. A paint starts with its color, 44px.</li>
+<li>A row about a thing in the house starts with its drawing, 40px, and has no arrow. A paint starts with its color, 44px.</li>
+<li>The name is never cut short. Its grey line starts with the day or the badge, and only the end of that line may be cut.</li>
 <li>The line between rows starts under the words, not under the drawing.</li>
 <li>A row that waits on someone has a badge when it is due, then what is wanted in a few words, such as "Yes or no". The full question is on its card.</li>
 </ul>
@@ -178,17 +183,19 @@
 <h2>Adding to a list</h2>
 <p>A plus in the bar opens a form on its own page. Every list that can be added to has the plus, Groceries too.</p>
 <ul class="plain-list">
-<li>Adding is never a row at the end of the list, or a form that folds open in it.</li>
-<li>The one exception is <a href="../screens/#trips">a trip</a>, which is added in a fold on the calendar, next to the list of trips.</li>
+<li>Adding to a list is never a row at its end, or a form that folds open in it.</li>
+<li>On a page about one thing, such as <a href="../screens/#trips">a trip</a>, the row "Add" opens what can be added to it.</li>
 </ul>
 </section>
 
 <section class="section" id="parts">
 <h2>Parts of a place</h2>
-<p>A place with parts switches between them from its name in the bar. Household has five parts: House, Upkeep, Projects, Pets and Family.</p>
+<p>A place with parts switches between them from its name in the bar. Household has six parts: House, Upkeep, Projects, Trips, Pets and Family.</p>
 <ul class="plain-list">
 <li>The name in the bar is the part that is showing, with a small arrow.</li>
 <li>A tap on the name opens the list of parts under the bar.</li>
+<li>Holding Household in the tabs opens the same list from any page. A button does the same for a keyboard or a screen reader.</li>
+<li>A part starts with a greeting that has a drawing of its own. A part with nothing in it has only its empty drawing.</li>
 </ul>
 <p>Try it on the <a class="text-link text-link--name" href="../components/#picker">component canvas</a>.</p>
 <div class="specimen types">
@@ -196,7 +203,7 @@
 <h3 class="card-title">The parts, open</h3>
 <div class="phone">
 <div class="bar">{{symbol}}<span class="bar-name">Upkeep{{icon down}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
-<ul class="rows menu"><li class="row">House</li><li class="row"><b>Upkeep</b><span class="quiet">Showing</span></li><li class="row">Projects</li><li class="row">Pets</li><li class="row">Family</li></ul>
+<ul class="rows menu"><li class="row">House</li><li class="row"><b>Upkeep</b><span class="quiet">Showing</span></li><li class="row">Projects</li><li class="row">Trips</li><li class="row">Pets</li><li class="row">Family</li></ul>
 <div class="phone-in">
 <ul class="card rows"><li class="row"><span class="row-text"><b>Change the air filter</b><span class="quiet">Due this week</span></span>{{icon right}}</li></ul>
 </div>
@@ -205,10 +212,11 @@
 <div id="house-band">
 <h3 class="card-title">The House part</h3>
 <p class="quiet">The house is drawn from edge to edge under the bar, straight on the wood, with no card and no shadow.</p>
-<p class="quiet">The whole drawing shows, and the first card starts where it ends.</p>
+<p class="quiet">Its street goes on past the lot, with the neighbors' houses. They fade and blur the farther they are, so the house stays the subject.</p>
+<p class="quiet">The house stands flat on that street. The layers of earth in the stored drawing are left out here.</p>
 <div class="phone">
 <div class="bar">{{symbol}}<span class="bar-name">House{{icon down}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
-<div class="house-band"><img src="{{root}}assets/house.svg" width="1200" height="857" loading="lazy" alt="Isometric drawing of the house, its yard and its trees."></div>
+<div class="house-band"><div class="house-street" aria-hidden="true">{{draw neighbors}}</div><img src="{{root}}assets/house.svg" width="1200" height="857" loading="lazy" alt="Isometric drawing of the house, its yard and its trees, on its street."></div>
 <div class="phone-in">
 <ul class="card rows"><li class="row"><span class="row-text"><b>Paint</b></span><span class="quiet">3</span>{{icon right}}</li><li class="row"><span class="row-text"><b>Systems and appliances</b></span><span class="quiet">5</span>{{icon right}}</li></ul>
 </div>

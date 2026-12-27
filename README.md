@@ -13,7 +13,7 @@ The site has the same groups and order as this list.
 - **Color.** Every color is named for its job, with a light and a dark value and its contrast against text.
 - **Type.** hearth uses one font in nine sizes, which follow the reader's own text size.
 - **Surfaces.** This page covers cards, keys, corners, heights and spacing. Depth comes from hard edges, not blurred shadows.
-- **Icons and drawings.** This page shows every line icon and drawing, and where each one goes: household things, types of task, Bing and the Jeep, the house, and empty pages.
+- **Icons and drawings.** This page shows every line icon and drawing, and where each one goes: household things, types of task, trips, pets and cars, the house, and empty pages.
 - **How to draw.** These are the steps and rules for a new drawing: grid, light, lines, sizes and colors.
 - **Motion.** This page shows what moves, how fast, and what happens when someone turns motion off.
 - **Voice.** Six rules cover the words in the app. A list gives the one word to use for each thing.
@@ -25,7 +25,7 @@ The site has the same groups and order as this list.
 ### Patterns
 
 - **Page types.** Every screen has one slim bar. Five types of page decide what goes in it.
-- **Screens.** This page shows how the most used screens are put together, such as a task, an appointment, a trip and the pantry.
+- **Screens.** This page shows how the most used screens are put together, such as a task, a trip, research and the pantry.
 - **iMessage cards.** This page shows what a link to a card looks like in Messages.
 
 ## Sample data

@@ -9,6 +9,7 @@
 <li>Nothing flashes, bounces for attention, or competes with what someone is reading or tapping.</li>
 <li>An <a href="{{root}}icons/#empty">empty page drawing</a> may move in a calm loop.</li>
 <li>In the <a href="{{root}}icons/#today-drawings">drawing at the top of a page</a>, the fire on Today burns and the pot on Kitchen's stove steams, in loops of 4 to 5 seconds.</li>
+<li>On <a href="{{root}}screens/#trips">a trip's page</a>, the road or the clouds go by in 7 seconds and the car sways in 4.</li>
 <li>A task's drawing stands still.</li>
 </ul>
 </section>
@@ -24,9 +25,45 @@
 </ul>
 </section>
 
+<section class="section" id="intro">
+<h2>Opening the app</h2>
+<p>When hearth opens on Today, the symbol draws itself and then the cards rise from the bottom, one after another.</p>
+<div class="specimen types">
+<div>
+<h3 class="card-title">The intro</h3>
+<p class="quiet">At its real speed.</p>
+<div class="phone intro-phone" id="intro-phone">
+<div class="bar">{{symbol}}<b class="bar-name">Today</b><span class="bar-key">{{icon calendar}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div>
+<div class="phone-in">
+<div class="greeting"><div><p class="greeting-title">Good morning</p><p class="quiet">Wednesday, March 10</p><p>Groceries come 4 to 6 PM</p></div><div class="stands-in">{{draw today-groceries}}</div></div>
+<div class="card group">
+<div class="group-head"><p class="card-title">Waiting on you</p><span class="quiet">2</span></div>
+<ul class="rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-design}}</span><span class="row-text"><b>Pick a paint color for the hallway</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span></li><li class="row"><span class="row-picture">{{draw task-cooking}}</span><span class="row-text"><b>Swap Thursday's dinner</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span></li></ul>
+</div>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Being worked on</b></span><span class="quiet">2</span>{{icon down}}</li></ul>
+<ul class="card rows"><li class="row"><span class="row-text"><b>Up next</b></span><span class="quiet">3</span>{{icon down}}</li></ul>
+</div>
+<div class="intro-layer" aria-hidden="true"><svg viewBox="-1 -1 46 46"><path pathLength="1" d="M44 2H2V42H42V4"/><path pathLength="1" d="M36 10H16"/><path pathLength="1" d="M10 8V36"/><path pathLength="1" d="M12 18H34V34H18V26H28"/></svg></div>
+</div>
+</div>
+<div>
+<h3 class="card-title">How it runs</h3>
+<ul class="plain-list">
+<li>The four lines of the symbol are drawn one after another, done by 680ms.</li>
+<li>The cards start to rise as the symbol fades. Each takes 350ms on a spring, 84ms after the one before.</li>
+<li>All of it is over in 1.4 seconds.</li>
+<li>It plays once each time the app is opened, and only on Today. Going back to Today does not play it again.</li>
+<li>It never takes a tap. Today is already there under it, so a tap goes to the page.</li>
+<li>With less motion, the finished symbol is shown and only fades.</li>
+</ul>
+<p><button class="key key--outline" type="button" data-replay="intro-phone">Play it</button></p>
+</div>
+</div>
+</section>
+
 <section class="section" id="five-durations">
 <h2>Five durations</h2>
-<p>The times below are in milliseconds. Whatever answers a tap or changes the screen is done in 350ms. Only a page that was <a href="#pull">pulled down</a> takes longer to settle, 500ms.</p>
+<p>The times below are in milliseconds. Whatever answers a tap or changes the screen is done in 350ms. Two things take longer: a page that was <a href="#pull">pulled down</a> settles in 500ms, and <a href="#intro">the intro</a> runs for 1.4 seconds.</p>
 <div class="specimen card card--pad">
 <div class="stack" id="durations">
 <div class="track"><span>Press</span><span class="count">50</span><div class="rail"><i style="transition-duration:50ms;transition-timing-function:var(--ease-out)"></i></div></div>
@@ -147,6 +184,7 @@
 <div class="specimen card card--pad"><label class="check"><input type="checkbox" id="still"> Reduce motion on this page</label></div>
 <ul class="specimen plain-list">
 <li>The house, Bing and the empty page drawings follow the device's setting, not this switch.</li>
+<li>A trip's road, clouds and car stand still. The intro shows the finished symbol, which only fades.</li>
 <li>A pulled page still follows the finger. Its logo gets brighter as a whole instead of being drawn, and the page goes back at once.</li>
 </ul>
 </section>

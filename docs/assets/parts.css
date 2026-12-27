@@ -65,52 +65,111 @@
 }
 .facts dd { margin: 0; line-height: var(--leading-row); }
 
-/* Facts beside a picture: one line each, label then value */
-.facts-pictured {
+/* The top card of a thing's page: its picture in a band, its name in full, what
+   comes next and the one button. */
+.band {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 14px var(--space-card-x);
+  justify-content: center;
+  height: var(--size-band);
+  border-bottom: 1px solid var(--border);
+  background: var(--secondary);
 }
-.facts-pictured > svg,
-.facts-pictured > .chip { flex: none; width: 62px; height: 62px; }
-.facts-pictured .facts { flex: 1; gap: 5px; min-width: 0; margin: 0; }
-.facts-pictured .facts > div {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: var(--type-small);
-}
-.facts-pictured .facts dd { font-weight: 600; text-align: right; }
-
-/* What is next, with its day at the right */
-.next-line {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin: 0 var(--space-card-x);
-  padding: 12px 0;
-  border-top: 1px solid var(--border);
-  line-height: var(--leading-row);
-}
-.next-line b { font-weight: 600; }
-
-/* With no facts, the first row stands beside the picture and the rest go under it */
-.first-pictured {
-  display: flex;
-  align-items: center;
-  padding: 7px 0 7px var(--space-card-x);
-}
-.first-pictured > svg,
-.first-pictured > .chip { flex: none; width: 62px; height: 62px; }
-.first-pictured > p {
-  flex: 1;
-  min-width: 0;
+.band > svg,
+.band > img,
+.band > .chip { flex: none; width: var(--size-band-drawing); height: var(--size-band-drawing); object-fit: contain; }
+.group--banded { padding-top: 0; }
+.group--banded > .band { margin-bottom: 16px; }
+.name-title {
   margin: 0;
-  padding: 0 var(--space-card-x);
-  line-height: var(--leading-row);
+  min-width: 0;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  letter-spacing: var(--tracking-title);
+  font-weight: 600;
+  text-wrap: balance;
 }
+.group-line { margin: 8px 0 0; padding: 0 var(--space-card-x); }
+.group-next { margin-top: 16px; padding: 0 var(--space-card-x); }
+.group-next p { margin: 0; }
+.group-next b { display: block; margin: 4px 0 8px; font-size: var(--type-value); line-height: var(--leading-value); font-weight: 600; }
+.group-action { display: grid; gap: var(--space-buttons); margin-top: 16px; padding: 0 var(--space-card-x) var(--depth-key); }
+.group-action .key { width: 100%; }
+
+/* Details: a small grey label, and under it the value, as wide as the card */
+.group--details { padding-bottom: 4px; }
+.details { margin: 0; }
+.details > div { position: relative; padding: 12px var(--space-card-x); }
+.details > div + div::before {
+  content: "";
+  position: absolute;
+  inset: 0 var(--space-card-x) auto;
+  border-top: 1px solid var(--border);
+}
+.details dt { color: var(--muted-foreground); font-size: var(--type-label); line-height: 1.35; }
+.details dd { margin: 4px 0 0; font-size: var(--type-value); line-height: var(--leading-value); overflow-wrap: break-word; }
+.details dd .key { margin-left: -12px; }
+.details .three-lines { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+
+/* A trip's picture: a square at the start of a row, or the whole band */
+.trip-square {
+  position: relative;
+  display: block;
+  flex: none;
+  width: var(--size-drawing);
+  height: var(--size-drawing);
+  overflow: hidden;
+  border-radius: 24%;
+}
+.trip-wide { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; }
+.scene { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.trip-wide > .scene { width: var(--size-band-drawing); height: var(--size-band-drawing); margin: auto; overflow: visible; }
+.flipped { transform: scaleX(-1); }
+.own-car { position: absolute; inset: 4%; width: 92%; height: 92%; object-fit: contain; }
+.on-grass { background: var(--trip-grass); }
+.on-sky { background: var(--trip-sky); }
+.on-floor { background: var(--trip-floor); }
+.fill-trip-grass { fill: var(--trip-grass); }
+.fill-trip-verge { fill: var(--trip-verge); }
+.fill-trip-leaf { fill: var(--trip-leaf); }
+.fill-trip-leaf-shade { fill: var(--trip-leaf-shade); }
+.fill-trip-road { fill: var(--trip-road); }
+.fill-trip-dash { fill: var(--trip-dash); }
+.fill-trip-sky { fill: var(--trip-sky); }
+.fill-trip-cloud { fill: var(--trip-cloud); }
+.fill-trip-cloud-far { fill: var(--trip-cloud-far); }
+
+/* A row that says when, what, and how sure it is */
+.day { margin: 0; padding: 12px var(--space-card-x) 0; font-size: var(--type-small); line-height: var(--leading-row); font-weight: 600; }
+.day + .quiet { margin: 2px 0 0; padding: 0 var(--space-card-x); }
+.row-when { flex: none; align-self: flex-start; width: 72px; color: var(--muted-foreground); font-size: var(--type-small); line-height: var(--leading-row); }
+
+/* Money: how much is used and how much is still to book, always said in words too */
+.budget { padding: 12px var(--space-card-x); }
+.budget p { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0; }
+.budget p b { font-size: var(--type-value); font-weight: 600; font-variant-numeric: tabular-nums; }
+.budget .quiet { display: block; }
+.meter { display: flex; height: 10px; margin: 10px 0; overflow: hidden; border-radius: 5px; background: var(--secondary); }
+.meter span { background: var(--primary); }
+.meter span + span { border-left: 2px solid var(--card); background: var(--primary-down); }
+
+/* Research: each choice is its total, and opens in place into the rest */
+.total { flex: none; text-align: right; }
+.total b { display: block; font-size: var(--type-value); line-height: var(--leading-value); font-weight: 600; font-variant-numeric: tabular-nums; }
+.row .total .quiet { display: block; }
+.choice .row-text { align-items: flex-start; }
+.choice .row-text b { font-weight: 600; }
+.choice-body { display: grid; gap: 14px; padding: 4px var(--space-card-x) 16px; }
+.choice-body > * { margin: 0; }
+.bill { padding: 6px 12px; border-radius: var(--radius-control); background: var(--secondary); font-size: var(--type-small); }
+.bill > div { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; }
+.bill dd { margin: 0; font-variant-numeric: tabular-nums; }
+.bill > div:last-child { margin-top: 4px; padding-top: 9px; border-top: 1px solid var(--edge); font-weight: 600; }
+.choice-body .details > div { padding-right: 0; padding-left: 0; }
+.choice-body .details > div + div::before { right: 0; left: 0; }
+.good-bad { display: grid; gap: 4px; }
+.good-bad b { font-weight: 600; }
+.good-bad ul { margin: 0; padding-left: 20px; }
 
 /* A task's card: its badges on the left, and at the right the drawing of its
    type, whose top stands out above the card. The title and the rest are under
@@ -244,6 +303,21 @@
   .scene-flame-face { transform-origin: 50% 0%; animation-name: scene-flame; animation-duration: 4s; }
   .scene-glow { animation-name: scene-glow; animation-duration: 4s; }
   .scene-steam { animation-name: scene-steam; }
+  /* On the way: the road or the clouds go by, and what travels only sways */
+  .trip-pass { animation: trip-pass 7s linear infinite; }
+  .trip-pass-far { animation: trip-pass-far 7s linear infinite; }
+  .trip-ride { animation: trip-ride 4s ease-in-out infinite; }
+  .trip-glide { animation: trip-glide 6s ease-in-out infinite; }
+  .drive-bob { animation: drive-bob 4s ease-in-out infinite; }
+}
+@keyframes trip-pass { to { transform: translate(-66px, -32.4px); } }
+@keyframes trip-pass-far { to { transform: translate(-33px, -16.2px); } }
+@keyframes trip-ride { 50% { transform: translateY(-0.7px); } }
+@keyframes trip-glide { 50% { transform: translateY(-1.6px); } }
+@keyframes drive-bob {
+  0%, 50%, 100% { transform: none; }
+  25% { transform: translateY(-3.5%) rotate(-0.6deg); }
+  75% { transform: translateY(-2%) rotate(0.4deg); }
 }
 @keyframes scene-flame {
   0%, 100% { transform: scale(1); }
@@ -497,11 +571,12 @@ a.row:hover {
   flex: none;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
+  width: var(--size-drawing);
+  height: var(--size-drawing);
 }
-.row-picture .stands { width: 54px; height: 50px; }
-.rows--pictured > * + *::before { right: 0; left: calc(var(--space-card-x) + 66px); }
+.row-picture > svg,
+.row-picture > img { width: 100%; height: 100%; object-fit: contain; }
+.rows--pictured > * + *::before { right: 0; left: calc(var(--space-card-x) + var(--size-drawing) + 10px); }
 .rows--swatches > * + *::before { right: 0; left: calc(var(--space-card-x) + var(--size-swatch) + 10px); }
 .row-line { display: flex; align-items: center; gap: 8px; }
 .count {
@@ -867,7 +942,12 @@ textarea.input {
 }
 .still .key:active,
 .still button.key.is-down { translate: none; scale: none; }
-.still .scene-moves { animation-name: none; }
+.still .scene-moves,
+.still .trip-pass,
+.still .trip-pass-far,
+.still .trip-ride,
+.still .trip-glide,
+.still .drive-bob { animation-name: none; }
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
