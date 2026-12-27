@@ -15,7 +15,7 @@
 <p>The emblem stands before the name in every bar, 24px high and without the word. A tap on it goes to Today.</p>
 <div class="specimen phone"><div class="bar"><span class="bar-key">{{icon left}}</span>{{symbol}}<b class="bar-name">Recipes</b><span class="bar-key">{{icon plus}}</span><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></div></div>
 <ul class="plain-list">
-<li>The only other place on a screen is above a page that is <a href="{{root}}motion/#pull">pulled down</a>, where white lines draw the emblem.</li>
+<li>It shows in two other places. Above a page that is <a href="{{root}}motion/#pull">pulled down</a>, white lines draw it. When hearth opens, it <a href="{{root}}motion/#intro">draws itself</a> once.</li>
 <li>Outside the app, the logo is on the Home Screen, in the browser tab and in <a href="{{root}}link-cards/">link previews</a>.</li>
 <li>The logo goes nowhere else.</li>
 </ul>
@@ -36,7 +36,7 @@
 <h2>Household things</h2>
 <p>Each kind of thing a home keeps track of has one drawing, so a long list is quick to scan. The word always stands next to the drawing.</p>
 <div class="specimen stack" id="thing-set">
-<div class="seg" role="group" aria-label="Drawing size" id="thing-size" data-pick><button type="button" value="48" aria-pressed="false">48px</button><button type="button" value="56" aria-pressed="true">56px</button><button type="button" value="96" aria-pressed="false">96px</button></div>
+<div class="seg" role="group" aria-label="Drawing size" id="thing-size" data-pick><button type="button" value="40" aria-pressed="true">40px</button><button type="button" value="72" aria-pressed="false">72px</button><button type="button" value="112" aria-pressed="false">112px</button></div>
 <div>
 <h3 class="small">Appliances</h3>
 <ul class="card thing-grid">
@@ -96,12 +96,29 @@
 </ul>
 </div>
 <div>
-<h3 class="small">The dog and the car</h3>
+<h3 class="small">Pets and cars</h3>
 <ul class="card thing-grid">
 <li>{{draw bing}}Bing</li>
+<li>{{draw record-pet}}A pet: bed</li>
+<li>{{draw record-pet-basket}}A pet: basket</li>
+<li>{{draw record-pet-bowls}}A pet: bowls</li>
 <li>{{draw jeep}}The Jeep</li>
+<li>{{draw record-car}}A car: blue</li>
+<li>{{draw record-car-wagon}}A car: wagon</li>
+<li>{{draw record-car-pickup}}A car: pickup</li>
 </ul>
-<p class="caption">See <a href="#bing-jeep">Bing and the Jeep at full size</a>.</p>
+<p class="caption">A pet or a car with no drawing of its own gets one of the three stock ones. See <a href="#bing-jeep">Bing and the Jeep larger</a>.</p>
+</div>
+<div>
+<h3 class="small">Trips</h3>
+<ul class="card thing-grid">
+<li>{{draw trip-road}}A drive in the Jeep</li>
+<li>{{draw trip-road-any}}A drive in any car</li>
+<li>{{draw trip-sky}}A flight</li>
+<li>{{draw trip-luggage}}Not decided yet</li>
+<li>{{draw record-stay}}A place to stay</li>
+</ul>
+<p class="caption">A trip is the one drawing with a tile behind it, because the road and the sky are the picture. On <a href="{{root}}screens/#trips">a trip's page</a> the same scene fills the top of the card.</p>
 </div>
 <div>
 <h3 class="small">Anything else</h3>
@@ -154,14 +171,14 @@
 
 <section class="section" id="bing-jeep">
 <h2>Bing and the Jeep</h2>
-<p>Drawings show only one pet and one car: Bing, the dog, and the silver Jeep with its beige roof box.</p>
+<p>One pet and one car have a drawing of their own: Bing, the dog, and the silver Jeep with its beige roof box.</p>
 <div class="specimen grid">
 <div class="card" style="overflow:hidden"><div class="picture"><img src="{{root}}assets/bing.svg" width="240" height="240" loading="lazy" alt="Isometric drawing of Bing, a tan dog with a cream chest, standing with his tail up."></div></div>
 <div class="card" style="overflow:hidden"><div class="picture"><img src="{{root}}assets/jeep.svg" width="240" height="240" loading="lazy" alt="Isometric drawing of a silver Jeep with a beige box on its roof."></div></div>
 </div>
 <ul class="specimen plain-list">
-<li>Bing and the Jeep have one drawing each, used as it is. It has to read at 240px <a href="{{root}}screens/#own-picture">on its page</a> and at 56px in its row.</li>
-<li>Bing's tail wags slowly at full size, and holds still under Reduce Motion. The small Bing never moves.</li>
+<li>Bing and the Jeep have one drawing each, used as it is. It has to read at 112px <a href="{{root}}screens/#own-picture">on its page</a> and at 40px in its row.</li>
+<li>Bing's tail wags slowly on his page, and holds still under Reduce Motion. The small Bing never moves.</li>
 <li>The Jeep never has a plate, a badge, words or numbers.</li>
 </ul>
 </section>
@@ -173,7 +190,7 @@
 <ul class="specimen plain-list">
 <li>The slab under the lawn is the plywood edge of a card.</li>
 <li>The smoke, two squirrels and the creek move. The Jeep is parked and stays put. <a href="{{root}}motion/#calm">Calm, not busy</a> has the rule for motion.</li>
-<li>In the app, the house goes <a href="{{root}}page-types/#house-band">from edge to edge</a>.</li>
+<li>In the app, the house goes <a href="{{root}}page-types/#house-band">from edge to edge</a>. The slab is cut off there, so the house stands flat on its street, and the street fades out into the neighborhood.</li>
 </ul>
 </section>
 

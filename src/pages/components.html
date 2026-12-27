@@ -1,5 +1,6 @@
 <ul class="jump">
 <li><a class="text-link" href="#keys">Keys</a></li>
+<li><a class="text-link" href="#checks">Checks for keys</a></li>
 <li><a class="text-link" href="#badges">Badges</a></li>
 <li><a class="text-link" href="#card">Card</a></li>
 <li><a class="text-link" href="#pictured">Rows with a picture</a></li>
@@ -30,6 +31,11 @@
 <p class="quiet">A card has one orange key. Its other keys are outline or flat.</p>
 </div></section>
 
+<section class="panel card" id="checks" tabindex="-1"><h2>Checks for keys <span>Before a screen is done</span></h2><div class="panel-in">
+<div class="rule-check"><h3 class="card-title">Keys look like keys</h3><p>A key stands on a ledge and goes down under your thumb. A label lies flat.</p><p class="test">Can you tell the key from the label?</p></div>
+<div class="rule-check" style="margin-top:28px"><h3 class="card-title">Room for a thumb</h3><p>People use hearth with a pan in the other hand.</p><p class="test">Is every target at least 48px?</p></div>
+</div></section>
+
 <section class="panel card" id="badges" tabindex="-1"><h2>Badges <span>6 kinds</span></h2><div class="panel-in">
 <div class="keys"><span class="badge">Weekly</span><span class="badge badge--primary">Today</span><span class="badge badge--outline">Theo</span><span class="badge badge--wait">Waiting</span><span class="badge badge--done">Done</span><span class="badge badge--alert">Late</span></div>
 <p class="quiet">A badge is flat, so it never looks like a key. The word says the state. The filled badge is for today. Its orange is darker than a key's, so the white word is easy to read.</p>
@@ -40,10 +46,10 @@
 <p class="quiet">The count or the badge is on the right of the heading. A row is a title and one grey line, 56px high or more. A button that ends the card has a line above it.</p>
 </div></section>
 
-<section class="panel card" id="pictured" tabindex="-1"><h2>Rows with a picture <span>70px high</span></h2><div class="panel-in on-wood">
-<ul class="card rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-design}}</span><span class="row-text"><b>Pick a paint color</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span>{{icon right}}</li><li class="row"><span class="row-picture">{{draw task-shopping}}</span><span class="row-text"><b>Order the bike rack</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span>{{icon right}}</li></ul>
+<section class="panel card" id="pictured" tabindex="-1"><h2>Rows with a picture <span>No arrow</span></h2><div class="panel-in on-wood">
+<ul class="card rows rows--pictured"><li class="row"><span class="row-picture">{{draw task-design}}</span><span class="row-text"><b>Pick a paint color</b><span class="row-line"><span class="badge badge--primary">Today</span><span class="quiet">Pick one of 3</span></span></span></li><li class="row"><span class="row-picture">{{draw task-shopping}}</span><span class="row-text"><b>Order the bike rack</b><span class="row-line"><span class="badge">This week</span><span class="quiet">Yes or no</span></span></span></li></ul>
 <ul class="card rows rows--swatches" style="margin-top:20px"><li class="row"><span class="chip" style="background:#b9c4b0"></span><span class="row-text"><b>Garden gate</b><span class="quiet">Hallway</span></span>{{icon right}}</li><li class="row"><span class="chip" style="border-style:dashed"></span><span class="row-text"><b>No swatch yet</b><span class="quiet">Porch</span></span>{{icon right}}</li></ul>
-<p class="quiet">A drawing in a row is 56px and a color is 44px. The line between rows starts under the words.</p>
+<p class="quiet">A drawing in a row is 40px and a color is 44px. The name is always shown in full. Under it is one grey line that starts with the day or a badge, and only the end of that line may be cut. The line between rows starts under the words.</p>
 </div></section>
 
 <section class="panel card" id="greeting" tabindex="-1"><h2>Greeting <span>122px high</span></h2><div class="panel-in on-wood">
@@ -53,8 +59,8 @@
 
 <section class="panel card" id="picker" tabindex="-1"><h2>Picker <span>In place of tabs</span></h2><div class="panel-in on-wood">
 <div class="card bar-picker"><details class="picker" data-shows="picker-demo"><summary class="bar">{{symbol}}<b>House</b>{{icon down}}</summary>
-<ul class="rows" role="group" aria-label="Showing" data-pick><li><button class="row" type="button" value="house" aria-pressed="true">House</button></li><li><button class="row" type="button" value="upkeep" aria-pressed="false">Upkeep</button></li><li><button class="row" type="button" value="projects" aria-pressed="false">Projects</button></li><li><button class="row" type="button" value="pets" aria-pressed="false">Pets</button></li><li><button class="row" type="button" value="family" aria-pressed="false">Family</button></li></ul></details><span class="bar-end"><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></span></div>
-<div class="card card--pad" id="picker-demo" style="margin-top:24px"><span data-view="house">Kitchen tap drips</span><span data-view="upkeep" hidden>Clean the gutters this month</span><span data-view="projects" hidden>Shelves for the hall</span><span data-view="pets" hidden>Wash the dog blanket</span><span data-view="family" hidden>June has piano on Wednesday</span></div>
+<ul class="rows" role="group" aria-label="Showing" data-pick><li><button class="row" type="button" value="house" aria-pressed="true">House</button></li><li><button class="row" type="button" value="upkeep" aria-pressed="false">Upkeep</button></li><li><button class="row" type="button" value="projects" aria-pressed="false">Projects</button></li><li><button class="row" type="button" value="trips" aria-pressed="false">Trips</button></li><li><button class="row" type="button" value="pets" aria-pressed="false">Pets</button></li><li><button class="row" type="button" value="family" aria-pressed="false">Family</button></li></ul></details><span class="bar-end"><span class="bar-key">{{icon search}}</span><span class="bar-key">{{icon profile}}</span></span></div>
+<div class="card card--pad" id="picker-demo" style="margin-top:24px"><span data-view="house">Kitchen tap drips</span><span data-view="upkeep" hidden>Clean the gutters this month</span><span data-view="projects" hidden>Shelves for the hall</span><span data-view="trips" hidden>A weekend at the lake</span><span data-view="pets" hidden>Wash the dog blanket</span><span data-view="family" hidden>June has piano on Wednesday</span></div>
 <p class="quiet">When a page has parts, the name in the <a class="text-link" href="{{root}}page-types/#bar">bar</a> is the switch. Tap the name and the parts open under the bar, stacked. The bar is 60px high with its line.</p>
 <details class="picker card" style="margin-top:20px"><summary class="row"><span class="row-text"><span class="quiet">Repairs</span><b>All of them</b></span>{{icon down}}</summary>
 <ul class="rows" role="group" aria-label="Repairs" data-pick><li><button class="row" type="button" value="all" aria-pressed="true">All of them</button></li><li><button class="row" type="button" value="indoors" aria-pressed="false">Indoors</button></li><li><button class="row" type="button" value="outdoors" aria-pressed="false">Outdoors</button></li></ul></details>

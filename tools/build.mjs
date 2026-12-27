@@ -23,7 +23,7 @@ const PAGES = [
   { id: "voice", path: "voice/", nav: "Voice", group: "Foundations", title: "Voice", lead: "hearth uses short labels in plain words. If you would not text it to someone in the next room, rewrite it.", about: "Six rules for writing, and one word for each thing." },
   { id: "components", path: "components/", nav: "Component canvas", group: "Components", title: "Component canvas", script: "canvas.js", hold: true, lead: "Every part is on one sheet, and every part works. Drag the sheet around, zoom out, or read it as a list.", about: "Every part on one sheet, ready to try, and why there are no tabs." },
   { id: "page-types", path: "page-types/", nav: "Page types", group: "Patterns", title: "Page types", lead: "Every screen has one slim bar, always in the same order. Five types of page decide what goes in it.", about: "The bar, the five types of page, and what goes where." },
-  { id: "screens", path: "screens/", nav: "Screens", group: "Patterns", title: "Screens", lead: "These are the most used screens of hearth and how each one is put together.", about: "The greeting, a task, an appointment, trips, the pantry and more." },
+  { id: "screens", path: "screens/", nav: "Screens", group: "Patterns", title: "Screens", lead: "These are the most used screens of hearth and how each one is put together.", about: "The greeting, a task, trips, research, the pantry and more." },
   { id: "link-cards", path: "link-cards/", nav: "iMessage cards", group: "Patterns", title: "iMessage cards", lead: "A link to a card, sent in Messages, turns into a small card. It says what the card is and where it stands.", about: "What a link to a card shows in Messages." },
 ];
 const GROUPS = [...new Set(PAGES.map((page) => page.group))];

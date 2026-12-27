@@ -202,10 +202,22 @@ main .card + .caption { margin-top: calc(var(--depth-card) + 12px); }
 }
 .picture img { display: block; width: 100%; height: auto; }
 .picture .pin { position: absolute; margin: -14px 0 0 -14px; }
-.principle { display: flex; flex-direction: column; }
-.principle .no { color: var(--muted-foreground); font-weight: 600; font-variant-numeric: tabular-nums; }
-.principle p { margin: 6px 0 16px; }
-.principle .test { margin: auto 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: var(--type-small); }
+.section > .purpose { max-width: 34em; margin-top: 16px; color: var(--foreground); font-size: var(--type-value); font-weight: 600; line-height: var(--leading-value); text-wrap: pretty; }
+.principles { display: grid; gap: 20px; margin: 0; padding: 0; list-style: none; }
+.principle > h3 { display: flex; gap: 12px; }
+.principle .no { color: var(--muted-foreground); font-variant-numeric: tabular-nums; }
+.principle h4 { margin: 16px 0 4px; color: var(--muted-foreground); font-size: var(--type-small); font-weight: 400; }
+.principle p,
+.principle li { max-width: 44em; }
+.principle p { margin: 0; }
+.principle ul { display: grid; gap: 6px; margin: 0; padding-left: 20px; }
+.principle .test { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--border); }
+.principle .test h4 { margin-top: 0; }
+.principle .test p { font-weight: 600; }
+/* A rule and the question to ask before a screen is done */
+.rule-check { display: grid; gap: 6px; }
+.rule-check p { margin: 0; }
+.rule-check .test { padding-top: 10px; border-top: 1px solid var(--border); font-weight: 600; }
 a.card { display: block; color: inherit; text-decoration: none; transition: scale var(--dur-spring) var(--ease-spring); }
 a.card:active,
 a.card.is-down { scale: 0.985; }
@@ -277,6 +289,44 @@ a.card p { margin: 6px 0 0; }
 .still .symbol.is-waiting .mark { animation-name: none; }
 @keyframes emblem-wait { 0%, 100% { fill: var(--mark); } 50% { fill: var(--border); } }
 
+/* Opening hearth: the symbol draws itself on a plain page, the page goes, and
+   the cards rise. Times are shares of --dur-intro, or start after the line before. */
+.intro-phone { position: relative; }
+.intro-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background: var(--background);
+  opacity: 0;
+  pointer-events: none;
+}
+.intro-layer svg { width: 80px; height: 80px; fill: none; stroke: var(--mark); stroke-width: 4; }
+.intro-layer path { stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+.is-playing .intro-layer { animation: intro-fade var(--dur-intro) linear; }
+.is-playing .intro-layer path { animation: intro-line 360ms linear backwards; }
+.is-playing .intro-layer path:nth-child(2) { animation-duration: 60ms; animation-delay: 360ms; }
+.is-playing .intro-layer path:nth-child(3) { animation-duration: 80ms; animation-delay: 420ms; }
+.is-playing .intro-layer path:nth-child(4) { animation-duration: 180ms; animation-delay: 500ms; }
+.is-playing .phone-in > .card { animation: intro-rise 350ms var(--ease-spring) 1036ms backwards; }
+.is-playing .phone-in > .greeting + .card { animation-delay: 784ms; }
+.is-playing .phone-in > .greeting + .card + .card { animation-delay: 868ms; }
+.is-playing .phone-in > .greeting + .card + .card + .card { animation-delay: 952ms; }
+@keyframes intro-line { from { stroke-dashoffset: 1.01; } to { stroke-dashoffset: 0; } }
+@keyframes intro-fade { 0%, 53% { opacity: 1; } 70%, 100% { opacity: 0; } }
+@keyframes intro-rise { from { translate: 0 90px; opacity: 0; } to { translate: 0 0; opacity: 1; } }
+@keyframes intro-still { from { opacity: 1; } to { opacity: 0; } }
+/* With less motion the finished symbol only fades away */
+.still .is-playing .intro-layer path,
+.still .is-playing .phone-in > .card { animation: none; }
+.still .is-playing .intro-layer { animation: intro-still 800ms linear !important; }
+@media (prefers-reduced-motion: reduce) {
+  .is-playing .intro-layer path,
+  .is-playing .phone-in > .card { animation: none !important; }
+  .is-playing .intro-layer { animation: intro-still 800ms linear !important; }
+}
+
 /* Icons and drawings */
 .icon-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden; background: var(--border); }
 .icon-grid div { display: grid; justify-items: center; align-content: center; gap: 12px; min-height: 124px; background: var(--card); font-size: var(--type-small); }
@@ -287,7 +337,9 @@ a.card p { margin: 6px 0 0; }
 .things svg { width: 96px; max-width: 100%; height: 96px; }
 .thing-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); margin: 12px 0 0; padding: 8px; list-style: none; }
 .thing-grid li { display: grid; justify-items: center; align-content: start; gap: 8px; padding: 14px 4px; font-size: var(--type-small); line-height: 1.3; text-align: center; }
-.thing-grid svg { width: var(--thing-size, 56px); height: var(--thing-size, 56px); }
+.thing-grid svg,
+.thing-grid .trip-square { width: var(--thing-size, 40px); height: var(--thing-size, 40px); }
+.thing-grid .trip-square svg { width: 100%; height: 100%; }
 .empty-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 .empty-grid img { width: 132px; height: 132px; object-fit: contain; }
 .wall { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; }
@@ -324,13 +376,31 @@ a.card p { margin: 6px 0 0; }
 .phone .menu { padding: 0 2px; border-bottom: 1px solid var(--edge); background: var(--card); box-shadow: var(--shadow-menu); }
 .phone .menu .row > b { flex: 1; font-weight: 600; }
 .phone .bar-name .icon { margin-left: 6px; vertical-align: -2px; }
-/* A pet's or a car's own drawing: 240px on its page, 56px in its row */
-.phone .own { width: 240px; max-width: 100%; margin-inline: auto; overflow: hidden; }
-.phone .own img { display: block; width: 100%; height: auto; }
-.phone .row > svg:not(.icon) { flex: none; width: 56px; height: 56px; }
-/* The house under the bar, from edge to edge, down to its own bottom edge */
-.phone .house-band { position: relative; z-index: 0; overflow: hidden; }
-.phone .house-band img { display: block; width: 100%; height: auto; }
+.phone .row > svg:not(.icon) { flex: none; width: var(--size-drawing); height: var(--size-drawing); }
+/* The house under the bar, a little wider than the page and without the air
+   above it, down to its own bottom edge. Behind it, a made-up street, out of
+   focus and gone before the edges. */
+.phone .house-band { position: relative; z-index: 0; overflow: hidden; aspect-ratio: 1200 / 879.8; }
+/* Cut along the front edge of the lawn, so the house stands on the street's own ground */
+.phone .house-band > img {
+  position: absolute;
+  top: -25.87%;
+  left: -11.79%;
+  width: 129.23%;
+  max-width: none;
+  height: auto;
+  clip-path: polygon(0 0, 100% 0, 100% 50.3%, 95.38% 50.3%, 37.63% 90%, 2.57% 65.9%, 0 65.9%);
+}
+.house-street {
+  position: absolute;
+  inset: 0;
+  filter: blur(1.5px);
+  mask-image:
+    linear-gradient(to right, transparent, #000 14%, #000 86%, transparent),
+    linear-gradient(to bottom, transparent, #000 20%, #000 90%, transparent);
+  mask-composite: intersect;
+}
+.house-street > svg { position: absolute; inset: auto 0 0; width: 100%; height: auto; overflow: visible; }
 .phone .house-band + .phone-in { padding-top: 0; }
 /* The greeting stands right under the bar and right on the first card */
 .phone-in:has(> .greeting) { padding-top: 0; }
